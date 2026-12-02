@@ -35,13 +35,21 @@ uv venv .venv --python 3.14 && uv pip install --python .venv/bin/python -r requi
 
 ## Update and push
 
-Repository: https://github.com/sdgshub/RICD-Micro-Makassar. One silent line fetches new Kobo submissions, processes them (fieldwork status and the progress table below), commits with the date only (for example `Update 2 Dec 2026`), and pushes:
+Repository: https://github.com/sdgshub/RICD-Micro-Makassar. `update.sh` fetches new Kobo submissions, processes them (fieldwork status and the progress table below), commits with the date only (for example `Update 2 Dec 2026`), and pushes. Each step shows a spinner and elapsed time, then OK or GAGAL with the last log lines (full log in `logs/update.log`):
 
 ```bash
-cd "ricd-micro-pipeline-makassar" && .venv/bin/python run.py fetch >/dev/null 2>&1 && .venv/bin/python run.py status >/dev/null 2>&1 && git add -A && (git diff --cached --quiet || git commit -qm "Update $(date '+%-d %b %Y')") && git push -q -u origin main >/dev/null 2>&1
+cd "ricd-micro-pipeline-makassar" && ./update.sh
 ```
 
-It prints nothing. Check the result on GitHub or with `git log -1`. After fieldwork, replace `status` with `analisis`. `.env`, raw submissions, `data/processed/` and `.venv/` are never committed (`.gitignore`).
+```
+[1/4] Tarik data Kobo OK (6s)
+[2/4] Olah data (status) OK (55s)
+[3/4] Commit OK (1s)
+[4/4] Push ke GitHub OK (2s)
+Selesai: Update 2 Dec 2026 sudah di GitHub.
+```
+
+After fieldwork, run `./update.sh analisis` to run checks, select 400 and write the full outputs. `.env`, raw submissions, `data/processed/`, `logs/` and `.venv/` are never committed (`.gitignore`).
 
 ## Fieldwork progress
 
