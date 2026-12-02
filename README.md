@@ -35,7 +35,7 @@ uv venv .venv --python 3.14 && uv pip install --python .venv/bin/python -r requi
 
 ## Update and push
 
-Repository: https://github.com/sdgshub/RICD-Micro-Makassar. `update.sh` fetches new Kobo submissions, processes them (fieldwork status and the progress table below), commits with the date only (for example `Update 2 Dec 2026`), and pushes. Each step shows a spinner and elapsed time, then OK or GAGAL with the last log lines (full log in `logs/update.log`):
+Repository: https://github.com/sdgshub/RICD-Micro-MakassarRaya. `update.sh` fetches new Kobo submissions, processes them (fieldwork status and the progress table below), commits with the date only (for example `Update 2 Dec 2026`), and pushes. Each step shows a spinner and elapsed time, then OK or GAGAL with the last log lines (full log in `logs/update.log`):
 
 ```bash
 cd "ricd-micro-pipeline-makassar" && ./update.sh
