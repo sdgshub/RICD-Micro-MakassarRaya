@@ -1,0 +1,25 @@
+kode,topik_analisis,definisi
+PROFIL,Profil peserta dan wilayah,Identitas peran; pekerjaan kepala rumah tangga; jumlah RT/RW; mata pencaharian; pola permukiman; komposisi penduduk
+DEF,Definisi kekeringan,Cara narasumber mendefinisikan kekeringan dengan kata-katanya sendiri
+SPASIAL,Sebaran spasial,Lokasi atau RW yang paling kering; perbedaan atas-bawah; perubahan lokasi kekeringan; pemetaan partisipatif
+TEMPORAL,Waktu dan riwayat,Bulan atau tahun kejadian; lama kekeringan; urutan kejadian; perbandingan dengan masa lalu
+PENYEBAB,Penyebab,Penyebab kekeringan menurut narasumber (cuaca; alih fungsi lahan; sumur dalam; vila dan penginapan; pertumbuhan penduduk)
+SUMBER-AIR,Sumber air,Sumber air pada kondisi normal dan musim kemarau (sumur; mata air; ledeng desa; PDAM; air hujan; beli)
+PEMBAGIAN-AIR,Pengaturan air,Cara berbagi atau menggilir air; pengelola air; iuran; sewa
+DAMPAK-PENGHIDUPAN,Dampak,Dampak pada pertanian; pendapatan; pekerjaan; gagal panen; jadwal tanam
+DAMPAK-PANGAN,Dampak,Dampak pada ketersediaan dan akses pangan rumah tangga
+DAMPAK-KESEHATAN,Dampak,Dampak pada kesehatan; sanitasi; air bersih; beban kerja perempuan
+PRAKTIK,Praktik menghadapi kekeringan,Yang dilakukan sebelum; saat; dan setelah kekeringan; urutan strategi keluarga
+PERUBAHAN-PRAKTIK,Praktik menghadapi kekeringan,Perubahan praktik dari dulu hingga sekarang
+TANTANGAN,Praktik menghadapi kekeringan,Hambatan dalam menjalankan praktik adaptasi
+KELOMPOK-TERDAMPAK,Kelompok paling terdampak,Siapa yang paling terdampak (petani; perempuan; lansia; warga di atas; miskin) dan alasannya
+RELASI-KUASA,Relasi kuasa,Siapa yang menguasai atau memutuskan akses air dan bantuan; ketimpangan; konflik air
+KELEMBAGAAN,Kelembagaan,Peran pemerintah desa/kelurahan; RT/RW; PKK; kelompok tani; pengelola air; dinas
+BANTUAN,Bantuan,Bantuan yang pernah diterima (air bersih; tangki; sumur bor; program); penilaian kecukupan dan ketepatan
+MOBILITAS,Mobilitas dan imobilitas,Pindah; merantau; migrasi musiman; bertahan; anggota keluarga bekerja ke luar karena kekeringan atau penghidupan
+HARAPAN,Harapan dan kebutuhan,Kebutuhan dan usulan ke depan; harapan warga atau aparat
+BAHAYA-LAIN,Bahaya lain,Banjir; banjir cileuncang; longsor; angin; dan bahaya iklim lain yang muncul
+SURVEI,Persiapan household survey,Informasi yang membantu tim lapangan: kontak; akses; jumlah KK; dukungan kelurahan/desa untuk survei
+PROGRAM-LAIN,Program pihak lain,Program atau intervensi LSM; CSR; proyek; perguruan tinggi yang disebut narasumber (dicatat sebagai konteks lokal)
+KEBIJAKAN,Kebijakan dan tata kelola risiko,Dasar hukum; status siaga atau tanggap darurat; anggaran; perencanaan; data dan pemetaan risiko kekeringan; koordinasi antarinstansi
+DATA-CEK,Verifikasi,Angka atau klaim yang perlu dicek silang ke data sekunder (BPS; BPBD; InaRISK; data kelurahan)

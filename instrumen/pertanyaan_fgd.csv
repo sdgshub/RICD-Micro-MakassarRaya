@@ -1,0 +1,64 @@
+instrumen,bagian,nomor,pertanyaan_id,pertanyaan_en,kode,sumber
+FGD,BAGIAN A. PENGANTAR,1,Kelompok FGD,FGD group,PROFIL,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN A. PENGANTAR,2,Apakah anda bersedia mengikuti kegiatan diskusi ini?,Are you willing to take part in this discussion?,,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN A. PENGANTAR,3,Apakah anda setuju apabila kegiatan ini direkam?,Do you agree to this activity being recorded?,,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN A. PENGANTAR,4,Titik Lokasi FGD (GPS),FGD location point (GPS),,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN A. PENGANTAR,5,Lokasi FGD,FGD location,,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN A. PENGANTAR,6,Nama Fasilitator,Facilitator name,,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN A. PENGANTAR,7,Nama Note-taker,Note-taker name,,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN B. PROFIL PESERTA FGD,8,Nama,Name,PROFIL,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN B. PROFIL PESERTA FGD,9,Usia,Age,PROFIL,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN B. PROFIL PESERTA FGD,10,Jenis Kelamin,Sex,PROFIL,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN B. PROFIL PESERTA FGD,11,Tempat Tinggal,Place of residence,PROFIL,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN B. PROFIL PESERTA FGD,12,Pekerjaan Kepala Rumah Tangga,Occupation of the household head,PROFIL,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN C. BAGIAN PEMBUKA,13,Tunjukkan lokasi rumah anda beserta risiko disekitarnya!,Show the location of your house and the risks around it!,SPASIAL,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN C. BAGIAN PEMBUKA,14,Foto sketsa/peta partisipatif (opsional),Photo of the participatory sketch/map (optional),SPASIAL,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN C. BAGIAN PEMBUKA,15,Bagaimana anda mendefinisikan kekeringan?,How do you define drought?,DEF,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN C. BAGIAN PEMBUKA,16,"Saat memikirkan tentang kekeringan di wilayah ini, apa masalah terbesar yang dihadapi rumah tangga?","When you think about drought in this area, what is the biggest problem households face?",SUMBER-AIR; DAMPAK-PENGHIDUPAN,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN D. PRAKTIK MENGHADAPI KEKERINGAN,17,"Ceritakan praktik yang dilakukan sebelum, saat, setelah kekeringan!","Tell us about the practices carried out before, during, and after a drought!",PRAKTIK,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN D. PRAKTIK MENGHADAPI KEKERINGAN,18,Apakah ada perubahan praktik yang terjadi sejak dahulu hingga saat ini?,Have these practices changed from the past until now?,PERUBAHAN-PRAKTIK,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN D. PRAKTIK MENGHADAPI KEKERINGAN,19,Apa saja tantangan yang dihadapi dalam melakukan praktik tersebut?,What challenges are faced in carrying out these practices?,TANTANGAN,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN D. PRAKTIK MENGHADAPI KEKERINGAN,20,"Apa yang dilakukan keluarga anda saat kekeringan memburuk, termasuk perubahan jangka panjang?","What does your family do when the drought gets worse, including long-term changes?",PRAKTIK,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN D. PRAKTIK MENGHADAPI KEKERINGAN,20a,Kemudian susunlah sesuai urutan yang biasanya digunakan oleh keluarga.,Then arrange them in the order your family usually follows.,PRAKTIK,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN E. LOKASI DAN SEBARAN KEKERINGAN,21,Mengapa kekeringan terjadi?,Why does drought happen?,PENYEBAB,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN E. LOKASI DAN SEBARAN KEKERINGAN,22,Bagaimana perubahan lokasi kekeringan di wilayah anda?,How has the location of drought in your area changed?,SPASIAL,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN E. LOKASI DAN SEBARAN KEKERINGAN,23,Bagaimana tingkat keparahan pada area dan waktu tertentu?,How severe is the drought in particular areas and at particular times?,SPASIAL; TEMPORAL,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN F. WAKTU DAN RIWAYAT KEJADIAN,24,Ceritakan awal mula terjadi kekeringan sepemahaman anda.,"Tell us how the drought began, as far as you understand.",TEMPORAL,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN F. WAKTU DAN RIWAYAT KEJADIAN,25,Bagaimana urutan kejadian saat terjadi kekeringan?,What is the sequence of events when a drought occurs?,TEMPORAL,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN F. WAKTU DAN RIWAYAT KEJADIAN,26,Bagaimana perubahan kondisi kekeringan dibandingkan dengan masa lalu?,How have drought conditions changed compared with the past?,TEMPORAL,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN G. DAMPAK KEKERINGAN,27,Ceritakan dampak langsung yang terjadi akibat kekeringan!,Tell us about the direct impacts of drought!,DAMPAK-PENGHIDUPAN; DAMPAK-PANGAN; DAMPAK-KESEHATAN,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN G. DAMPAK KEKERINGAN,28,Ceritakan seperti apa dampak turunan dari kekeringan!,Tell us what the secondary impacts of drought are like!,DAMPAK-PENGHIDUPAN; DAMPAK-PANGAN; DAMPAK-KESEHATAN,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN G. DAMPAK KEKERINGAN,29,Kondisi seperti apa yang dapat membuat dampak menjadi lebih buruk?,What conditions can make the impacts worse?,DAMPAK-PENGHIDUPAN; DAMPAK-PANGAN; DAMPAK-KESEHATAN,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN G. DAMPAK KEKERINGAN,30,Pada titik mana seseorang dalam keluarga pindah karena kekeringan?,At what point does a member of the family move away because of drought?,MOBILITAS,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN G. DAMPAK KEKERINGAN,31,Pada titik mana seluruh keluarga pindah karena kekeringan?,At what point does the whole family move away because of drought?,MOBILITAS,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN H. KELOMPOK TERDAMPAK,32,Sebutkan kelompok yang paling terdampak akibat kekeringan! Mengapa mereka?,Name the groups most affected by drought! Why them?,KELOMPOK-TERDAMPAK,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN H. KELOMPOK TERDAMPAK,33,Siapa yang paling aman walaupun terjadi kekeringan?,Who is safest even when drought occurs?,KELOMPOK-TERDAMPAK,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN H. KELOMPOK TERDAMPAK,34,"Bagaimana kekeringan mengubah aktivitas sehari-hari Anda, seperti mengambil air, memasak, serta merawat anak-anak atau kerabat lanjut usia?","How does drought change your daily activities, such as fetching water, cooking, and caring for children or elderly relatives?",DAMPAK-KESEHATAN; PRAKTIK,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN H. KELOMPOK TERDAMPAK,35,"Siapa yang memutuskan apakah seseorang akan pergi bekerja di tempat lain, dan apa peran Anda dalam hal tersebut?","Who decides whether someone will go to work elsewhere, and what is your role in that?",RELASI-KUASA; MOBILITAS,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN H. KELOMPOK TERDAMPAK,36,Apa yang berubah bagi mereka yang tinggal ketika seseorang pergi?,What changes for those who stay behind when someone leaves?,MOBILITAS,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN H. KELOMPOK TERDAMPAK,37,Apakah kekeringan memengaruhi keputusan Anda terkait sekolah atau pekerjaan?,Does drought affect your decisions about school or work?,MOBILITAS; DAMPAK-PENGHIDUPAN,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN I. MOBILITAS,38,"Siapa yang biasanya pergi lebih dulu, dan siapa yang tinggal?","Who usually leaves first, and who stays?",MOBILITAS,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN I. MOBILITAS,39,"Ke mana orang-orang pergi, berapa lama, dan untuk pekerjaan apa?","Where do people go, for how long, and for what kind of work?",MOBILITAS,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN I. MOBILITAS,40,"Apakah mereka mengirimkan uang kembali, dan untuk apa uang itu digunakan?","Do they send money back, and what is the money used for?",MOBILITAS,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN I. MOBILITAS,41,Apakah kondisi keluarga-keluarga tersebut menjadi lebih baik?,Do the circumstances of those families get better?,MOBILITAS,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN I. MOBILITAS,42,"Apakah ada keluarga yang telah pergi untuk selamanya, dan mengapa mereka?","Are there families who have left for good, and why them?",MOBILITAS,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN I. MOBILITAS,43,Apakah ada keluarga yang ingin pergi namun tidak bisa?,Are there families who want to leave but cannot?,MOBILITAS,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN I. MOBILITAS,44,Bagaimana perbandingan antara pergi dan tinggal?,How does leaving compare with staying?,MOBILITAS,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN I. MOBILITAS,45,Apa yang membuat keputusan untuk tetap tinggal menjadi layak?,What makes the decision to stay viable?,MOBILITAS,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN J. PERAN DAN INTERVENSI PIHAK TERKAIT,46,Intervensi apa saja yang dilakukan terkait kekeringan di area ini? Dan oleh siapa?,What interventions have been carried out regarding drought in this area? And by whom?,BANTUAN; KELEMBAGAAN; PROGRAM-LAIN,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN J. PERAN DAN INTERVENSI PIHAK TERKAIT,47,Apakah ada perbedaan intervensi yang dilakukan pada kelompok tertentu?,Are there differences in the interventions given to certain groups?,RELASI-KUASA; BANTUAN,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN J. PERAN DAN INTERVENSI PIHAK TERKAIT,48,Apakah perbedaan intervensi tersebut mengakibatkan potensi konflik?,Do those differences in intervention create potential for conflict?,RELASI-KUASA,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN K. PENUTUP,49,Apakah Anda membayangkan diri Anda tinggal di sini di masa depan?,Can you imagine yourself living here in the future?,MOBILITAS; HARAPAN,Panduan_FGD_Kekeringan.txt
+FGD,BAGIAN K. PENUTUP,50,Apa harapan anda untuk masa depan terkait dengan kekeringan?,What are your hopes for the future regarding drought?,HARAPAN,Panduan_FGD_Kekeringan.txt
+FGD,1. Pengalaman kolektif menghadapi kekeringan,1.1,Pengalaman warga menghadapi musim kemarau dan kekeringan dari tahun ke tahun,Residents' experience of the dry season and drought from year to year,TEMPORAL,ToR_FGD.txt
+FGD,1. Pengalaman kolektif menghadapi kekeringan,1.2,Perubahan yang dirasakan warga dalam pola dan tingkat keparahan kekeringan,Changes residents perceive in the pattern and severity of drought,TEMPORAL,ToR_FGD.txt
+FGD,2. Sumber air dan pembagiannya,2.1,Sumber air yang digunakan warga pada kondisi normal dan pada musim kemarau,Water sources residents use under normal conditions and in the dry season,SUMBER-AIR,ToR_FGD.txt
+FGD,2. Sumber air dan pembagiannya,2.2,Cara warga membagi atau mengatur penggunaan air ketika pasokan terbatas,How residents share or manage water use when supply is limited,PEMBAGIAN-AIR,ToR_FGD.txt
+FGD,3. Dampak terhadap pendapatan dan kesehatan,3.1,Dampak kekeringan terhadap mata pencaharian dan pendapatan rumah tangga,Impact of drought on livelihoods and household income,DAMPAK-PENGHIDUPAN,ToR_FGD.txt
+FGD,3. Dampak terhadap pendapatan dan kesehatan,3.2,"Dampak kekeringan terhadap kesehatan warga, termasuk akses air bersih dan sanitasi","Impact of drought on residents' health, including access to clean water and sanitation",DAMPAK-KESEHATAN,ToR_FGD.txt
+FGD,4. Gotong royong dan penyesuaian warga,4.1,"Bentuk gotong royong warga dalam menghadapi kekeringan, misalnya berbagi air antartetangga atau pengaturan giliran","Forms of mutual cooperation (gotong royong) among residents in facing drought, for example sharing water between neighbours or arranging turns",PEMBAGIAN-AIR; PRAKTIK,ToR_FGD.txt
+FGD,4. Gotong royong dan penyesuaian warga,4.2,Penyesuaian kebiasaan warga pada musim kemarau,Residents' adjustments of habits in the dry season,PRAKTIK,ToR_FGD.txt
+FGD,5. Bantuan yang pernah diterima,5.1,Jenis dan sumber bantuan kekeringan yang pernah diterima warga,Types and sources of drought assistance residents have received,BANTUAN,ToR_FGD.txt
+FGD,5. Bantuan yang pernah diterima,5.2,Penilaian warga terhadap kecukupan dan ketepatan bantuan tersebut,Residents' assessment of how sufficient and appropriate that assistance was,BANTUAN,ToR_FGD.txt
+FGD,6. Kebutuhan ke depan,6.1,Kebutuhan warga dalam menghadapi kekeringan pada musim-musim mendatang,Residents' needs in facing drought in coming seasons,HARAPAN,ToR_FGD.txt
+FGD,6. Kebutuhan ke depan,6.2,Usulan warga mengenai penanggulangan kekeringan yang lebih baik,Residents' suggestions for better drought management,HARAPAN,ToR_FGD.txt

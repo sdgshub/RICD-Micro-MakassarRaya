@@ -1,0 +1,1654 @@
+{
+ "a_tahun_terparah": {
+  "0": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "10": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "10 tahun terakhir tidak terlalu parah": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "2 tahun kebelakang": {
+   "kategori": "2024",
+   "nilai": 2024
+  },
+  "2 tahun yang lalu sama sekarang": {
+   "kategori": "2026",
+   "nilai": 2026
+  },
+  "2001": {
+   "kategori": "2019 atau sebelumnya",
+   "nilai": 2001
+  },
+  "2008-2010": {
+   "kategori": "2019 atau sebelumnya",
+   "nilai": 2010
+  },
+  "2015": {
+   "kategori": "2019 atau sebelumnya",
+   "nilai": 2015
+  },
+  "2015-2016": {
+   "kategori": "2019 atau sebelumnya",
+   "nilai": 2016
+  },
+  "2016 hingga sekarang": {
+   "kategori": "2026",
+   "nilai": 2026
+  },
+  "2016-2017": {
+   "kategori": "2019 atau sebelumnya",
+   "nilai": 2017
+  },
+  "2016-2019": {
+   "kategori": "2019 atau sebelumnya",
+   "nilai": 2019
+  },
+  "2016-2020": {
+   "kategori": "2020 sampai 2022",
+   "nilai": 2020
+  },
+  "2017": {
+   "kategori": "2019 atau sebelumnya",
+   "nilai": 2017
+  },
+  "2018": {
+   "kategori": "2019 atau sebelumnya",
+   "nilai": 2018
+  },
+  "2018-2019": {
+   "kategori": "2019 atau sebelumnya",
+   "nilai": 2019
+  },
+  "2019": {
+   "kategori": "2019 atau sebelumnya",
+   "nilai": 2019
+  },
+  "2020": {
+   "kategori": "2020 sampai 2022",
+   "nilai": 2020
+  },
+  "2020 keatas": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "2021": {
+   "kategori": "2020 sampai 2022",
+   "nilai": 2021
+  },
+  "2021-2025": {
+   "kategori": "2025",
+   "nilai": 2025
+  },
+  "2022": {
+   "kategori": "2020 sampai 2022",
+   "nilai": 2022
+  },
+  "2022 atau 2023": {
+   "kategori": "2023",
+   "nilai": 2023
+  },
+  "2023": {
+   "kategori": "2023",
+   "nilai": 2023
+  },
+  "2023 - 2024": {
+   "kategori": "2024",
+   "nilai": 2024
+  },
+  "2023 - 2026": {
+   "kategori": "2026",
+   "nilai": 2026
+  },
+  "2023-2026": {
+   "kategori": "2026",
+   "nilai": 2026
+  },
+  "2024": {
+   "kategori": "2024",
+   "nilai": 2024
+  },
+  "2024-2025": {
+   "kategori": "2025",
+   "nilai": 2025
+  },
+  "2025": {
+   "kategori": "2025",
+   "nilai": 2025
+  },
+  "2025-2026": {
+   "kategori": "2026",
+   "nilai": 2026
+  },
+  "2026": {
+   "kategori": "2026",
+   "nilai": 2026
+  },
+  "2026 (malam suka gak ngalir tapi tidak setiap malam (kemarau panjang soalnya))": {
+   "kategori": "2026",
+   "nilai": 2026
+  },
+  "2026 (saat ini)": {
+   "kategori": "2026",
+   "nilai": 2026
+  },
+  "2026, karena kemarau panjang": {
+   "kategori": "2026",
+   "nilai": 2026
+  },
+  "2026, tapi tidak terlalu parah": {
+   "kategori": "2026",
+   "nilai": 2026
+  },
+  "2204-2025": {
+   "kategori": "2025",
+   "nilai": 2025
+  },
+  "3 tahun ke belakang, sejak 2023": {
+   "kategori": "2023",
+   "nilai": 2023
+  },
+  "3 tahun lalu": {
+   "kategori": "2023",
+   "nilai": 2023
+  },
+  "5 tahun kebelakang, 2021": {
+   "kategori": "2020 sampai 2022",
+   "nilai": 2021
+  },
+  "9": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "agustus-september 2026": {
+   "kategori": "2026",
+   "nilai": 2026
+  },
+  "air dari sumber di rumah bau koco, jadi terpaksa berbagi air dari sumber tetangga. tidak sampai kekeringan parah, hanya sempat kekurangan dan sudah berbagi air.": {
+   "kategori": "Bukan kekeringan",
+   "nilai": null
+  },
+  "banyak orang yang masang sibel, jadi sanyo nya pada habis sebagai cadangan. belum sampai kekeringan parah": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "belum pernah separah itu": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "berulang di setiap tahun": {
+   "kategori": "Sama setiap tahun",
+   "nilai": null
+  },
+  "dirasa sama aja": {
+   "kategori": "Sama setiap tahun",
+   "nilai": null
+  },
+  "dirasa tiap tahun sama": {
+   "kategori": "Sama setiap tahun",
+   "nilai": null
+  },
+  "engga terlalu si parahan sebelum pindah kesini (di andir 2019)": {
+   "kategori": "2019 atau sebelumnya",
+   "nilai": 2019
+  },
+  "ga menentu tahunnya yang penting pas musim hujan pasti pdamnya mati karna katanya ada gangguan": {
+   "kategori": "Bukan kekeringan",
+   "nilai": null
+  },
+  "kalau hujan gede 3-4 hari perbaikan di pusatnya jadi gak ada air ke rumah dari pdam-nya. sama airnya sebagian kecil kalau kemarau. paling parah di 2025": {
+   "kategori": "2025",
+   "nilai": 2025
+  },
+  "merata, minta air ke arah kidul kalau kurang": {
+   "kategori": "Sama setiap tahun",
+   "nilai": null
+  },
+  "mulai dari 2020, tapi paling parah 2026": {
+   "kategori": "2026",
+   "nilai": 2026
+  },
+  "paling parah 2020": {
+   "kategori": "2020 sampai 2022",
+   "nilai": 2020
+  },
+  "saat kemarau panjang, air justru kecil , tapi kalau banjir biasanya 2-3 hari (paling parah 5 hari) tidak ada air": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "saat musim hujan saja, setiap tahun": {
+   "kategori": "Bukan kekeringan",
+   "nilai": null
+  },
+  "sama aja selama musim kemarau": {
+   "kategori": "Sama setiap tahun",
+   "nilai": null
+  },
+  "sama aja, kualiatas airnya keruh dan di dalam saringannya kayak ada tanah pasir gtu": {
+   "kategori": "Bukan kekeringan",
+   "nilai": null
+  },
+  "sama dengan yang lain": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "sebenarnya tidak tentu. paling ya ada periodenya tiap tahun ya pas kemarau saja": {
+   "kategori": "Sama setiap tahun",
+   "nilai": null
+  },
+  "sejak lama juga kualitasnya sudah jelek": {
+   "kategori": "Bukan kekeringan",
+   "nilai": null
+  },
+  "sejak pindah dirasa smuanya selalu berulang kondisinya": {
+   "kategori": "Sama setiap tahun",
+   "nilai": null
+  },
+  "sejak pindah ke sini buat sumur bor sendiri": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "sekarang paling parah": {
+   "kategori": "2026",
+   "nilai": 2026
+  },
+  "sekarang- sekarang ini": {
+   "kategori": "2026",
+   "nilai": 2026
+  },
+  "sekarang/2026": {
+   "kategori": "2026",
+   "nilai": 2026
+  },
+  "sekitar tahun 2018-2019": {
+   "kategori": "2019 atau sebelumnya",
+   "nilai": 2019
+  },
+  "selalu kekurangan air jadi nyelang dari tetangga sebelah": {
+   "kategori": "Sama setiap tahun",
+   "nilai": null
+  },
+  "setiap ada hujan": {
+   "kategori": "Bukan kekeringan",
+   "nilai": null
+  },
+  "setiap kemarau selalu kekeringan": {
+   "kategori": "Sama setiap tahun",
+   "nilai": null
+  },
+  "setiap musim kemarau": {
+   "kategori": "Sama setiap tahun",
+   "nilai": null
+  },
+  "setiap tahun": {
+   "kategori": "Sama setiap tahun",
+   "nilai": null
+  },
+  "setiap tahun setiap kemarau": {
+   "kategori": "Sama setiap tahun",
+   "nilai": null
+  },
+  "smua dirasa sama saja": {
+   "kategori": "Sama setiap tahun",
+   "nilai": null
+  },
+  "tahun 2026": {
+   "kategori": "2026",
+   "nilai": 2026
+  },
+  "tahun ini": {
+   "kategori": "2026",
+   "nilai": 2026
+  },
+  "tahun ini (2026), karena banyak yang pasang sibel": {
+   "kategori": "2026",
+   "nilai": 2026
+  },
+  "tahun ini paling parah 2026": {
+   "kategori": "2026",
+   "nilai": 2026
+  },
+  "tahun sekarang 2026": {
+   "kategori": "2026",
+   "nilai": 2026
+  },
+  "terjadi dalam frekuensi tertentu biasanya pada musim kemarau di setiap tahun": {
+   "kategori": "Sama setiap tahun",
+   "nilai": null
+  },
+  "tiap kemarau": {
+   "kategori": "Sama setiap tahun",
+   "nilai": null
+  },
+  "tiap musim kemarau, konsisten 2 hari ada 2 hari ga ada": {
+   "kategori": "Sama setiap tahun",
+   "nilai": null
+  },
+  "tiap musim kemarau, sebelum pindah 4 tahun yang lalu": {
+   "kategori": "Sama setiap tahun",
+   "nilai": null
+  },
+  "tidak ada kering, tapi kalau hujan kotor terus kalau pipa bocor jadi mati": {
+   "kategori": "Bukan kekeringan",
+   "nilai": null
+  },
+  "tidak ada rasanya sama aja": {
+   "kategori": "Sama setiap tahun",
+   "nilai": null
+  },
+  "tidak ada yang paling parah, semua tahun sama": {
+   "kategori": "Sama setiap tahun",
+   "nilai": null
+  },
+  "tidak ada, baru sekarang": {
+   "kategori": "2026",
+   "nilai": 2026
+  }
+ },
+ "a_lama_kekeringan": {
+  "0": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "1": {
+   "kategori": "1 sampai 2 bulan",
+   "nilai": 1
+  },
+  "1 bulan": {
+   "kategori": "1 sampai 2 bulan",
+   "nilai": 1
+  },
+  "1 bulan awal sebelum hujan turun": {
+   "kategori": "1 sampai 2 bulan",
+   "nilai": 1
+  },
+  "1 hari 2 hari aja gak sampe bulanan": {
+   "kategori": "Kurang dari 1 bulan",
+   "nilai": 0.05
+  },
+  "1 tahun": {
+   "kategori": "12 bulan atau lebih",
+   "nilai": 12
+  },
+  "10 bulan": {
+   "kategori": "6 sampai 11 bulan",
+   "nilai": 10
+  },
+  "10 bulanan": {
+   "kategori": "6 sampai 11 bulan",
+   "nilai": 10
+  },
+  "12": {
+   "kategori": "12 bulan atau lebih",
+   "nilai": 12
+  },
+  "12 bulan": {
+   "kategori": "12 bulan atau lebih",
+   "nilai": 12
+  },
+  "2": {
+   "kategori": "1 sampai 2 bulan",
+   "nilai": 2
+  },
+  "2 bulan": {
+   "kategori": "1 sampai 2 bulan",
+   "nilai": 2
+  },
+  "2 bulanan": {
+   "kategori": "1 sampai 2 bulan",
+   "nilai": 2
+  },
+  "2 pekan - 1 bulan": {
+   "kategori": "Kurang dari 1 bulan",
+   "nilai": 0.75
+  },
+  "2-3 bulan": {
+   "kategori": "1 sampai 2 bulan",
+   "nilai": 2.5
+  },
+  "2-3 tahun air dari sumber air di rumah bau koco (bukan kekeringan). untuk air dari tetangga keringnya hanya kadang-kadang saja, tidak terus menerus.": {
+   "kategori": "Bukan kekeringan atau saat musim hujan",
+   "nilai": null
+  },
+  "24 bulan hanya saat musim hujan": {
+   "kategori": "Bukan kekeringan atau saat musim hujan",
+   "nilai": 24
+  },
+  "3": {
+   "kategori": "3 sampai 5 bulan",
+   "nilai": 3
+  },
+  "3 bulan": {
+   "kategori": "3 sampai 5 bulan",
+   "nilai": 3
+  },
+  "3 bulan (musim kemarau)": {
+   "kategori": "3 sampai 5 bulan",
+   "nilai": 3
+  },
+  "3 bulan -4 bulan": {
+   "kategori": "3 sampai 5 bulan",
+   "nilai": 3.5
+  },
+  "3 bulanan": {
+   "kategori": "3 sampai 5 bulan",
+   "nilai": 3
+  },
+  "3 hingga 6 bulan": {
+   "kategori": "3 sampai 5 bulan",
+   "nilai": 4.5
+  },
+  "3 minggu kurang lebih": {
+   "kategori": "Kurang dari 1 bulan",
+   "nilai": 0.75
+  },
+  "3-4 bulan": {
+   "kategori": "3 sampai 5 bulan",
+   "nilai": 3.5
+  },
+  "3-4 bulanan": {
+   "kategori": "3 sampai 5 bulan",
+   "nilai": 3.5
+  },
+  "3-4 hari": {
+   "kategori": "Kurang dari 1 bulan",
+   "nilai": 0.117
+  },
+  "36 bulan": {
+   "kategori": "12 bulan atau lebih",
+   "nilai": 36
+  },
+  "4": {
+   "kategori": "3 sampai 5 bulan",
+   "nilai": 4
+  },
+  "4 bulan": {
+   "kategori": "3 sampai 5 bulan",
+   "nilai": 4
+  },
+  "4 bulanan": {
+   "kategori": "3 sampai 5 bulan",
+   "nilai": 4
+  },
+  "5": {
+   "kategori": "3 sampai 5 bulan",
+   "nilai": 5
+  },
+  "5 bulan": {
+   "kategori": "3 sampai 5 bulan",
+   "nilai": 5
+  },
+  "6": {
+   "kategori": "6 sampai 11 bulan",
+   "nilai": 6
+  },
+  "6 bulan": {
+   "kategori": "6 sampai 11 bulan",
+   "nilai": 6
+  },
+  "6 bulan - 7 bulan": {
+   "kategori": "6 sampai 11 bulan",
+   "nilai": 6.5
+  },
+  "6 bulan pernah": {
+   "kategori": "6 sampai 11 bulan",
+   "nilai": 6
+  },
+  "6 bulan tiap taun/musim kemarau": {
+   "kategori": "6 sampai 11 bulan",
+   "nilai": 6
+  },
+  "6 bulan/tahun": {
+   "kategori": "6 sampai 11 bulan",
+   "nilai": 6
+  },
+  "6 bulanan": {
+   "kategori": "6 sampai 11 bulan",
+   "nilai": 6
+  },
+  "6 bulanan, musim kemarau": {
+   "kategori": "6 sampai 11 bulan",
+   "nilai": 6
+  },
+  "6-12 bulan": {
+   "kategori": "6 sampai 11 bulan",
+   "nilai": 9
+  },
+  "6-7 bulan": {
+   "kategori": "6 sampai 11 bulan",
+   "nilai": 6.5
+  },
+  "6-8 bulan": {
+   "kategori": "6 sampai 11 bulan",
+   "nilai": 7
+  },
+  "7 bulan": {
+   "kategori": "6 sampai 11 bulan",
+   "nilai": 7
+  },
+  "7 bulanan": {
+   "kategori": "6 sampai 11 bulan",
+   "nilai": 7
+  },
+  "7 hari an gak sampe sebulan": {
+   "kategori": "Kurang dari 1 bulan",
+   "nilai": 0.233
+  },
+  "8": {
+   "kategori": "6 sampai 11 bulan",
+   "nilai": 8
+  },
+  "9": {
+   "kategori": "6 sampai 11 bulan",
+   "nilai": 9
+  },
+  "airnya kotor debitnya jadi berkurang dan ada endapan jg klw didiamin 2 hari": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "beberapa hari aja": {
+   "kategori": "Kurang dari 1 bulan",
+   "nilai": null
+  },
+  "biasanya air mengalir 2 hari sekali kalau lagi di fase itu": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "di sini kalau musim hujan airnya suka gak ada, kalau musim kemarau panjang air suka kecil": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "hampir 7": {
+   "kategori": "6 sampai 11 bulan",
+   "nilai": 7
+  },
+  "hampir satu tahun": {
+   "kategori": "6 sampai 11 bulan",
+   "nilai": 11
+  },
+  "hampir setahun": {
+   "kategori": "6 sampai 11 bulan",
+   "nilai": 11
+  },
+  "juli hingga oktober": {
+   "kategori": "3 sampai 5 bulan",
+   "nilai": 4
+  },
+  "kadang-kadang dalam waktu seminggu": {
+   "kategori": "Kurang dari 1 bulan",
+   "nilai": 0.25
+  },
+  "kadang-kadang saja tidak sampai berbulan-bulan": {
+   "kategori": "Kurang dari 1 bulan",
+   "nilai": null
+  },
+  "kira kira saat musim hujan": {
+   "kategori": "Bukan kekeringan atau saat musim hujan",
+   "nilai": null
+  },
+  "kurang lebih sebulan": {
+   "kategori": "1 sampai 2 bulan",
+   "nilai": 1
+  },
+  "paling lama satu pekan": {
+   "kategori": "Kurang dari 1 bulan",
+   "nilai": 0.25
+  },
+  "paling lama seminggu": {
+   "kategori": "Kurang dari 1 bulan",
+   "nilai": 0.25
+  },
+  "pas 2018 dirasa air dari sumur makin kecil": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "pas mulai ada beberapa yang pake sibel": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "pas musim kemarau, 6 bulan": {
+   "kategori": "6 sampai 11 bulan",
+   "nilai": 6
+  },
+  "pokoknya setiap hujan, terganggu saluran air di sana karena perbaikan": {
+   "kategori": "Bukan kekeringan atau saat musim hujan",
+   "nilai": null
+  },
+  "saat musim kemarau setiap tahun": {
+   "kategori": "Sepanjang kemarau, tanpa angka",
+   "nilai": null
+  },
+  "saat musin hujan": {
+   "kategori": "Bukan kekeringan atau saat musim hujan",
+   "nilai": null
+  },
+  "sama dengan yang lain": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "sebulan": {
+   "kategori": "1 sampai 2 bulan",
+   "nilai": 1
+  },
+  "sebulan kurang": {
+   "kategori": "Kurang dari 1 bulan",
+   "nilai": null
+  },
+  "sekitar 10 bulan": {
+   "kategori": "6 sampai 11 bulan",
+   "nilai": 10
+  },
+  "sekitar 3 bulanan": {
+   "kategori": "3 sampai 5 bulan",
+   "nilai": 3
+  },
+  "selama kemarau": {
+   "kategori": "Sepanjang kemarau, tanpa angka",
+   "nilai": null
+  },
+  "selama kemarau aja": {
+   "kategori": "Sepanjang kemarau, tanpa angka",
+   "nilai": null
+  },
+  "selama kemarau saja": {
+   "kategori": "Sepanjang kemarau, tanpa angka",
+   "nilai": null
+  },
+  "selama musim hujan saja": {
+   "kategori": "Bukan kekeringan atau saat musim hujan",
+   "nilai": null
+  },
+  "selama musim kemarau": {
+   "kategori": "Sepanjang kemarau, tanpa angka",
+   "nilai": null
+  },
+  "selama musim kemarau (3 bulan)": {
+   "kategori": "3 sampai 5 bulan",
+   "nilai": 3
+  },
+  "semenjak banyak tetangga yang pake sibel": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "seminggu sekali sebulan 2-3 kali": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "sepanjang tahun": {
+   "kategori": "12 bulan atau lebih",
+   "nilai": 12
+  },
+  "sepanjang tahun pada periode yang disebutkan sebelumnya": {
+   "kategori": "12 bulan atau lebih",
+   "nilai": 12
+  },
+  "sesuai musim 6 bulanan": {
+   "kategori": "6 sampai 11 bulan",
+   "nilai": 6
+  },
+  "sesuai musim, dan aliran air dari sawah": {
+   "kategori": "Sepanjang kemarau, tanpa angka",
+   "nilai": null
+  },
+  "setahun": {
+   "kategori": "12 bulan atau lebih",
+   "nilai": 12
+  },
+  "setahunan": {
+   "kategori": "12 bulan atau lebih",
+   "nilai": 12
+  },
+  "seterusnya": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "setiap tahunnya 3 bulan": {
+   "kategori": "3 sampai 5 bulan",
+   "nilai": 3
+  },
+  "sudah 5 bulan": {
+   "kategori": "3 sampai 5 bulan",
+   "nilai": 5
+  },
+  "sudah sejak lama kualitas airnya jelek, harus difilter": {
+   "kategori": "Bukan kekeringan atau saat musim hujan",
+   "nilai": null
+  },
+  "sudah sejak pindah kesini 5 thn lalu": {
+   "kategori": "12 bulan atau lebih",
+   "nilai": 60
+  },
+  "terkadang saja": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "tiap kemarau aja": {
+   "kategori": "Sepanjang kemarau, tanpa angka",
+   "nilai": null
+  },
+  "tiap kemarau, tahun ini masih ada lumayan meski ngerasa kecil": {
+   "kategori": "Sepanjang kemarau, tanpa angka",
+   "nilai": null
+  },
+  "tiap musim kemarau": {
+   "kategori": "Sepanjang kemarau, tanpa angka",
+   "nilai": null
+  },
+  "tidak ada": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "tidak menentu": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "tidak menentu berapa bulan dan musimnya": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "tidak sampai berbulan bulan": {
+   "kategori": "Kurang dari 1 bulan",
+   "nilai": null
+  },
+  "tidak sampai sebulan": {
+   "kategori": "Kurang dari 1 bulan",
+   "nilai": null
+  },
+  "tidak terlalu lama karena saat kekurangan air dan airnya keruh langsung membuat sumur bor di sebelahnya": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  }
+ },
+ "a_jumlah_musim_masalah": {
+  "-": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "1": {
+   "kategori": "1 kali",
+   "nilai": 1
+  },
+  "1 kali": {
+   "kategori": "1 kali",
+   "nilai": 1
+  },
+  "1 kali (frekuensi bulanan)": {
+   "kategori": "1 kali",
+   "nilai": 1
+  },
+  "1 kali kemarau": {
+   "kategori": "1 kali",
+   "nilai": 1
+  },
+  "1 kali kemarau dan mati listrik": {
+   "kategori": "1 kali",
+   "nilai": 1
+  },
+  "1 kali kemarau tapi tidak berdampak masalah": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "1 kali musim kemarau": {
+   "kategori": "1 kali",
+   "nilai": 1
+  },
+  "1 kali musim kemarau. nyuci dicicil sedikit demi sedikit (kondisional), masak tidak ditunda": {
+   "kategori": "1 kali",
+   "nilai": 1
+  },
+  "1 kali pas 2022 tadi": {
+   "kategori": "1 kali",
+   "nilai": 1
+  },
+  "1 kali pas seminggu itu": {
+   "kategori": "1 kali",
+   "nilai": 1
+  },
+  "1 kali saat musim kemarau itu saja": {
+   "kategori": "1 kali",
+   "nilai": 1
+  },
+  "1 kali saja": {
+   "kategori": "1 kali",
+   "nilai": 1
+  },
+  "1 kemarau": {
+   "kategori": "1 kali",
+   "nilai": 1
+  },
+  "1 musim kemarau": {
+   "kategori": "1 kali",
+   "nilai": 1
+  },
+  "1-2 kali dalam tahun tersebut sebelumnya, berpengaruh ke kebutuhan rumah tangga": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "10": {
+   "kategori": "Setiap tahun",
+   "nilai": 10
+  },
+  "10 (1 tahun sekali)": {
+   "kategori": "Setiap tahun",
+   "nilai": 10
+  },
+  "10 kali": {
+   "kategori": "Setiap tahun",
+   "nilai": 10
+  },
+  "2": {
+   "kategori": "2 sampai 3 kali",
+   "nilai": 2
+  },
+  "2 kali": {
+   "kategori": "2 sampai 3 kali",
+   "nilai": 2
+  },
+  "2 kali kemarau": {
+   "kategori": "2 sampai 3 kali",
+   "nilai": 2
+  },
+  "2 tahun frekuensi tahunannya selama 3 bulan": {
+   "kategori": "2 sampai 3 kali",
+   "nilai": 2
+  },
+  "3": {
+   "kategori": "2 sampai 3 kali",
+   "nilai": 3
+  },
+  "3 kali": {
+   "kategori": "2 sampai 3 kali",
+   "nilai": 3
+  },
+  "3 kali kemarau": {
+   "kategori": "2 sampai 3 kali",
+   "nilai": 3
+  },
+  "5": {
+   "kategori": "4 sampai 9 kali",
+   "nilai": 5
+  },
+  "5 kali": {
+   "kategori": "4 sampai 9 kali",
+   "nilai": 5
+  },
+  "6": {
+   "kategori": "4 sampai 9 kali",
+   "nilai": 6
+  },
+  "6 bulan terakhir": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "9": {
+   "kategori": "4 sampai 9 kali",
+   "nilai": 9
+  },
+  "ada pengeluaran tambahan karena harus bayar air": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "air dan pendapatan ( pembeli jadi malas karena panas untuk beli)": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "air dikit": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "air jadi berkurang": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "air mati": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "air untuk kebutuhan sehari2 dalam setahun.": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "airnya berminyak gitu kualitasnya zat karat besi. harus pake filter": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "aktivitas rumah terganggu": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "aktivitas sehari2 aja yang terganggu": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "aman": {
+   "kategori": "Tidak pernah",
+   "nilai": 0
+  },
+  "baru tahun ini": {
+   "kategori": "1 kali",
+   "nilai": 1
+  },
+  "berdampak akibat musim hujan, bukan kemarau": {
+   "kategori": "Tidak pernah",
+   "nilai": 0
+  },
+  "berdampak pada panen, karena mengurusi sawah": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "bermasalah ke air": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "bermasalah ke pendapatan karena berjualan": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "berpengaruh": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "berpengaruh air di rumah jadi kecil": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "berpengaruh jadi sedikit airnya": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "berpengaruh ke keseharian saja": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "berpengaruh ke panen, pendapatan": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "berpengaruh ke pendapatan": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "berpngaruh": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "cukup mengganggu": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "dampak ke penyakit orangtua dan anak anak": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "dihemat-hemat air, bahkan sampe harus ambil dari kali. dari sumur airnya kuning jadi laporan ke kelurahan lalu dapet bantuan tangki air": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "ganggu aktivitas aja": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "ganggu aktivitas sehari2": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "ganggu aktivitas sehari2 aja": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "ganggu ke aktivitas sehari2": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "hanya terdampak ketika musim kemarau jadi kecil airnya": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "hemat buat nyuci, tapi kalau air sudah penuh stop dulu": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "hemat-hemat nyuci": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "iya": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "iya jadi sedikit air": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "jadi kesulitan untuk masak dan mandi jadi harus beli": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "jadi sulit masak, cucian terhambat, jadi hanya mandi atau buang air": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "ke aktivitas sehari2 aja": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "ke kehidupan sehari2 aja": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "kekurangan air, jadi harus ada pengeluaran lebih untuk penambahan air dari sungai": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "makin parah saat musim kemarau, terus udah hujan pun tetep belum ada": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "mandi dan cuci piring terhambat": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "masalah pada pendapatan": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "masalahnya sampe harus hemat-hemat air": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "memengaruhi ke pendapatan, sesuai kondisi kekeringannya": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "memengaruhi pada penyiraman tanaman": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "mengirit penggunaan air": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "menibulkan kerugian pada lahan pertanian": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "musim hujan": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "musim kemarau sering kekeringan air": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "ngaruh": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "ngaruh jadi irit": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "ngaruh ke perkebunan": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "nyuci dihemat-hemat": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "pengaruh": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "pengaruh ke kebun dan pendapatan": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "pengeluaran jadi bertambah": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "perekonomian jadi daya beli kurang, karena sayuran naik harganya": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "saat kemarau": {
+   "kategori": "Setiap tahun",
+   "nilai": 10
+  },
+  "sama seperti jawaban sebelumnya, berdasarkan periode musim kemaraunya": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "sangat memengaruhi hasil panen, menunggu hujan, memengaruhi pendapatan": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "sepanjang disini tuh paling nimbulin gatel2 aja ke tetehnya": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "sepanjang hari, karena air kotor": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "sepanjang musim kemarau": {
+   "kategori": "Setiap tahun",
+   "nilai": 10
+  },
+  "sepanjang tahun": {
+   "kategori": "Setiap tahun",
+   "nilai": 10
+  },
+  "sepanjang tahun pindah kesini": {
+   "kategori": "Setiap tahun",
+   "nilai": 10
+  },
+  "sering": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "sering terjadi": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "setahun sekali": {
+   "kategori": "Setiap tahun",
+   "nilai": 10
+  },
+  "setiap bulan kemarau": {
+   "kategori": "Setiap tahun",
+   "nilai": 10
+  },
+  "setiap musim kemarau tiap tahun": {
+   "kategori": "Setiap tahun",
+   "nilai": 10
+  },
+  "setiap tahun ada frekuensi nya": {
+   "kategori": "Setiap tahun",
+   "nilai": 10
+  },
+  "setiap tahun selalu ada fasenya": {
+   "kategori": "Setiap tahun",
+   "nilai": 10
+  },
+  "sudah 3 kali kemarau airnya bau koco.": {
+   "kategori": "2 sampai 3 kali",
+   "nilai": 3
+  },
+  "tahun ini paling parah selama 4-5 bulan": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "terdampak": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "tergantung cuaca, kalau kemarau jadi rendah debit airnya": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  },
+  "tiap kemarau selalu sedikit airnya tidak spt musim hujan, kalau di rumah sebelumnya bnr2 sampai gak ada": {
+   "kategori": "Setiap tahun",
+   "nilai": 10
+  },
+  "tiap tahun musim kemarau air selalu kecil": {
+   "kategori": "Setiap tahun",
+   "nilai": 10
+  },
+  "tidak": {
+   "kategori": "Tidak pernah",
+   "nilai": 0
+  },
+  "tidak ada": {
+   "kategori": "Tidak pernah",
+   "nilai": 0
+  },
+  "tidak ada jadwal tertentu sesuai jawaban sebelumnya": {
+   "kategori": "Tidak jelas",
+   "nilai": null
+  },
+  "tidak berpengaruh": {
+   "kategori": "Tidak pernah",
+   "nilai": 0
+  },
+  "tidak menimbulkan masalah": {
+   "kategori": "Tidak pernah",
+   "nilai": 0
+  },
+  "tidak menimbulkan masalah serius": {
+   "kategori": "Tidak pernah",
+   "nilai": 0
+  },
+  "tidak ngaruh": {
+   "kategori": "Tidak pernah",
+   "nilai": 0
+  },
+  "tidak serius": {
+   "kategori": "Tidak pernah",
+   "nilai": 0
+  },
+  "tidak serius utk peternakan dan pertanian": {
+   "kategori": "Tidak pernah",
+   "nilai": 0
+  },
+  "tidak terlalu berdampak, mencuci pun tetap mencuci saja": {
+   "kategori": "Tidak pernah",
+   "nilai": 0
+  },
+  "tidak terlalu merasa terdampak, soalnya airnya gak ada di malam hari pun kadang": {
+   "kategori": "Tidak pernah",
+   "nilai": 0
+  },
+  "waktu berhenti air pdam lama, tapi bayar tetap": {
+   "kategori": "Menjawab dampak, bukan jumlah",
+   "nilai": null
+  }
+ },
+ "a_bandingkan_10_tahun": {
+  "10 tahun lalu lebih mending sekarang parah": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih parah"
+  },
+  "ada jadwal tertentu justru misal pagi ngalir, nanti siangnya distop, seperti itu. dampaknya menjadi kekurangan air (gak tiap saat ada)": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Tidak disebut"
+  },
+  "baru 2 tahun tinggal disini": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Tidak disebut"
+  },
+  "baru saat tahun ini terjadi. dampaknya lebih parah": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih parah"
+  },
+  "baru sekali mengalami dan baru sebentar tinggal di sini": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Tidak disebut"
+  },
+  "baru tahun ini parah": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih parah"
+  },
+  "baru terjadi di bulan ini lebih parah dan airnya benar2 mati": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih parah"
+  },
+  "dampaknya lebih parah, frequensinya agak sering": {
+   "frekuensi": "Lebih sering",
+   "dampak": "Lebih parah"
+  },
+  "dampaknya lebih parah, lebih sering mati air": {
+   "frekuensi": "Lebih sering",
+   "dampak": "Lebih parah"
+  },
+  "dulu banyak air, akhir2 ini kesulitan": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih parah"
+  },
+  "dulu lebih lancar": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih parah"
+  },
+  "dulu lebih parah": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih ringan"
+  },
+  "frekuensi kurang lebih sama, dampaknya tidak terlalu parah": {
+   "frekuensi": "Sama",
+   "dampak": "Tidak disebut"
+  },
+  "frekuensi lebih baik, meski skrg kemarau tp biasa gak ada air krna pipanya rusak/bocor aja gapernah yg kayak kering banget": {
+   "frekuensi": "Lebih jarang",
+   "dampak": "Tidak disebut"
+  },
+  "frekuensi lebih parah karena air ga sampai ke lantai 2 dan jd kecil": {
+   "frekuensi": "Lebih sering",
+   "dampak": "Tidak disebut"
+  },
+  "frekuensi sama aja": {
+   "frekuensi": "Sama",
+   "dampak": "Tidak disebut"
+  },
+  "frekuensi tiap tahun makin parah": {
+   "frekuensi": "Lebih sering",
+   "dampak": "Tidak disebut"
+  },
+  "frekuensinya dan dampaknya makin parah": {
+   "frekuensi": "Lebih sering",
+   "dampak": "Lebih parah"
+  },
+  "frekuensinya lebih sering, masalahnya agak parah karena nambah uang bayar": {
+   "frekuensi": "Lebih sering",
+   "dampak": "Lebih parah"
+  },
+  "frekuensinya sama dampaknya tidak terlalu parah": {
+   "frekuensi": "Sama",
+   "dampak": "Tidak disebut"
+  },
+  "jarang": {
+   "frekuensi": "Lebih jarang",
+   "dampak": "Tidak disebut"
+  },
+  "jauh, lebih parah frekuensi air munculnya": {
+   "frekuensi": "Lebih sering",
+   "dampak": "Tidak disebut"
+  },
+  "kadang kadang, menimbulkan masalah tidak terlalu parah": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Tidak disebut"
+  },
+  "kadang-kadang": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Tidak disebut"
+  },
+  "kalau musim kemarau pasti selalu menurun airnya. daerah sini dulunya sawah, sawah di sini hampir 90% jelek. kecuali yang punya sumur dalamnya lebih dari 40 m, kualitasnya lebih baik": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Tidak disebut"
+  },
+  "karena masuk musim hujan sudah mulai membaik": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Tidak disebut"
+  },
+  "kondisi lebih parah sekarang": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih parah"
+  },
+  "kurang baik": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih parah"
+  },
+  "kurang lebih jarang, dampaknya parah": {
+   "frekuensi": "Lebih jarang",
+   "dampak": "Lebih parah"
+  },
+  "kurang lebih sama": {
+   "frekuensi": "Sama",
+   "dampak": "Tidak disebut"
+  },
+  "kurang lebih sama airnya kotor saat musim hujan": {
+   "frekuensi": "Sama",
+   "dampak": "Tidak disebut"
+  },
+  "kurang lebih sama berulang terus": {
+   "frekuensi": "Sama",
+   "dampak": "Tidak disebut"
+  },
+  "kurang lebih sama, dampak agak parah": {
+   "frekuensi": "Sama",
+   "dampak": "Lebih parah"
+  },
+  "kurang lebih sama, kekeringan hanya terjadi saat ada permasalahan di pipa saja.": {
+   "frekuensi": "Sama",
+   "dampak": "Tidak disebut"
+  },
+  "lebih baik": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih ringan"
+  },
+  "lebih baik dan dampaknya tidak parah, air sudah besar, keluar cepat, dan bening airnya": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih ringan"
+  },
+  "lebih baik sekarang": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih ringan"
+  },
+  "lebih baik, akhir-akhir ini lancar, karena jarang hujan. dampaknya tidak terlalu parah kalau tidak musim hujan, intinya gimana pemakaiannya aja": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih ringan"
+  },
+  "lebih baik, dampaknya tidak terlalu parah": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih ringan"
+  },
+  "lebih baik, karena sudah dapat bantuan dari kakak": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih ringan"
+  },
+  "lebih berkurang": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Tidak disebut"
+  },
+  "lebih buruk": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih parah"
+  },
+  "lebih dering": {
+   "frekuensi": "Lebih sering",
+   "dampak": "Tidak disebut"
+  },
+  "lebih jarang": {
+   "frekuensi": "Lebih jarang",
+   "dampak": "Tidak disebut"
+  },
+  "lebih jarang karena sekarang mah lancar": {
+   "frekuensi": "Lebih jarang",
+   "dampak": "Lebih ringan"
+  },
+  "lebih jarang, agak parah": {
+   "frekuensi": "Lebih jarang",
+   "dampak": "Lebih parah"
+  },
+  "lebih jarang, dampak parah": {
+   "frekuensi": "Lebih jarang",
+   "dampak": "Lebih parah"
+  },
+  "lebih jarang, dampak parahh": {
+   "frekuensi": "Lebih jarang",
+   "dampak": "Lebih parah"
+  },
+  "lebih jarang, dampaknya lebih kepada waktu penggunaan": {
+   "frekuensi": "Lebih jarang",
+   "dampak": "Tidak disebut"
+  },
+  "lebih jarang, lebih parah": {
+   "frekuensi": "Lebih jarang",
+   "dampak": "Lebih parah"
+  },
+  "lebih jarang, lumayan parah": {
+   "frekuensi": "Lebih jarang",
+   "dampak": "Lebih parah"
+  },
+  "lebih mending": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih ringan"
+  },
+  "lebih mending sekarang": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih ringan"
+  },
+  "lebih mendingan": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih ringan"
+  },
+  "lebih parah": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih parah"
+  },
+  "lebih parah sekarang": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih parah"
+  },
+  "lebih parah sekarang (kualitasnya), dulu air dari sumber air di rumah masih bagus": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih parah"
+  },
+  "lebih parah setahun kebelakang": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih parah"
+  },
+  "lebih sering": {
+   "frekuensi": "Lebih sering",
+   "dampak": "Tidak disebut"
+  },
+  "lebih sering dan dampaknya lebih parah": {
+   "frekuensi": "Lebih sering",
+   "dampak": "Lebih parah"
+  },
+  "lebih sering terjadi dan dampaknya lebih parah": {
+   "frekuensi": "Lebih sering",
+   "dampak": "Lebih parah"
+  },
+  "lebih sering terjadi, dampaknya jadi nampung air": {
+   "frekuensi": "Lebih sering",
+   "dampak": "Tidak disebut"
+  },
+  "lebih sering terjadi, dampaknya lebih parah": {
+   "frekuensi": "Lebih sering",
+   "dampak": "Lebih parah"
+  },
+  "lebih sering terjadi, dampaknya saat ini tidak terlalu parah, kecuali 4 tahun ke belakang": {
+   "frekuensi": "Lebih sering",
+   "dampak": "Tidak disebut"
+  },
+  "lebih sering terjadi. dampaknya lebih parah. aktivitas yg berhubungan dengan air jadi kondisional": {
+   "frekuensi": "Lebih sering",
+   "dampak": "Lebih parah"
+  },
+  "lebih sering, agak lumayan parah": {
+   "frekuensi": "Lebih sering",
+   "dampak": "Lebih parah"
+  },
+  "lebih sering, dampaknya lebih parah": {
+   "frekuensi": "Lebih sering",
+   "dampak": "Lebih parah"
+  },
+  "makin baik": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih ringan"
+  },
+  "makin biasa aja": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Tidak disebut"
+  },
+  "makin meningkat kekeringannya": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih parah"
+  },
+  "makin parah": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih parah"
+  },
+  "makin parah karena jdi kering, baru gnti ke pam": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih parah"
+  },
+  "nambah parah": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih parah"
+  },
+  "paling parah 2020, makin kesini sudah lebih baik dibanding 2020": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih ringan"
+  },
+  "paling parah sekarang": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih parah"
+  },
+  "sama": {
+   "frekuensi": "Sama",
+   "dampak": "Tidak disebut"
+  },
+  "sama aja": {
+   "frekuensi": "Sama",
+   "dampak": "Tidak disebut"
+  },
+  "sama aja, dampak kurang lebih sama": {
+   "frekuensi": "Sama",
+   "dampak": "Sama"
+  },
+  "sama saja": {
+   "frekuensi": "Sama",
+   "dampak": "Tidak disebut"
+  },
+  "sama saja frekuensi nya setiap tahun": {
+   "frekuensi": "Sama",
+   "dampak": "Tidak disebut"
+  },
+  "sedikit membaik": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih ringan"
+  },
+  "sekarang lebih baik": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih ringan"
+  },
+  "sekarang lebih parah": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih parah"
+  },
+  "sekarang lebih parah dibanding 10 tahun yg lalu": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih parah"
+  },
+  "sekarang lebih parah dibanding dulu": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih parah"
+  },
+  "sekarang sudah lebih baik": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih ringan"
+  },
+  "sekarang tidak parah lagi, dulu parah saat masih memakai sumur": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih ringan"
+  },
+  "semakin parah": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih parah"
+  },
+  "sering": {
+   "frekuensi": "Lebih sering",
+   "dampak": "Tidak disebut"
+  },
+  "sering dan makin parah": {
+   "frekuensi": "Lebih sering",
+   "dampak": "Lebih parah"
+  },
+  "sering, dan lebih parah": {
+   "frekuensi": "Lebih sering",
+   "dampak": "Lebih parah"
+  },
+  "sesuai musim dan parah": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih parah"
+  },
+  "sudah tahun lalu sekitar bulan juni/juli air tidak ada sampai ikut ke masjid, sekarang sudah membaik": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih ringan"
+  },
+  "tahun ini lebih parah, dampaknya juga": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih parah"
+  },
+  "tergantung kondisi hujan": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Tidak disebut"
+  },
+  "tiap tahun makin baik": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Lebih ringan"
+  },
+  "tidak ada": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Tidak disebut"
+  },
+  "tidak ada dampak tertentu": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Tidak disebut"
+  },
+  "tidak parah": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Tidak disebut"
+  },
+  "tidak terlalu sering": {
+   "frekuensi": "Tidak disebut",
+   "dampak": "Tidak disebut"
+  }
+ }
+}

@@ -1,0 +1,614 @@
+{
+ "pembuka": {
+  "id": "2c727538557f",
+  "en": "# RICD micro-level drought analysis, Bandung Raya\n\nResults come from an unweighted quota sample: they describe respondents, not the population, and show associations,\nnot cause and effect."
+ },
+ "daftar_isi": {
+  "id": "6cde6d4ba366",
+  "en": "Table of contents"
+ },
+ "kembali": {
+  "id": "58e999b0ef2e",
+  "en": "Back to table of contents"
+ },
+ "ringkas": {
+  "id": "0a9ddf6e3f8e",
+  "en": "**Data:** 428 submissions, 400 final, 24 reserve, 4 excluded."
+ },
+ "judul:1": {
+  "id": "b5b58b20e969",
+  "en": "Survey status"
+ },
+ "pengantar:1": {
+  "id": "4a08b3eec539",
+  "en": "This section shows survey progress against the quota of 400 final respondents, by village.\n\nEach village x track x sex cell is filled first. Surplus in cells that are already full, for example Track B, is used to fill the remaining total target of the same village and is not moved to another village."
+ },
+ "narasi_survei.capaian_desa": {
+  "id": "22196c9461db",
+  "en": "Final respondents: 400 of a target of 400 (100%); 24 reserve and 4 excluded out of 428 submissions. 11 of 11 villages have reached the village target."
+ },
+ "judul:2": {
+  "id": "37c3d8370358",
+  "en": "Respondent profile"
+ },
+ "pengantar:2": {
+  "id": "785d0555b331",
+  "en": "This section describes who the respondents are: occupation of the household head, education, main water source, housing status, social protection, age, household size, and length of residence. Each variable is shown for all respondents, then by regency/city and by village/kelurahan.\n\nOccupation, education, water source, housing status, and social protection were entered by enumerators as free text, then grouped by keyword (the list of entries per category is in profil.xlsx, sheet kategori). Differences between groups were tested with chi-square; at village level n is about 33 to 39 per village, so small gaps are not read as differences."
+ },
+ "narasi_survei.profil_donut": {
+  "id": "f2014eaa5767",
+  "en": "Respondent composition: the most common occupation of the household head is trade and own business (27%); the most common highest education of a household member is SMA/SMK (senior high school) (57%); the most common main water source is drilled well/electric pump (40%); the most common housing and land status is owned (67%); the most common social protection status is having it (BPJS, social assistance) (81%); the most common respondent age is 45-59 (33%); the most common household size is 3-4 (50%); the most common length of residence in the village (years) is 30+ (44%)."
+ },
+ "narasi_survei.profil_01": {
+  "id": "67d91f932ca1",
+  "en": "Occupation of the household head: most common is trade and own business (27%), followed by not working, homemaking, retired (20%); n = 400. Categories come from free-text entries grouped by keyword."
+ },
+ "narasi_survei.profil_01_kabupaten": {
+  "id": "ed12a4c74a7f",
+  "en": "The largest difference is in agriculture and livestock: 12% in West Bandung Regency (n = 141) and 1% in Bandung City (n = 101). The distribution of household head occupation differs significantly between groups (chi-square p = 0.038)."
+ },
+ "narasi_survei.profil_01_desa": {
+  "id": "75da2720f64b",
+  "en": "The largest difference is in laborers and daily workers: 33% in Mekarwangi (n = 36) and 9% in Sukajaya (n = 35). The distribution of household head occupation differs significantly between groups (chi-square p = 0.013)."
+ },
+ "narasi_survei.profil_02": {
+  "id": "07a099d41a36",
+  "en": "Highest education of a household member: most common is SMA/SMK (senior high school) (57%), followed by S1 (bachelor's degree) (23%); n = 400. Categories come from free-text entries grouped by keyword."
+ },
+ "narasi_survei.profil_02_kabupaten": {
+  "id": "34f8607bf2ce",
+  "en": "The largest difference is in SMA/SMK: 60% in Bandung City (n = 101) and 53% in Bandung Regency (n = 158). The distribution of highest education of a household member does not differ significantly between groups (chi-square p = 0.813)."
+ },
+ "narasi_survei.profil_02_desa": {
+  "id": "0eaaa7a5c757",
+  "en": "The largest difference is in S1: 38% in Baleendah (n = 39) and 8% in Mekarwangi (n = 36). The distribution of highest education of a household member differs significantly between groups (chi-square p = 0.011)."
+ },
+ "narasi_survei.profil_03": {
+  "id": "266ced66a247",
+  "en": "Main water source: most common is drilled well/electric pump (40%), followed by PDAM/piped water (27%); n = 400. Categories come from free-text entries grouped by keyword."
+ },
+ "narasi_survei.profil_03_kabupaten": {
+  "id": "c28b56351263",
+  "en": "The largest difference is in drilled well/electric pump: 51% in Bandung Regency (n = 158) and 23% in West Bandung Regency (n = 141). The distribution of main water source differs significantly between groups (chi-square p < 0.001)."
+ },
+ "narasi_survei.profil_03_desa": {
+  "id": "f03d1280cb2f",
+  "en": "The largest difference is in PDAM/piped water: 97% in Jayagiri (n = 36) and 0% in Sukajaya (n = 35). The distribution of main water source differs significantly between groups (chi-square p < 0.001)."
+ },
+ "narasi_survei.profil_04": {
+  "id": "002f5409eb81",
+  "en": "Housing and land status: most common is owned (67%), followed by rented/leased (21%); n = 400. Categories come from free-text entries grouped by keyword."
+ },
+ "narasi_survei.profil_04_kabupaten": {
+  "id": "27237186df35",
+  "en": "The largest difference is in owned: 72% in West Bandung Regency (n = 141) and 53% in Bandung City (n = 101). The distribution of housing and land status differs significantly between groups (chi-square p = 0.049)."
+ },
+ "narasi_survei.profil_04_desa": {
+  "id": "6df727e526a0",
+  "en": "The largest difference is in owned: 89% in Mekarwangi (n = 36) and 35% in Pasirjati (n = 34). The distribution of housing and land status differs significantly between groups (chi-square p = 0.005)."
+ },
+ "narasi_survei.profil_05": {
+  "id": "358dc15279d4",
+  "en": "Social protection: most common is having it (BPJS, social assistance) (81%), followed by none (19%); n = 400. Categories come from free-text entries grouped by keyword."
+ },
+ "narasi_survei.profil_05_kabupaten": {
+  "id": "4c6996cca31b",
+  "en": "The largest difference is in none: 26% in Bandung Regency (n = 158) and 14% in Bandung City (n = 101). The distribution of social protection differs significantly between groups (chi-square p = 0.039)."
+ },
+ "narasi_survei.profil_05_desa": {
+  "id": "8e41370ce7bd",
+  "en": "The largest difference is in none: 41% in Wargamekar (n = 39) and 9% in Pasirwangi (n = 33). The distribution of social protection does not differ significantly between groups (chi-square p = 0.055)."
+ },
+ "narasi_survei.profil_06": {
+  "id": "9caa91f13adf",
+  "en": "Respondent age: most common is 45-59 (33%), followed by 30-44 (29%); n = 399."
+ },
+ "narasi_survei.profil_06_kabupaten": {
+  "id": "54c966e32d4a",
+  "en": "The largest difference is in 30-44: 36% in West Bandung Regency (n = 140) and 17% in Bandung City (n = 101). The distribution of respondent age differs significantly between groups (chi-square p < 0.001)."
+ },
+ "narasi_survei.profil_06_desa": {
+  "id": "71fa603c111f",
+  "en": "The largest difference is in 60+: 44% in Pasanggrahan (n = 34) and 14% in Cikahuripan (n = 36). The distribution of respondent age differs significantly between groups (chi-square p = 0.003)."
+ },
+ "narasi_survei.profil_07": {
+  "id": "5fb16d01b337",
+  "en": "Household size: most common is 3-4 (50%), followed by 5-6 (28%); n = 400."
+ },
+ "narasi_survei.profil_07_kabupaten": {
+  "id": "134b8ea76bab",
+  "en": "The largest difference is in 3-4: 52% in West Bandung Regency (n = 141) and 47% in Bandung Regency (n = 158). The distribution of household size does not differ significantly between groups (chi-square p = 0.891)."
+ },
+ "narasi_survei.profil_07_desa": {
+  "id": "5f1b423569f8",
+  "en": "The largest difference is in 5-6: 41% in Wargamekar (n = 39) and 13% in Baleendah (n = 39). The distribution of household size does not differ significantly between groups (chi-square p = 0.443)."
+ },
+ "narasi_survei.profil_08": {
+  "id": "d5def2245031",
+  "en": "Length of residence in the village (years): most common is 30+ (44%), followed by <5 (20%); n = 400."
+ },
+ "narasi_survei.profil_08_kabupaten": {
+  "id": "ba3d4b52fb19",
+  "en": "The largest difference is in 5-14: 23% in Bandung Regency (n = 158) and 15% in Bandung City (n = 101). The distribution of length of residence in the village (years) does not differ significantly between groups (chi-square p = 0.711)."
+ },
+ "narasi_survei.profil_08_desa": {
+  "id": "dd706714d292",
+  "en": "The largest difference is in 30+: 64% in Jayagiri (n = 36) and 22% in Cikahuripan (n = 36). The distribution of length of residence in the village (years) differs significantly between groups (chi-square p = 0.003)."
+ },
+ "judul:3": {
+  "id": "71233ee66f3e",
+  "en": "Distribution tests, normality, and difference tests"
+ },
+ "pengantar:3": {
+  "id": "aac2b5e5f00a",
+  "en": "This section checks whether the processed survey data are fit for analysis: how numeric variables are distributed, whether they are normally distributed, and whether respondent groups differ. Each variable is tested with a test suited to its distribution and type.\n\nNormality is assessed with Shapiro-Wilk, D'Agostino K2, and Anderson-Darling, together with skewness and kurtosis. Differences between groups are tested with Mann-Whitney or Kruskal-Wallis, and with Welch or ANOVA when all groups are normal. All p values are corrected with Benjamini-Hochberg, and only BH p < 0.05 is called significant.\n\nThe fit of the sample to the design quota is tested with chi-square, then item nonresponse is summarized. Results describe respondents in an unweighted quota sample, not the population."
+ },
+ "narasi_uji.distribusi": {
+  "id": "f0a19912f370",
+  "en": "All 12 numeric variables are not normally distributed. Normal means Shapiro-Wilk p >= 0.05 and |skewness| < 1. 9 variables are strongly skewed and 7 are counts. Shapiro-Wilk, D'Agostino K2, and Anderson-Darling jointly reject normality for 12 of the 12 testable variables. The most skewed distribution is Interview duration (minutes) (skewness 10.3, median 21.2, mean 74.6).\n\nMost survey variables are skewed or are counts (costs, durations, numbers of people, scores). A non-normal distribution like this is not a data defect. Logistic, ordinal, multinomial, and Poisson regression do not assume normally distributed predictors. So difference tests use non-parametric tests when normality is not met, and Welch or ANOVA only when all groups are normal. For count variables, normality tests are descriptive only and not a requirement.\n\nThe distribution is right-skewed for Months of water shortage (n = 168, median 0, mean 1.74), Monthly water cost (Rp) (n = 104, median 20000, mean 65146), Months of food shortage (n = 168, median 0, mean 0.68), Consecutive poor harvests (times) (n = 168, median 0, mean 0.25) and Members who left (people) (n = 133, median 1, mean 1.50). The distribution is nearly symmetric for Respondent age (years) (n = 400, median 47, mean 47.2). No variable in this figure passes the normality test. The largest value of Monthly water cost (Rp) is 900000, far above the median of 20000 (excess kurtosis 22); extreme values like this should be checked against the raw data."
+ },
+ "narasi_uji.distribusi_lanjut": {
+  "id": "216cdf80d509",
+  "en": "The distribution is right-skewed for Number of adaptation strategies (n = 168, median 3, mean 3.48), Impact score (0 to 5) (n = 400, median 0, mean 0.87), Interview duration (minutes) (n = 400, median 21.2, mean 74.6) and Form completeness (%) (n = 400, median 93.3, mean 94.6). The distribution is nearly symmetric for Household size (n = 400, median 4, mean 4.20) and Length of residence in the village (years) (n = 400, median 25.5, mean 27.5). No variable in this figure passes the normality test. The largest value of Interview duration (minutes) is 4248, far above the median of 21.2 (excess kurtosis 111); extreme values like this should be checked against the raw data."
+ },
+ "narasi_uji.qq": {
+  "id": "5fa20505725b",
+  "en": "Points move away from the line in the right tail for Months of water shortage, Monthly water cost (Rp), Months of food shortage, Consecutive poor harvests (times) and Members who left (people). Points curve without strong skewness for Respondent age (years) (excess kurtosis -0.9, peak flatter than normal). Points form steps for Months of water shortage, Months of food shortage, Consecutive poor harvests (times) and Members who left (people), a feature of count variables with many tied values."
+ },
+ "narasi_uji.qq_lanjut": {
+  "id": "28acbe2fe90d",
+  "en": "Points move away from the line in the right tail for Number of adaptation strategies, Impact score (0 to 5), Interview duration (minutes) and Form completeness (%). Points curve without strong skewness for Household size (excess kurtosis 2.7, tails heavier than normal) and Length of residence in the village (years) (excess kurtosis -1.1, peak flatter than normal). Points form steps for Household size, Number of adaptation strategies and Impact score (0 to 5), a feature of count variables with many tied values."
+ },
+ "narasi_uji.uji_beda": {
+  "id": "b56f0da8d9c7",
+  "en": "36 tests were run on 12 variables across 3 groupings, with Benjamini-Hochberg (BH) correction. Rank tests (Mann-Whitney or Kruskal-Wallis) were the primary test in 36 tests, that is, where a group was not normal or variances were not homogeneous; Welch or ANOVA was the primary test in 0 tests. 9 of 36 tests were significant (p BH < 0.05).\n\nLength of residence in the village (years) differed by sample track (Mann-Whitney U, p BH < 0.001, epsilon squared 0.28, large effect, rank-biserial r -0.62, Cohen's d -1.19); the highest rank was in Track B and the lowest in Track A. Response completeness (%) differed by sample track (Mann-Whitney U, p BH < 0.001, epsilon squared 0.17, large effect, rank-biserial r -0.47, Cohen's d -0.22); the highest rank was in Track B and the lowest in Track A. Impact score (0 to 5) differed by regency/city (Kruskal-Wallis, p BH < 0.001, epsilon squared 0.14, large effect); the highest rank was in Bandung City and the lowest in West Bandung. Months of water shortage differed by regency/city (Kruskal-Wallis, p BH = 0.002, epsilon squared 0.10, medium effect); the highest rank was in Bandung City and the lowest in Bandung Regency. Monthly water cost (Rp) differed by sample track (Mann-Whitney U, p BH = 0.019, epsilon squared 0.08, medium effect, rank-biserial r -0.32, Cohen's d -0.49); the highest rank was in Track B and the lowest in Track A. Response completeness (%) differed by regency/city (Kruskal-Wallis, p BH < 0.001, epsilon squared 0.07, medium effect); the highest rank was in Bandung Regency and the lowest in West Bandung. The other 3 significant tests are in the uji_beda sheet. 2 of the 9 significant tests had a small or negligible effect (epsilon squared < 0.06), so statistical significance does not necessarily mean a large difference. Interview duration or response completeness differed by sample track and regency/city; interview implementation in those groups should be checked.\n\nParametric and non-parametric tests gave different verdicts in 3 of the 36 tests that have both. Variances between groups differed (Levene p < 0.05) in 10 comparisons; Welch and rank tests do not assume equal variances.\n\nPost hoc Mann-Whitney tests with BH correction on Impact score (0 to 5) by regency/city found differing pairs: Bandung Regency and West Bandung (p BH < 0.001) and Bandung City and West Bandung (p BH < 0.001). Post hoc Mann-Whitney tests with BH correction on Months of water shortage by regency/city found differing pairs: Bandung Regency and Bandung City (p BH < 0.001) and Bandung City and West Bandung (p BH = 0.031). Post hoc Mann-Whitney tests with BH correction on Response completeness (%) by regency/city found differing pairs: Bandung Regency and West Bandung (p BH < 0.001) and Bandung City and West Bandung (p BH < 0.001). Post hoc Mann-Whitney tests with BH correction on Interview duration (minutes) by regency/city found differing pairs: Bandung Regency and West Bandung (p BH < 0.001) and Bandung City and West Bandung (p BH < 0.001). These differences describe the respondents in the sample and cannot be generalized to the population."
+ },
+ "narasi_uji.kecocokan": {
+  "id": "60eadd385cd2",
+  "en": "Final respondents: 400 of a target of 400 (100%). This test compares proportions, not counts, against the quota proportions. By sample track, the composition of final respondents matches the quota (chi-square = 3.61, df = 1, p = 0.057). By sex, the composition of final respondents matches the quota (chi-square = 0.64, df = 1, p = 0.424). By subdistrict, the composition of final respondents matches the quota (chi-square = 0.00, df = 2, p = 1.000). Of the 45 items without display conditions, none were blank among respondents who answered their section. Median response completeness was 93.3%."
+ },
+ "narasi_uji.margin": {
+  "id": "ee84f5d93f1b",
+  "en": "The margin of error was calculated with the sample design formula, e = square root of (1/n - 1/N), on final respondents. Pooled across the three locations: n = 400, margin 5.0%, which meets the 5% target. At the location level, Baleendah (8.0%), Ujungberung (9.9%) and Lembang (8.4%) meet the 10% target. At the regency or city level, Bandung Regency (8.0%), Bandung City (10.0%) and West Bandung Regency (8.4%) meet the 10% target. If the full quota is filled (n = 420), the pooled margin becomes 4.9%, and at the final target of 400 respondents the pooled margin is 5.0%. At the full quota, all locations meet the 10% target. With the design effect of clustering by village (ICC 0.05, an average of 36 respondents per village), the pooled DEFF is 2.77, the effective n is 144, and the pooled margin is 8.3%; no level meets the target under this calculation. This figure is indicative only. The sample is quota-based and not random, so the margin of error indicates the adequacy of the number of respondents, not a strict inferential error bound."
+ },
+ "narasi_uji.kelayakan": {
+  "id": "76f3273a7664",
+  "en": "The data are fit for further analysis: the composition of final respondents matches the quota by sample track, sex and subdistrict, and there is no item nonresponse on questions without display conditions.\n\nA non-normal distribution does not prevent analysis: logistic, ordinal, multinomial, and Poisson models do not assume normally distributed predictors. Rank tests were used in 36 of 36 difference tests, where normality was not met.\n\nExtreme values in Monthly water cost (Rp) and Interview duration (minutes) should be checked against the raw data before they are used as model variables, for example with a log transformation or a reported trimming."
+ },
+ "judul:4": {
+  "id": "4ac1a7434bcd",
+  "en": "Drought profile and impacts"
+ },
+ "pengantar:4": {
+  "id": "f069ded96bf4",
+  "en": "This section describes respondents affected by drought and the forms of impact on water, income, harvests, services, adaptation, assistance, and mobility.\n\nImpact questions (code b_) were answered only by households that reported having been affected. Percentages in the impact and adaptation charts are calculated from that group only, not from all respondents. Mobility questions (code c_) were asked of all respondents, except where noted in the findings.\n\nResults come from an unweighted quota sample. The charts describe respondents, not the population."
+ },
+ "narasi_survei.frek_q_pernah_terdampak": {
+  "id": "d07e12435ad8",
+  "en": "Base: respondents who answered, n = 400. Households that reported having been affected by drought: 168 of 400 (42%, 95% Wilson CI 37% to 47%). Percentages come from an unweighted quota sample, so they describe respondents, not the population."
+ },
+ "narasi_survei.sejarah_tahun": {
+  "id": "94a4683e6c4b",
+  "en": "Of the 168 households that had ever been affected, 132 named a single worst year. The most frequently named year was 2026, 40% (68), followed by 2019 or earlier 10% (17) and 2025 9% (15). Another 11% (19) answered that drought was equally severe every year, and 4% (7) described other problems such as turbid water or PDAM disruptions. The survey took place during the 2026 dry season, so memories of the current year are likely stronger than those of earlier years."
+ },
+ "narasi_survei.sejarah_lama": {
+  "id": "38394b900ddb",
+  "en": "Of 168 answers, 127 gave a duration that could be counted, with a median of 5 months. The largest groups were 6 to 11 months 27% (46) and 3 to 5 months 22% (37), while 8% (14) mentioned only the whole dry season. Another 4% (7) instead described water disruptions during the rainy season or problems other than drought."
+ },
+ "narasi_survei.sejarah_jumlah": {
+  "id": "7809aa435897",
+  "en": "This question asked for the number of problematic dry seasons in 10 years. Of 168 answers, 13% (22) said every year, 19% (32) said once, and 12% (20) had never had a serious problem. Another 38% (64) answered with impacts rather than a number, so this question should be read together with the impact chart and should be reworded if the survey is repeated."
+ },
+ "narasi_survei.sejarah_frekuensi": {
+  "id": "4ad8ca462423",
+  "en": "Compared with 10 years ago, 16% (27) of households felt drought was more frequent, 17% (29) felt it was the same, and 8% (14) felt it was less frequent. Another 58% (98) did not mention frequency in their answer (n = 168)."
+ },
+ "narasi_survei.sejarah_dampak": {
+  "id": "f871ea848174",
+  "en": "On impact, 41% (69) of households rated drought as more severe now, 21% (36) as milder, and 1% (1) as the same (n = 168). Some of the milder answers mentioned a change in water source, such as switching to PDAM or drilling a borehole well."
+ },
+ "narasi_survei.sejarah_dampak_kabupaten": {
+  "id": "362ac64d53a0",
+  "en": "Percent of households rating the impact as more severe: West Bandung Regency 31% more severe (n = 26); Bandung Regency 29% more severe (n = 86); Bandung City 64% more severe (n = 56). The numbers per regency/city are small, so differences between areas should be read as indications, not tested differences."
+ },
+ "narasi_survei.frek_b_beli_air": {
+  "id": "ae72b4c0b330",
+  "en": "This question was asked only of households that reported having been affected (168 of 400 respondents); the number who answered was n = 168. Households that had to buy water: 104 of 168 (62%, 95% Wilson CI 54% to 69%)."
+ },
+ "narasi_survei.frek_b_ganti_sumber_air": {
+  "id": "9be37dd8b9d6",
+  "en": "This question was asked only of households that reported having been affected (168 of 400 respondents); the number who answered was n = 168. Households that had to switch their main water source: 85 of 168 (51%, 95% Wilson CI 43% to 58%)."
+ },
+ "narasi_survei.frek_b_pendapatan_rt": {
+  "id": "d697ab63ea85",
+  "en": "This question was asked only of households that reported having been affected (168 of 400 respondents); the number who answered was n = 168. Most common answers: About the same (62%, 104), followed by Somewhat lower (22%, 37). Households that reported lower income (somewhat, much, or almost none): 64 of 168 (38%, 95% Wilson CI 31% to 46%)."
+ },
+ "narasi_survei.frek_b_hasil_panen_hilang": {
+  "id": "9a7c43d52b72",
+  "en": "This question was asked only of households that reported having been affected (168 of 400 respondents); the number who answered was n = 168. Most common answers: None (87%, 146), followed by More than three quarters (5%, 8). Households that lost a quarter of their harvest or more: 19 of 168 (11%, 95% Wilson CI 7% to 17%)."
+ },
+ "narasi_survei.frek_b_layanan_terganggu": {
+  "id": "bf67fd618aa1",
+  "en": "This question was asked only of households that reported having been affected (168 of 400 respondents); the number who answered was n = 168. Households whose basic services were disrupted: 76 of 168 (45%, 95% Wilson CI 38% to 53%)."
+ },
+ "narasi_survei.adaptasi": {
+  "id": "6a2ce9a731df",
+  "en": "Percentages are calculated from affected households that answered (n = 168; all affected households 168). The three most frequent strategies: Buying water (65%), Reducing water use for washing, livestock, or gardens (49%), Installing or adding water storage (42%). 5 of 20 strategies were used by at least a quarter of households; the least common was used by 1%."
+ },
+ "narasi_survei.frek_b_bantuan_cukup": {
+  "id": "982f982adb08",
+  "en": "This question was asked only of households that reported having been affected (168 of 400 respondents); the number who answered was n = 51. The rest were not asked according to the questionnaire flow or did not answer. Most common answers: Partly (51%, 26), followed by Mostly (29%, 15). Households that stated assistance was sufficient (mostly or fully): 19 of 51 (37%, 95% Wilson CI 25% to 51%)."
+ },
+ "narasi_survei.frek_c_ada_pergi": {
+  "id": "96962127f311",
+  "en": "Base: respondents who answered, n = 400. Households with a member who left for one month or more: 133 of 400 (33%, 95% Wilson CI 29% to 38%). Track A (sample selected for a history of moving away) contains 184 of 400 respondents, so this percentage follows the quota sample composition and is not a population prevalence."
+ },
+ "narasi_survei.frek_c_ingin_pindah": {
+  "id": "9574035f1454",
+  "en": "Base: respondents who answered, n = 216. Households that had ever wanted or needed to move away: 13 of 216 (6%, 95% Wilson CI 4% to 10%). This question was asked only in track B, so this percentage does not represent the other track."
+ },
+ "judul:5": {
+  "id": "a3dac2b544e4",
+  "en": "Comparison between groups"
+ },
+ "pengantar:5": {
+  "id": "8186e2c0383f",
+  "en": "This section compares key indicators by sample track, regency or city, and sex. Percentages of positive answers are shown with 95% Wilson CIs, and associations between variables are tested with chi-square (Fisher for 2x2 tables with small expected counts).\n\nAll p-values are corrected with Benjamini-Hochberg (BH) across all tests. The word significant is used only for p BH < 0.05. The results are associations, not cause and effect.\n\nTrack and sample group were determined from mobility history, so their relationship with mobility indicators comes from the sample design. Small groups (n < 20) should be read with caution."
+ },
+ "narasi_survei.forest_track": {
+  "id": "8a257f655423",
+  "en": "Of 7 indicators that can be compared by sample track, 0 differed significantly between groups (p BH < 0.05). 2 mobility indicators were not calculated because they are shaped by the design. The largest difference was in switching water source, with Sample track B 56% (n = 94) compared with Sample track A 43% (n = 74), a difference of 13 percentage points, not significant (p BH = 0.313, V = 0.13)."
+ },
+ "narasi_survei.forest_kabupaten": {
+  "id": "1d403c8f5ddc",
+  "en": "Of 11 indicators that can be compared by regency/city, 4 differed significantly between groups (p BH < 0.05). The largest difference was in switching water source, with Bandung City 70% (n = 56) compared with West Bandung 27% (n = 26), a difference of 43 percentage points, significant (p BH = 0.005, V = 0.30). Also significantly different: ever affected by drought (V = 0.35); buying water (V = 0.25); a member left (V = 0.23). 1 combination of indicator and group with n < 10 is not shown in the chart."
+ },
+ "narasi_survei.forest_d_jenis_kelamin": {
+  "id": "83168a8e7e49",
+  "en": "Of 11 indicators that can be compared by sex, 0 differed significantly between groups (p BH < 0.05). The largest difference was in sufficient assistance (mostly or fully), with Female 52% (n = 21) compared with Male 27% (n = 30), a difference of 26 percentage points, not significant (p BH = 0.286, V = 0.26)."
+ },
+ "narasi_survei.asosiasi": {
+  "id": "376aeeb318e0",
+  "en": "51 of 55 tests could be calculated; 7 were significant after BH correction. Number of significant tests per breakdown variable: Sample track 1, Sample group 2, Regency/City 4, Sex 0, Household status 0. The strongest association outside the design-inherent pairs: ever affected by drought with regency/city (V = 0.35, n = 400, significant, p BH < 0.001). 3 of 4 pairs of sample track or group with mobility indicators were significant; these are partly shaped by the sample design and are not read as findings."
+ },
+ "narasi_survei.silang_b_beli_air_kabupaten": {
+  "id": "439b7c34c801",
+  "en": "Households that had to buy water by regency/city: West Bandung 46% (n = 26); Bandung Regency 56% (n = 86); Bandung City 79% (n = 56). The difference between the highest and lowest was 32 percentage points (Bandung City and West Bandung). Association test: significant (p BH = 0.035, V = 0.25, n = 168); this is an association in the sample, not cause and effect."
+ },
+ "narasi_survei.silang_b_beli_air_track": {
+  "id": "382f4a458c83",
+  "en": "Households that had to buy water by sample track: Sample track A 61% (n = 74); Sample track B 63% (n = 94). The difference between the highest and lowest was 2 percentage points (Sample track B and Sample track A). Association test: not significant (p BH = 0.922, V = 0.02, n = 168); this difference cannot yet be distinguished from chance."
+ },
+ "narasi_survei.silang_b_pendapatan_rt_kabupaten": {
+  "id": "18f52b5bdc1c",
+  "en": "Households reporting lower income (somewhat, much lower, or almost none) by regency/city: West Bandung Regency 38% (n = 26); Bandung Regency 40% (n = 86); Bandung City 36% (n = 56). The difference between the highest and lowest is 4 percentage points (Bandung Regency and Bandung City). Association test: not significant (p BH = 0.934, V = 0.04, n = 168); this difference cannot yet be distinguished from chance."
+ },
+ "narasi_survei.silang_b_pendapatan_rt_track": {
+  "id": "1bc9cb5b6084",
+  "en": "Households reporting lower income (somewhat, much lower, or almost none) by sample track: Sample track A 36% (n = 74); Sample track B 39% (n = 94). The difference between the highest and lowest is 3 percentage points (Sample track B and Sample track A). Association test: not significant (p BH = 0.854, V = 0.03, n = 168); this difference cannot yet be distinguished from chance."
+ },
+ "judul:6": {
+  "id": "67975fcdb789",
+  "en": "Thematic analysis of KII and FGD"
+ },
+ "pengantar:6": {
+  "id": "b66adcefe787",
+  "en": "This section summarizes the results of coding the KII and FGD transcripts. The questions are: which codes and themes appear most often, in which areas and session types, and which words are used.\n\nThe unit of analysis is the coded segment, that is, one piece of conversation, not a person. One segment can carry more than one code, so the number of code applications is larger than the number of unique segments. The note below each chart states the unit used.\n\nRead the numbers as counts of conversation, not as percent of participants or percent of the population. The number of sessions differs between regencies/cities, so raw counts partly reflect the number of sessions. There are few sessions, the results cannot be generalized, and the saturation curve is only a rough guide."
+ },
+ "narasi_tematik.saturasi": {
+  "id": "8c1e1e4b0038",
+  "en": "There are 68 distinct codes from 11 sessions and 1589 coded segments. The first session already contains 29 codes (43%). The last session still adds 5 new codes (7% of all codes), so the curve has not yet flattened and saturation cannot yet be claimed. Session order follows file order, not date."
+ },
+ "narasi_tematik.tema_teratas": {
+  "id": "79c2ad72f5d0",
+  "en": "There are 1589 themed segments from 11 sessions. The most frequent theme is Institutions (412 segments, 26% of themed segments, 11 of 11 sessions), followed by Policy and risk governance (384) and New codes (220). One segment can contain more than one theme, so the percentages do not add up to 100. The unit is segments, not people. All 21 themes appear in more than one session."
+ },
+ "narasi_tematik.kode_teratas": {
+  "id": "8606dd5c52b5",
+  "en": "There are 3112 code applications from 1589 unique segments, because one segment can contain several codes. There are 68 codes from 11 sessions. The most frequent codes: KELEMBAGAAN (412 segments, 11 sessions), KEBIJAKAN (384 segments, 9 sessions) and BANTUAN (211 segments, 11 sessions). These three codes account for 32% of all code applications. All 15 top codes appear in more than one session."
+ },
+ "narasi_tematik.tema_kabupaten": {
+  "id": "0f6750e49aef",
+  "en": "There are 3112 themed code applications: Bandung City 1182 (38%), Bandung Regency 1165 (37%) and West Bandung Regency 765 (25%). The largest difference is in the theme Household survey preparation (29 code applications): 69% come from Bandung City, higher than Bandung City's share of all code applications (38%). The number of sessions differs (Bandung Regency 4 sessions, Bandung City 4 sessions and West Bandung Regency 3 sessions), so differences in counts partly reflect the number of sessions, not differences in theme weight."
+ },
+ "narasi_tematik.kode_per_kabupaten": {
+  "id": "d1e72f2b2519",
+  "en": "Top code in each area: Bandung City (645 segments, 4 sessions) KELEMBAGAAN (22%); Bandung Regency (563 segments, 4 sessions) KEBIJAKAN (42%); West Bandung Regency (381 segments, 3 sessions) PRAKTIK (15%). 3 codes are in the top eight in all areas: KELEMBAGAAN, SPASIAL and SUMBER-AIR. Codes in the top eight of only one area: Bandung City (BAHAYA-LAIN); West Bandung Regency (DAMPAK-PENGHIDUPAN and PRAKTIK)."
+ },
+ "narasi_tematik.kode_jenis": {
+  "id": "9dd399919e91",
+  "en": "KII contain 2375 code applications from 9 sessions, FGD 737 from 2 sessions. The largest difference is in the code KEBIJAKAN: 16% in KII and 1% in FGD. The smallest difference is in the code SPASIAL (1.1 percentage points). Of the 12 top codes, 5 have a higher share in KII and 7 in FGD. The two session types differ in format, number of sessions, and guide, so the differences are not a fully comparable measure of weight."
+ },
+ "narasi_tematik.tema_sesi": {
+  "id": "94717ca27017",
+  "en": "There are 1589 themed segments from 11 sessions. The largest session is KII-BPBD-KotaBandung (234 segments, 15%), the smallest KII-BPBD-KBB (80 segments). 8 of 21 themes appear in all sessions. The largest difference is in the theme Household survey preparation (29 segments): 55% come from the session KII-Pasirjati, although that session accounts for only 8% of all segments."
+ },
+ "narasi_tematik.kookurensi": {
+  "id": "534a25dd70d0",
+  "en": "76% of segments contain two or more codes, so co-occurrence concerns only that portion. The most frequent pairs among the 15 top codes: KELEMBAGAAN and KEBIJAKAN (149 segments, 39% of the segments of the less frequent code); KELEMBAGAAN and BANTUAN (85 segments, 40% of the segments of the less frequent code); KEBIJAKAN and DATA-CEK (55 segments, 30% of the segments of the less frequent code). Co-occurrence shows topics discussed together, not cause and effect."
+ },
+ "narasi_tematik.awan_kii": {
+  "id": "cc334581fd77",
+  "en": "The word cloud summarises the words in KII and FGD quotes; font size follows frequency. The most prominent words are water (*air*), drought (*kekeringan*), house (*rumah*), work (*kerja*) and rain (*hujan*). The word cloud is only a quick overview; the exact figures are in the top words chart."
+ },
+ "narasi_tematik.awan_survei": {
+  "id": "04b1df6513cf",
+  "en": "This word cloud comes from 7040 open-ended survey answers from 400 households. Font size follows word frequency, so this word cloud is only a quick overview of the content of the answers."
+ },
+ "narasi_tematik.kata_teratas": {
+  "id": "19e1d2f3d1c4",
+  "en": "Most frequent words: water (*air*) (364), drought (*kekeringan*) (124), house (*rumah*) (99), work (*kerja*) (85) and rain (*hujan*) (75). Frequency falls from 364 at the first rank to 32 at rank 25. Words are counted from 1589 unique segments. Name removal uses a simple rule, so some proper names may remain."
+ },
+ "narasi_tematik.kata_khas": {
+  "id": "1fff2f3058a6",
+  "en": "Words with the highest scores: Bandung City (645 segments): water facility (*sab*), heat (*panas*), drought (*kekeringan*), impact (*dampak*) and move (*pindah*); Bandung Regency (563 segments): emergency (*darurat*), work (*kerja*), data (*data*), training (*pelatihan*) and distribution (*distribusi*); West Bandung Regency (381 segments): farmer (*petani*), rain (*hujan*), garden (*kebun*), crop (*tanaman*) and season (*musim*). Distinctive words are often local terms or place names. Read them together with their codes before drawing conclusions."
+ },
+ "narasi_tematik.peta_kata_tema": {
+  "id": "77e14d419717",
+  "en": "The highest word and theme pairs: water (*air*) in Water sources (52% of 181 segments); water (*air*) in Assistance (27% of 211 segments); water (*air*) in Drought coping practices (27% of 218 segments). The word water (*air*) is the most evenly spread, on average 19% of segments across 10 themes, so it does little to distinguish themes."
+ },
+ "judul:7": {
+  "id": "d5673ed087a7",
+  "en": "Triangulation of survey and KII/FGD"
+ },
+ "pengantar:7": {
+  "id": "f2ab8831c53a",
+  "en": "This section brings the household survey together with the KII and FGD. Each code in the codebook is paired with one or more survey indicators, and the survey percent positive is then compared with the number of qualitative segments for that code.\n\nTwo sources that point in the same direction add confidence, while those that do not align become material for further inquiry. The survey counts percent of households and the qualitative data counts segments, so the two are compared by rank or median, not by raw numbers.\n\nQualitative weight depends on the interview guide and the number of sessions. A topic that appears rarely is not necessarily less important. The relationships shown are associations, not cause and effect."
+ },
+ "narasi_tematik.triangulasi": {
+  "id": "508de8d3a6b2",
+  "en": "Survey percent positive is highest for SUMBER-AIR (49%) and lowest for DAMPAK-PANGAN (11%). Segments are most numerous for BANTUAN (211) and fewest for DAMPAK-PANGAN (18). The ranking of survey percent and segment count tends to align (Spearman's rho = 0.75, 7 codes), so this is only a rough picture. The smallest number of survey answers among the indicators is 51. Percent positive comes from different indicators, so it is not comparable across codes. Segment count depends on the interview guide and the number of sessions."
+ },
+ "narasi_tematik.konvergensi": {
+  "id": "e9f1d39d58c0",
+  "en": "Of 63 code, indicator, and area cells, 43 align and 20 do not align (32%). The median survey percent is 18%. Aligned cell with the highest survey value: Buying water (strategy) in Bandung City, 82% positive with 65 segments in the code SUMBER-AIR. The non-aligned cell furthest from the median: Ever affected by drought in Bandung Regency, 54% positive. High survey value but low qualitative weight in the code TEMPORAL (40 segments). The code most often not aligned: PRAKTIK (6 of 12 cells). Qualitative weight depends on the interview guide and the number of sessions, so non-aligned cells are material for further inquiry, not evidence of contradiction."
+ },
+ "narasi_tematik.triangulasi_sebar": {
+  "id": "8ff8f252f32c",
+  "en": "There are 21 indicators from 7 codes. Highest percent positive: Buying water (strategy), 65% (code SUMBER-AIR, 181 segments). Most segments: code BANTUAN (211 segments; its indicators are 37% to 37% positive). 3 indicators are above the survey median but below the segment median, meaning their survey percent positive is high but their qualitative segments are relatively few. The rank correlation of percent and segment count is 0.33 (Spearman's rho, 21 indicators), only as a guide. This relationship is an association between sources, not cause and effect."
+ },
+ "judul:8": {
+  "id": "0512d0c61d95",
+  "en": "Further analysis"
+ },
+ "pengantar:8": {
+  "id": "5c21e18fa3ec",
+  "en": "This section contains additional analysis of the survey and qualitative data: impact score, comparisons by village and sample group, mobility, adaptation strategies, correlations between indicators, and code networks.\n\nOne chart, sankey_dampak, is also available as the interactive file sankey_dampak.html in the folder 05_lanjutan/sintesis. Open it in a browser to see the count on each band.\n\nAll results come from an unweighted quota sample, so they describe respondents, not the population. Differences between groups are associations and are not tested unless stated. Small groups are marked small n."
+ },
+ "narasi_tematik.sankey_dampak": {
+  "id": "4c8362a9ec46",
+  "en": "Of 400 households, 62% have no impact, 23% have low impact (score 1 to 2), and 15% have high impact (score 3 to 5). Among the 151 affected households, the most common main strategy group is water (89%) and 3% use no strategy. Ties are assigned to water, so the water share may exceed its true share. Households without impact were not asked about strategies, so they are recorded as having no strategy. The high impact share is largest in group B5 Chose to stay (17%, n = 216) and smallest in A2 Member left long-term (10%, n = 87). The composite score is equally weighted and the relationships between columns are associations, not cause and effect."
+ },
+ "narasi_tematik.skor_dampak": {
+  "id": "0336ce67198d",
+  "en": "Mean score 0.87 (interval 0.75 to 1.00, n = 400); 62% of households score 0, that is, not affected. The mean is highest in Bandung City (1.30, n = 101) and lowest in West Bandung Regency (0.27, n = 141). The confidence intervals for Bandung City and West Bandung Regency do not overlap, so this difference is larger than sampling variation. Differences between areas are associations, not cause and effect."
+ },
+ "narasi_tematik.heatmap_desa": {
+  "id": "5a84f4230ed5",
+  "en": "There are 11 villages with at least 5 respondents (400 respondents). All villages have 20 respondents or more. The indicator that varies most between villages: Adequate assistance, from 0% in Wargamekar (9 answers, small n) to 100% in Pasirjati (7 answers, small n). Unweighted quota sample: this chart describes respondents, not the whole village."
+ },
+ "narasi_tematik.heatmap_kelompok": {
+  "id": "34dc616487b1",
+  "en": "Group sizes: A1 Whole household moved away (n = 76), A2 Member left long-term (n = 87), A3 Member left temporarily (n = 21) and B5 Chose to stay (n = 216). Among the non-mobility indicators, the largest difference between groups is in Adequate assistance: 50% in A1 Whole household moved away (10 answers, small n) and 14% in A2 Member left long-term (7 answers, small n). 7 cells are empty because there are fewer than 5 answers. Differences between groups are associations and are not tested here."
+ },
+ "narasi_tematik.waktu_pergi": {
+  "id": "f98e17c07054",
+  "en": "195 members have a readable year; 5 entries without a year or area are not counted. The most common year is 2026 (33 members, 17%), median year 2021. 36% of members left in 2024 to 2026 and 12% in 2010 or earlier. Most common area of origin: Bandung Regency (83 members). Years come from respondents' recall and may be inaccurate. The last year may not yet be complete, so the last bar does not necessarily represent a full year."
+ },
+ "narasi_tematik.bubble_tema": {
+  "id": "f85ed8109741",
+  "en": "There are 3112 themed code applications: Bandung Regency 1165, Bandung City 1182 and West Bandung Regency 765. Largest circle: the theme Policy and risk governance in Bandung Regency (237). All 21 themes are coded in more than one area. Number of sessions: Bandung Regency 4 sessions, Bandung City 4 sessions and West Bandung Regency 3 sessions."
+ },
+ "narasi_tematik.sankey_tema": {
+  "id": "06b3d6a535ba",
+  "en": "There are 3112 code applications. The 12 top themes account for 84% and the 14 top codes account for 81% of the total. The largest theme is Institutions (412 applications, 13%); the most frequent code within it is KELEMBAGAAN (100% of that theme). The number of sessions differs (Bandung Regency 4 sessions, Bandung City 4 sessions and West Bandung Regency 3 sessions), so areas with more sessions appear larger."
+ },
+ "narasi_tematik.alur_mobilitas": {
+  "id": "abdc520a3974",
+  "en": "400 households: Track A 184 and Track B 216. Groups: A1 Whole household moved away 76, A2 Member left long-term 87, A3 Member left temporarily 21 and B5 Chose to stay 216. 200 members left. Drought as a reason for leaving: \"No\" 92%, \"One of the reasons\" 4% and \"Main reason\" 4%. Most common destination: Another regency in the same province (34%). Largest path from reason to destination: \"No\" then Another regency in the same province (65 members). This flow shows how answers are linked, not cause and effect."
+ },
+ "narasi_tematik.alasan_pergi": {
+  "id": "ee99ecb401f2",
+  "en": "200 members who left answered (n = 200). The most common answer was \"No\" (184, 92%), followed by \"One of the reasons\" (9, 4%). Drought was named as the main reason or one of the reasons by 8% of members (16 of 200). By track: Track A (n = 173) most often \"No\"; Track B (n = 27) most often \"No\". One household can have more than one member who left, so answers from members of the same household are related."
+ },
+ "narasi_tematik.tujuan_pergi": {
+  "id": "215f5d7e4b3f",
+  "en": "200 members who left answered (n = 200). The most common answer was \"Another regency in the same province\" (67, 34%), followed by \"Another district in the same regency\" (48, 24%). By track: Track A (n = 173) most often \"Another regency in the same province\"; Track B (n = 27) most often \"Another regency in the same province\". One household can have more than one member who left, so answers from members of the same household are related."
+ },
+ "narasi_tematik.adaptasi_kabupaten": {
+  "id": "521934c83ca0",
+  "en": "168 affected households answered. Most common strategies: Buying water (65%) and Reducing water use for washing, livestock, or gardens (49%). Least common: Selling livestock early or below the price... (1%). Strategy that varies most across areas: Buying water, 82% in Bandung City and 46% in West Bandung. Number of affected households per area: West Bandung (n = 26), Bandung Regency (n = 86), Bandung City (n = 56). Differences between areas are associations and have not been tested."
+ },
+ "narasi_tematik.adaptasi_track": {
+  "id": "dc9a7e968619",
+  "en": "Track A n = 74, Track B n = 94 affected households. No strategy has separate intervals. The largest difference is 15 points for Relying on water supply from tanker trucks or assistance..., which cannot yet be distinguished from sampling variation. The interval overlap check is only a guide, not a formal test. Differences are associations, not cause and effect."
+ },
+ "narasi_tematik.kombinasi_adaptasi": {
+  "id": "bbca20202899",
+  "en": "159 of 168 affected households use at least one strategy; 9 use none. There are 111 different combinations. No combination is dominant: the most common (Buying water) is used by only 12 households (8%). 12% of users use a single strategy and 88% use two or more. The top 12 combinations cover 31% of users."
+ },
+ "narasi_tematik.korelasi_indikator": {
+  "id": "cd413927cbe6",
+  "en": "Of 47 pairs that could be calculated, 3 have a coefficient |phi| of 0.3 or more. Strongest positive relationship: Plans to move in 12 months and Wants to move, cannot (phi = 0.36, n = 216). Strongest negative relationship: Plans to move in 12 months and Assistance sufficient (phi = -0.21, n = 31). Impact indicators were asked only of affected households, so n differs for each pair. Some pairs are linked through the questionnaire flow, and these coefficients are associations, not cause and effect."
+ },
+ "narasi_tematik.jaringan_kode": {
+  "id": "b50ce531f409",
+  "en": "25 codes and 205 co-occurrence pairs form 3 communities. Strongest pair: KELEMBAGAAN and KEBIJAKAN (149 segments). Largest communities: 1 (13 codes, including SUMBER-AIR, SPASIAL and TEMPORAL); 2 (7 codes, including KELEMBAGAAN, KEBIJAKAN and BANTUAN); 3 (5 codes, including DATA-CEK, PROFIL and MOBILITAS). Communities are algorithmic groupings (fixed seed), not themes set by the team, and may change as data grows."
+ },
+ "narasi_tematik.sentralitas": {
+  "id": "00d6bf0073db",
+  "en": "Highest weighted degree: KELEMBAGAAN (462), KEBIJAKAN (443) and BANTUAN (281). Highest betweenness: KEBIJAKAN (0.448), included among the 15 codes drawn. Weighted degree closely follows code frequency, so frequently used codes automatically appear central. Betweenness is more informative about codes that link groups. Rank correlation of degree and frequency is 0.98. The graph is built from 66 codes and 1589 unique segments."
+ },
+ "judul:9": {
+  "id": "67c5801ac852",
+  "en": "KII stakeholder mapping"
+ },
+ "pengantar:9": {
+  "id": "045d198fd6aa",
+  "en": "This section maps the institutions and actors named by KII informants: the role of each, its link to the RICD dimensions (hazard, exposure, vulnerability, capacity), and the relations between actors.\n\nRelations are taken from the actor relations annex in the KII notes for Dinsos, Disnaker, and PUTR-PDAM and from the team's KII Excel sheet (BPBD, kelurahan, village). Relations that informants only suspected are not counted. The role and RICD dimensions of each actor are the team's interpretation of the interview content."
+ },
+ "narasi_stakeholder.peta_berlapis": {
+  "id": "0ce7ddb19360",
+  "en": "The map contains 25 core actors: 3 at the national and provincial level, 12 at the regency/city level, 6 at the district and village level, and 4 at the community and private level. Of 225 mentions of relations, the most common types are coordination (56) and assistance (50). Each card shows the role named by informants and the RICD dimension that the actor influences."
+ },
+ "narasi_stakeholder.peta_lapis": {
+  "id": "0a1fc534de77",
+  "en": "The role with the most relations is livelihoods and work (115 relations), followed by social protection (102). Most frequently named actors: Residents (45), Dinsos Kab Bandung (36), Disnaker Kab Bandung (32), and Companies/industry (24)."
+ },
+ "narasi_stakeholder.matriks_peran": {
+  "id": "5ce48e6c1249",
+  "en": "Of 14 actors in the matrix, the number linked to each RICD dimension: hazard 4, exposure 6, vulnerability 7, and capacity 12. Least addressed dimension: hazard."
+ },
+ "narasi_stakeholder.pengaruh_keterlibatan": {
+  "id": "dc9db901bb42",
+  "en": "Upper right quadrant (high involvement and high control of resources): Dinsos Kab Bandung, Disnaker Kab Bandung, DKPP KBB, Central government, CSR/private sector, and Kelurahan. These actors most need to be involved in the recommendations. Upper left quadrant (high control, rarely named): Bandung Regent, Pemkab Bandung, BBWS Citarum, BUMDes, and Dinas PUTR KBB. Scores are a proxy based on the types of relations named by informants, not a measure of formal authority."
+ },
+ "narasi_stakeholder.instansi_ricd": {
+  "id": "2c924b450efc",
+  "en": "Capacity is the largest dimension in 8 of 9 KII sessions, because institutions spent much of the time explaining their duties and programs. Outside capacity, the focus of each institution: BPBD-KBB on hazard (22%), BPBD-KabBandung on hazard (28%), BPBD-KotaBandung on hazard (25%), DKPP-KBB on hazard (17%), Dinsos-KabBandung on hazard (12%), Dinsos-KotaBandung on hazard (18%), Disnaker-KabBandung on mobility (12%), PUPR-PDAM-KabBandung on exposure (23%), and Pasirjati on hazard (41%)."
+ },
+ "narasi_stakeholder.jaringan": {
+  "id": "2c250578f9e7",
+  "en": "The network contains 71 actors and is split into 5 communities (modularity Q = 0.48). Strongest bridging actors: Residents (0.41), Dinsos Kab Bandung (0.20), Dinsos Kota Bandung (0.12), and Disnaker Kab Bandung (0.12). Residents are the main bridge because almost all institutions name residents as recipients or applicants."
+ },
+ "narasi_stakeholder.ego": {
+  "id": "ff7aaaf2bc98",
+  "en": "Incoming and outgoing relations per institution: Dinsos Kab Bandung 10 incoming, 13 outgoing, Dinsos Kota Bandung 6 incoming, 11 outgoing, BPBD Kab Bandung 4 incoming, 5 outgoing, Dinas PUTR Kab Bandung 8 incoming, 8 outgoing, PDAM Tirta Raharja 12 incoming, 6 outgoing, Disnaker Kab Bandung 9 incoming, 9 outgoing, and DKPP KBB 6 incoming, 4 outgoing. Institutions with more outgoing relations act as providers of assistance, data, or referrals."
+ },
+ "narasi_stakeholder.jenis_fase": {
+  "id": "e2fbe71e89cd",
+  "en": "Most common relation type per phase: post-disaster assistance (9), pre-disaster coordination (14), routine coordination (27), and emergency response assistance (18). 65% of relations were described as routine activities, not specific to emergency response."
+ },
+ "narasi_stakeholder.alur_teknis": {
+  "id": "0b60c32ab3be",
+  "en": "Requests start from the village. Clean water is requested through the Dinas PUTR complaint channel or directly to BPBD and PDAM; food assistance is submitted to the Social Affairs Office through an application or the district office, verified by Tagana, then provided for three days. Public kitchens and shelters are opened only after the Regent's emergency response decree, which was not issued for the 2026 drought."
+ },
+ "narasi_stakeholder.kerangka_kausal": {
+  "id": "dbb68db42459",
+  "en": "The impact chain moves from hazard to exposure (water access) and then vulnerability (livelihoods), and ends in temporary mobility or staying in place. Institutional interventions enter at the points of water access and support for staying, while Disnaker job training and placement were not named by informants as a drought response."
+ },
+ "judul:10": {
+  "id": "4bae1a922bfe",
+  "en": "Further analysis: multivariate patterns"
+ },
+ "pengantar:10": {
+  "id": "125ae33033b9",
+  "en": "This section looks at many indicators at once. The question: how drought impacts, ways of coping, and household mobility form joint patterns in Baleendah (Bandung Regency), Ujungberung (Bandung City), and Lembang (West Bandung).\n\nThe charts are radar, PCA, MCA, mosaic, Likert bars, ridgeline, violin, parallel coordinates, slope, Lorenz curve, treemap, and chord. All of them describe respondents in an unweighted quota sample and show associations, not one-way relationships.\n\nPercentages are calculated from respondents who answered; impact questions were asked only of affected households. Groups with n below 20 are marked as small n. The word significant is used only for tests with BH p below 0.05."
+ },
+ "narasi_maju.radar_kabupaten": {
+  "id": "cb9562c18693",
+  "en": "The radar shows 8 main indicators for Bandung Regency (n = 158), Bandung City (n = 101) and West Bandung (n = 141). The average positive percentage across the 8 indicators is highest in Bandung City (50%) and lowest in West Bandung (27%), a difference of 23 points. The largest difference is in the indicator \"switching water source\": Bandung City 70% and West Bandung 27%. After BH correction, 4 of 8 indicators differ significantly (\"ever affected by drought\", \"switching water source\", \"buying water (impact)\" and \"a member left\"); the rest are not significant. Percentages are calculated from respondents who answered each indicator; indicators unanswered in all groups or close to zero are not shown."
+ },
+ "narasi_maju.radar_track": {
+  "id": "f8b102867f08",
+  "en": "The radar shows 8 main indicators for Track A (n = 184) and Track B (n = 216). The average positive percentage is almost the same in all groups (difference of 3 points), so the polygon shapes are similar. The largest difference is in the indicator \"a member left\": Track A 59% and Track B 12%. After BH correction, 1 of 8 indicators differs significantly (\"a member left\"); the rest are not significant. Percentages are calculated from respondents who answered each indicator; indicators unanswered in all groups or close to zero are not shown. Track A was selected from households that had moved away or had a member who left, so differences in mobility indicators follow the sample design."
+ },
+ "narasi_maju.radar_adaptasi": {
+  "id": "d2ed46761b00",
+  "en": "The radar contains the 8 adaptation practices most often used by the 168 affected households that answered: Bandung Regency (n = 86), Bandung City (n = 56) and West Bandung (n = 26). The most common practice across the whole sample is buying water (65% of the 168 who answered). The main strategy group (water, food, or income) is the same in all areas: water. The largest difference between areas is in the practice \"buying water\": Bandung City 82% and West Bandung 46%; this difference has not been tested."
+ },
+ "narasi_maju.pca_desa": {
+  "id": "92713d14e1d3",
+  "en": "PCA uses 11 villages with at least 5 respondents (400 respondents) and 10 indicators. The first two components explain 60% of the variance (PC1 42%, PC2 18%). Part of the variance remains in other components, so village positions on the chart are only a rough picture. PC1 is most related to \"ever affected by drought\" (loading -0.44) and \"wants to move, cannot\" (-0.42). PC2 is most related to \"whole household moved away\" (loading +0.64) and \"services disrupted\" (-0.46). Villages from the same area tend to be close together: area explains 69% of the variance in PC1 scores. All village x indicator values are filled. All villages have n of at least 20."
+ },
+ "narasi_maju.mca": {
+  "id": "6eab85edb746",
+  "en": "MCA uses 6 binary indicators (positive or not) from the 168 affected households that answered all indicators. The first two dimensions hold 45% of the inertia (dimension 1 23%, dimension 2 21%). Raw MCA inertia tends to be small, so the patterns are read as a guide. Dimension 1 separates \"a member left\": yes and \"services disrupted\": yes on one side from \"harvest lost\": yes and \"services disrupted\": no on the other side; categories that are close together tend to appear in the same households. The West Bandung point is farthest from the center (0.56), so the answer pattern differs slightly for that group. Indicators with answers below 90% or categories with fewer than 5 households are not included."
+ },
+ "narasi_maju.mosaik": {
+  "id": "34ef8aefe44f",
+  "en": "The mosaic covers 400 households by area (Bandung Regency (n = 158), Bandung City (n = 101) and West Bandung Regency (n = 141)) and mobility type. Chi-square test: p BH < 0.001, significant; Cramer V = 0.18. The cell with the largest standardized residual: a member has left in Bandung City (+2.6), that is 48% of that area (48 households) compared with 32% if mobility type were unrelated to area. 6 of 12 cells have an expected frequency below 5 (shaded), so read those cells with caution. Type is assigned in this order: whole household has moved, a member has left, wants to move, then no mobility."
+ },
+ "narasi_maju.likert_divergen": {
+  "id": "843794f6c748",
+  "en": "Households reporting lower income: 40% in Bandung Regency (n = 86), 36% in Bandung City (n = 56) and 38% in West Bandung Regency (n = 26). Households that lost part of their harvest: 19% in Bandung Regency (n = 86), 4% in Bandung City (n = 56) and 15% in West Bandung Regency (n = 26). Households stating that assistance was not sufficient at all: 10% in Bandung Regency (n = 29), 20% in Bandung City (n = 15, small n) and 0% in West Bandung Regency (n = 7, small n). Those stating that assistance was mostly or fully sufficient: 28% in Bandung Regency, 60% in Bandung City and 29% in West Bandung Regency. Differences between areas are not significant after BH correction across 3 questions (smallest p BH 0.096). Only households that answered each question are counted; the questions on impacts and assistance were not asked of all respondents."
+ },
+ "narasi_maju.ridgeline": {
+  "id": "d35895fb898f",
+  "en": "Median age: 49 years in Bandung Regency (n = 158), 50 years in Bandung City (n = 101) and 43 years in West Bandung Regency (n = 141). Median length of residence in the village: 25 years in Bandung Regency (n = 158), 26 years in Bandung City (n = 101) and 25 years in West Bandung Regency (n = 141). Difference in age between areas (Kruskal-Wallis): p BH = 0.047, significant. Difference in length of residence in the village between areas (Kruskal-Wallis): p BH = 0.992, not significant. Respondent age ranges from 17 to 81 years; 20% of the 400 respondents have lived in the village for less than 5 years."
+ },
+ "narasi_maju.violin": {
+  "id": "3b8ee850cf6e",
+  "en": "Monthly water cost was filled in for 104 households, 1 of which is zero and not plotted; 103 values above zero are counted (median Rp 20,000, interquartile range Rp 125 to Rp 60,000). Median by group: West Bandung Regency track A Rp 15,000 (n = 4, small n), West Bandung Regency track B Rp 24,500 (n = 8, small n), Bandung Regency track A Rp 190 (n = 22), Bandung Regency track B Rp 40,000 (n = 26), Bandung City track A Rp 10,500 (n = 18, small n) and Bandung City track B Rp 24,000 (n = 25). The highest cost is Rp 900,000, 45 times the median; the distribution is right-skewed, so a log scale is used. Difference in cost by area: p BH = 0.755, not significant. Difference in cost by track: p BH = 0.015, significant. 39 values below Rp 1,000 (lowest Rp 20) are likely unit errors or typos; check the raw data before use. The other 296 respondents did not answer or were not asked, following the questionnaire flow."
+ },
+ "narasi_maju.paralel_desa": {
+  "id": "dc0214b98a20",
+  "en": "The parallel coordinates plot shows 11 villages on 10 indicators; each village has 33 to 39 respondents. Villages with the highest average percent positive: Pasirwangi (43%) and Pasirjati (37%); lowest: Sukajaya (11%) and Jayagiri (14%). The widest range between villages is on the indicator \"switching water source\": from 0% in Mekarwangi to 83% in Pasirjati. Villages within one area differ on average by 8 points from their area average, while the area averages themselves differ by 18 points; so area separates households more than village does."
+ },
+ "narasi_maju.slope_track": {
+  "id": "07d9f9252d7e",
+  "en": "The chart compares 9 indicators between Track A (n = 184) and Track B (n = 216). The largest difference is on the indicator \"a member has left\": Track A 59% and Track B 12% (47 points). 1 indicator differs by less than 2 points. After BH correction, 2 of 9 indicators differ significantly: \"a member has left\" (Track A higher) and \"whole household moved\" (Track A higher). Track A was selected from households that have moved or have a member who left, so differences on mobility indicators follow the sample design. 2 indicators are not shown (asked in only one track or not answered)."
+ },
+ "narasi_maju.lorenz_air": {
+  "id": "93efb6948b9a",
+  "en": "The Lorenz curve is computed from the 104 households that reported a monthly water cost, not from all respondents. Gini by area: Bandung Regency 0.70 (95% bootstrap CI 0.60 to 0.77, n = 48), Bandung City 0.75 (95% bootstrap CI 0.64 to 0.83, n = 44) and West Bandung Regency 0.57 (95% bootstrap CI 0.22 to 0.66, n = 12, small n). Spending is most even in West Bandung Regency and most unequal in Bandung City. A Gini above 0.5 indicates highly unequal spending between households; the 20% of households with the highest cost bear 76% of the total reported water cost. 40 values below Rp 1,000 are included; if these are unit errors, the Gini changes."
+ },
+ "narasi_maju.treemap_tema": {
+  "id": "ac2d1774a7dc",
+  "en": "The treemap covers 3112 code applications from 11 sessions, 21 themes and 68 codes; a segment carrying several codes is counted several times. The largest theme is Institutions (412, 13%) and the most frequent code is KELEMBAGAAN (412). The three top themes (Institutions, Policy and risk governance, and Drought coping practices) contain 33% of code applications; no theme stands out. Area shows the amount of discussion, not the percent of participants; the number of sessions differs between areas."
+ },
+ "narasi_maju.chord_kode": {
+  "id": "1eb723bb8788",
+  "en": "The chord diagram shows the 12 top codes; 775 of 1589 coded segments (49%) contain at least two of these codes. The pair that most often appears together is KEBIJAKAN and KELEMBAGAAN (149 segments). The code with the most links is KEBIJAKAN (346 segment pairs). Links are spread across many code pairs, with no single pair standing out. Co-occurrence shows that two codes are used on the same segment, not that one code precedes or determines the other."
+ },
+ "judul:11": {
+  "id": "ce481bd166e3",
+  "en": "Regression analysis"
+ },
+ "pengantar:11": {
+  "id": "5e45576ae08a",
+  "en": "A cross-tabulation compares two variables at a time. Regression weighs several variables at once, so one relationship can\nbe seen after other variables are taken into account. For example: are women more often in Track A once length of residence and the number of\nhousehold members are held equal? Here regression is used to screen and test associations, not to forecast or prove cause.\n\nFour model families answer four questions:\n\n- **Model 1a and 1b (binary logit).** What is associated with the odds of a household being in Track A (has moved) compared with Track B?\n  Model 1a uses all respondents, model 1b only respondents who have been affected. The result is an odds ratio (OR).\n- **Model 2 (ordinal logit).** What is associated with being in a higher category on a graded outcome, for example a drop in income?\n  The result is an OR.\n- **Model 3 (multinomial logit).** What distinguishes households that moved entirely or whose members migrated from those that chose to\n  stay? The result is a relative risk ratio (RRR).\n- **Model 4 (Poisson and negative binomial).** What is associated with a count, for example the number of coping strategies or months of water shortage?\n  The result is an incidence rate ratio (IRR).\n\nThe same limits apply to all models. The sample is quota-based and unweighted, so results describe the respondents, not the population. The Track A share\nis set by the quota design, so the level of Track A odds is not a prevalence; only differences between groups are read. The data are\ncross-sectional: the direction of cause cannot be determined. Predictors were screened from many candidates before the model was fitted, so p values tend to be\ntoo optimistic. Read all results as leads that need further checking, not as a final test."
+ },
+ "narasi_regresi.cara_baca": {
+  "id": "1f6bb944761f",
+  "en": "### Terms in the regression results\n\n- **Ratio (OR, RRR, IRR).** A value of 1 means no association. Above 1 means higher, below 1 lower, compared with the reference category or\n  per one-unit increase. OR compares odds (probability divided by 1 minus the probability). RRR compares the probability of one type against the reference category\n  (stay). IRR is a ratio of event rates: IRR 1.3 means the average count is 30% larger.\n- **95% confidence interval (CI).** The range of ratios that is plausible given the data. If the CI crosses 1, the direction of the association is not yet certain. A wide CI means\n  the estimate is imprecise, usually because there are few events.\n- **p (BH).** The Wald p value after Benjamini-Hochberg correction across all terms in one model, which guards against chance findings caused by testing many terms.\n  Only p (BH) below 0.05 is called significant here. The correction does not apply across models.\n- **Reference category.** The ratio for a categorical variable is always compared with one reference category (the largest category; stay in Model 3). Changing\n  the reference changes the numbers, not the data.\n- **EPV (events per variable).** The limiting events, that is the smaller group, divided by the number of model terms. The pipeline requires an EPV of at least 10\n  and drops the weakest predictor when it falls short, so that the coefficients are stable.\n- **VIF.** Measures how far one predictor can be reproduced by other predictors. A VIF above 5 means high collinearity, and the predictor\n  is dropped before the model is fitted because its coefficient is unstable.\n- **McFadden R2.** A pseudo R2 from comparing the likelihood of the model with that of an empty model. Its scale is not the same as the R2 of linear regression: values of 0.2 to 0.4\n  already count as a good fit. Use it to compare models, not as a percent of variance.\n- **AUC.** The probability that the model gives a higher score to a Track A household than to a randomly chosen Track B household. 0.5 means guessing, 1 perfect;\n  0.7 fair, 0.8 good. Only for binary models.\n- **Hosmer-Lemeshow (HL).** Compares observed and predicted event counts across ten probability groups. p below 0.05 signals poor\n  calibration. A high p does not prove the model is correct.\n- **Overdispersion and negative binomial.** Poisson assumes the variance equals the mean. If Pearson chi2/df is above 1.5, the variance is\n  larger, the standard errors are too small, and p is too optimistic. Negative binomial adds one parameter for the excess variance and is chosen when its AIC is smaller.\n- **Design artefact.** Length of residence in the village is related to the whole household moving because of the design (households that moved recently have not\n  lived there long), not as a finding.\n\n**Example of reading one row.** For each additional 10 years of residence: the odds of being in Track A are 0.53 times, that is lower (95% CI 0.46 to 0.62; p BH < 0.001).\n\nExample of a CI that crosses 1: Food coping (per strategy) in Model 1b has an OR of 1.43 with a 95% CI of 0.94 to 2.17. Because that range contains 1, the direction of the association is not yet certain and the result is not significant (p BH 0.214).\n\nEPV example: Model 1a has 184 limiting events and 10 terms, so the EPV is 18.4.\n\nOverdispersion example: the outcome 'Months of water shortage' has a Pearson chi2/df of 6.73, so negative binomial is used (AIC 475.2 compared with 900.9)."
+ },
+ "narasi_regresi.logit": {
+  "id": "c79809413001",
+  "en": "### Models 1a and 1b: binary logit, Track A vs B\n\n**Question.** Are household characteristics associated with the odds of being in Track A (moved away) rather than Track B? Model 1a uses all respondents, model 1b only those who were ever affected. An OR above 1 means higher odds of Track A.\n\n**Model 1a: Track A vs B, all respondents**\n\n| Term | OR | 95% CI | p (BH) | Significant |\n|---|---|---|---|---|\n| Age (per 10 years) | 1.03 | 0.83 to 1.26 | 0.869 | no |\n| Female (vs male) | 2.00 | 0.90 to 4.44 | 0.301 | no |\n| Household head (vs member) | 1.50 | 0.65 to 3.44 | 0.565 | no |\n| Household size (per person) | 1.17 | 1.01 to 1.36 | 0.166 | no |\n| Length of residence (per 10 years) | 0.53 | 0.46 to 0.62 | < 0.001 | yes |\n| West Bandung Regency (vs Bandung Regency) | 0.67 | 0.37 to 1.22 | 0.481 | no |\n| Bandung City (vs Bandung Regency) | 1.21 | 0.66 to 2.21 | 0.669 | no |\n| Farming livelihood (vs other) | 1.09 | 0.40 to 2.98 | 0.869 | no |\n| Piped water (vs other) | 1.22 | 0.70 to 2.13 | 0.669 | no |\n| Ever affected (vs not) | 0.74 | 0.44 to 1.25 | 0.523 | no |\n\nFit: n = 400; 184 limiting events for 10 terms (EPV 18.4); McFadden R2 0.232; AIC 445.7; LR p < 0.001; AUC 0.82, good.\n\nThe Hosmer-Lemeshow test gives p = 0.039 (below 0.05): calibration is poor, meaning the predicted probabilities do not fully match the observed frequencies. Read the ORs as the direction of association, not as exact magnitudes, and do not use the model to estimate probabilities.\n\n**Significant (BH p < 0.05).** Each additional 10 years of residence: the odds of being in Track A are 0.53 times, that is, lower (95% CI 0.46 to 0.62; BH p < 0.001).\n\n**Not significant after BH correction, but close to the threshold:** Household size (per person) (OR 1.17; BH p = 0.166; Wald p = 0.033). Do not read this as an association: a small Wald p alone is not enough after many terms have been tested.\n\n**Design artefact.** Length of residence in the village is related to whole-household moves by design: households that moved recently have not lived in the village long. This relationship is largely mechanical and not a substantive finding.\n\nScreening: 13 predictors were not offered because more than 5% of their data are missing (Service disrupted (vs not), Buying water (vs not), Switching water source (vs not) and 10 others); tani, pdam are coded from free text using keywords and need manual checking.\n\n**Model 1b: Track A vs B, affected respondents**\n\n| Term | OR | 95% CI | p (BH) | Significant |\n|---|---|---|---|---|\n| Age (per 10 years) | 1.07 | 0.77 to 1.49 | 0.961 | no |\n| Female (vs male) | 8.18 | 2.05 to 32.68 | 0.010 | yes |\n| Household head (vs member) | 2.50 | 0.65 to 9.68 | 0.321 | no |\n| Length of residence (per 10 years) | 0.48 | 0.37 to 0.63 | < 0.001 | yes |\n| Farming livelihood (vs other) | 1.13 | 0.16 to 7.82 | 0.961 | no |\n| Harvest lost (vs not) | 0.97 | 0.24 to 3.88 | 0.961 | no |\n| Food coping (per strategy) | 1.43 | 0.94 to 2.17 | 0.214 | no |\n\nFit: n = 168; 74 limiting events for 7 terms (EPV 10.6); McFadden R2 0.288; AIC 180.2; LR p < 0.001; AUC 0.84, good. EPV 10.6 is close to the threshold of 10, so the coefficients are less stable.\n\nThe Hosmer-Lemeshow test gives p = 0.293: no sign of poor calibration (this does not yet prove the model is correct).\n\n**Significant (BH p < 0.05).** Women compared with men: the odds of being in Track A are 8.18 times, that is, higher (95% CI 2.05 to 32.68; BH p = 0.010). The CI is wide, so the estimate is imprecise. Each additional 10 years of residence: the odds of being in Track A are 0.48 times, that is, lower (95% CI 0.37 to 0.63; BH p < 0.001).\n\n**Design artefact.** Length of residence in the village is related to whole-household moves by design: households that moved recently have not lived in the village long. This relationship is largely mechanical and not a substantive finding.\n\nScreening: 1 dropped because it had fewer than 5 distinct cases (Ever affected (vs not)); 14 dropped to keep EPV at 10 or above, starting from the weakest (Months short of water (per month), Water coping (per strategy), Regency/City and 11 others).\n\nTerm significant in both models: Length of residence (per 10 years)."
+ },
+ "narasi_regresi.kurva_logit": {
+  "id": "75e59f68a9a8",
+  "en": "### Track A probability curve\n\nThe lines show the predicted probability of a household being in Track A by length of residence (years) from Model 1a (n = 400), one line per regency/city with a 95% CI band. The curve is a model prediction, not a trend observed in the data: the lines show what the model expects for a household with the other predictors at their mean or mode.\n\nThe predicted probability falls as length of residence increases. The comparison points are the 10th and 90th percentiles of the data. Bandung Regency: 84% at 2 years (95% CI 73% to 91%) and 12% at 60 years (6% to 22%). West Bandung Regency: 77% at 2 years (95% CI 65% to 87%) and 8% at 60 years (4% to 16%). Bandung City: 86% at 2 years (95% CI 75% to 93%) and 14% at 60 years (7% to 26%). Across regencies/cities, the 95% CI bands overlap at both points, so the difference between areas is unclear.\n\nThe level of the probability follows the group shares set by the sample quota design, so it is not a prevalence; only the shape of the curve and the difference between points should be read.\n\nIn the model table, length of residence is significant after BH correction (BH p < 0.001).\n\nLength of residence is partly determined by the survey design: households that moved recently have not lived in the village long. The slope of this curve is therefore partly mechanical and not a substantive finding."
+ },
+ "narasi_regresi.roc_kalibrasi": {
+  "id": "6dcf6eedd821",
+  "en": "### ROC and calibration curves for Models 1a and 1b\n\nThe left panel shows the ROC curve: how well the predicted probabilities separate Track A households from Track B. The closer to the top-left corner, the better; the dashed line is random guessing. Model 1a AUC 0.82 (good, n = 400); Model 1b AUC 0.84 (good, n = 168).\n\nThe right panel shows calibration: households are divided into groups by predicted probability (deciles, or five groups when n is small), and the mean predicted probability is compared with the observed proportion of Track A. Points close to the 45-degree line mean the predicted probabilities match the observed frequencies. Mean difference between the two: Model 1a 8 percentage points (largest 12 points in one of 10 groups); Model 1b 8 percentage points (largest 18 points in one of 10 groups).\n\nBoth are computed on the same data used to fit the model, so they tend to be optimistic, and small groups make the calibration points unstable. The model should not be used to estimate probabilities when its calibration is poor (see the Hosmer-Lemeshow test above)."
+ },
+ "narasi_regresi.ordinal": {
+  "id": "9814bde2b4cf",
+  "en": "### Model 2: ordinal logit\n\n**Question.** What is associated with being in a higher category on an ordered outcome? This model assumes proportional odds: the effect of a predictor is taken to be the same at every boundary between categories. An OR above 1 means a greater chance of being in a higher category.\n\n**Model 2 (ordinal): Household income (higher = lower)**\n\n| Term | OR | 95% CI | p (BH) | Significant |\n|---|---|---|---|---|\n| Months of food shortage (per month) | 1.14 | 0.99 to 1.31 | 0.135 | no |\n| Harvest lost (vs not) | 1.88 | 0.36 to 9.68 | 0.451 | no |\n| Crop failures (per occurrence) | 1.40 | 0.81 to 2.41 | 0.272 | no |\n| Livestock lost (vs not) | 7.07 | 1.06 to 47.07 | 0.129 | no |\n| Food coping (per strategy) | 1.60 | 1.12 to 2.28 | 0.060 | no |\n| Livelihood coping (per strategy) | 1.46 | 0.92 to 2.31 | 0.166 | no |\n\nFit: n = 168; 64 limiting events for 6 terms (EPV 10.7); McFadden R2 0.127; AIC 287.0; LR p < 0.001. EPV 10.7 is near the threshold of 10, so the coefficients are less stable.\n\nScale direction: a higher category means lower household income.\n\nProportional odds assumption (informal check of coefficient direction per boundary, not a Brant test): direction reverses across boundaries for Harvest lost (vs not). Category order from low to high: About the same < Somewhat lower < Much lower + Almost no income.\n\n**No term is significant** after BH correction (p BH < 0.05) in this model.\n\n**Not significant after BH correction, but near the threshold:** Livestock lost (vs not) (OR 7.07; p BH = 0.129; Wald p = 0.043); Food coping (per strategy) (OR 1.60; p BH = 0.060; Wald p = 0.010). Do not read these as associations: a small Wald p alone is not enough after many terms have been tested.\n\nScreening: 1 dropped for having fewer than 5 distinct cases (Ever affected (vs not)); 15 dropped to keep EPV at 10 or above, starting from the weakest (Services disrupted (vs not), Regency/City, Track A (vs B) and 12 others); rare categories merged: Almost no income (n=3) merged with Much lower.\n\n**Model 2 (ordinal): Harvest lost (higher = more)**\n\n| Term | OR | 95% CI | p (BH) | Significant |\n|---|---|---|---|---|\n| Farming livelihood (vs other) | 8.21 | 2.04 to 33.01 | 0.003 | yes |\n| Livelihood coping (per strategy) | 2.88 | 1.76 to 4.74 | < 0.001 | yes |\n\nFit: n = 168; 22 limiting events for 2 terms (EPV 11.0); McFadden R2 0.275; AIC 138.7; LR p < 0.001. EPV 11.0 is near the threshold of 10, so the coefficients are less stable.\n\nScale direction: a higher category means more harvest lost.\n\nProportional odds assumption (informal check of coefficient direction per boundary, not a Brant test): coefficients at each boundary point in the same direction. Category order from low to high: None < Less than a quarter + A quarter to a half < Half to three quarters < More than three quarters.\n\n**Significant (p BH < 0.05).** Farming livelihood compared with other: the odds of being in a higher category of harvest lost are 8.21 times, that is, higher (95% CI 2.04 to 33.01; p BH = 0.003). The CI is wide, so the estimate is less precise. Each additional strategy of livelihood coping: the odds of being in a higher category of harvest lost are 2.88 times, that is, higher (95% CI 1.76 to 4.74; p BH < 0.001).\n\nScreening: 1 dropped for having fewer than 5 distinct cases (Ever affected (vs not)); 18 dropped to keep EPV at 10 or above, starting from the weakest (Age (per 10 years), Switching water source (vs not), Water coping (per strategy) and 15 others); rare categories merged: Less than a quarter (n=3) merged with A quarter to a half.\n\n**Model 2 (ordinal): Adequacy of assistance (higher = more adequate)**\n\n| Term | OR | 95% CI | p (BH) | Significant |\n|---|---|---|---|---|\n| Piped water (vs other) | 3.10 | 0.94 to 10.20 | 0.062 | no |\n\nFit: n = 51; 25 limiting events for 1 term (EPV 25.0); McFadden R2 0.037; AIC 100.6; LR p = 0.057.\n\nScale direction: a higher category means more adequate assistance.\n\nProportional odds assumption (informal check of coefficient direction per boundary, not a Brant test): coefficients at each boundary point in the same direction. Category order from low to high: Not at all < Partly < Mostly + Fully.\n\n**No term is significant** after BH correction (p BH < 0.05) in this model.\n\n**Not significant after BH correction, but near the threshold:** Piped water (vs other) (OR 3.10; p BH = 0.062; Wald p = 0.062). Do not read this as an association: a small Wald p alone is not enough after many terms have been tested.\n\nScreening: 4 dropped for having fewer than 5 distinct cases (Farming livelihood (vs other), Received assistance (vs not), Ever affected (vs not) and 1 other); 1 dropped for collinearity (VIF above 5): Female (vs male); 17 dropped to keep EPV at 10 or above, starting from the weakest (Household size (per person), Length of residence (per 10 years), Services disrupted (vs not) and 14 others); rare categories merged: Fully (n=4) merged with Mostly.\n\n**Model 2 (ordinal): Conditions after moving (higher = worse)**\n\n| Term | OR | 95% CI | p (BH) | Significant |\n|---|---|---|---|---|\n| Age (per 10 years) | 1.10 | 0.84 to 1.43 | 0.788 | no |\n| Female (vs male) | 1.60 | 0.61 to 4.19 | 0.788 | no |\n| Household head (vs member) | 1.65 | 0.60 to 4.54 | 0.788 | no |\n| Household size (per person) | 1.05 | 0.88 to 1.25 | 0.788 | no |\n| Length of residence (per 10 years) | 1.04 | 0.87 to 1.24 | 0.788 | no |\n| West Bandung (vs Bandung Regency) | 0.80 | 0.39 to 1.62 | 0.788 | no |\n| Bandung City (vs Bandung Regency) | 0.85 | 0.42 to 1.72 | 0.788 | no |\n| Farming livelihood (vs other) | 1.10 | 0.29 to 4.16 | 0.885 | no |\n| Piped water (vs other) | 0.88 | 0.45 to 1.71 | 0.788 | no |\n\nFit: n = 184; 92 limiting events for 9 terms (EPV 10.2); McFadden R2 0.016; AIC 365.3; LR p = 0.786. EPV 10.2 is near the threshold of 10, so the coefficients are less stable.\n\nScale direction: a higher category means worse conditions after moving.\n\nProportional odds assumption (informal check of coefficient direction per boundary, not a Brant test): direction reverses across boundaries for Length of residence (per 10 years), Bandung City (vs Bandung Regency). Category order from low to high: Better < About the same < Worse.\n\n**No term is significant** after BH correction (p BH < 0.05) in this model.\n\nScreening: 13 predictors not offered because more than 5% of their data are missing (Services disrupted (vs not), Buying water (vs not), Switching water source (vs not) and 10 others); 1 dropped for having fewer than 5 distinct cases (Track A (vs B)); 1 dropped to keep EPV at 10 or above, starting from the weakest (Ever affected (vs not)).\n\nPlanned ordered outcomes that could not be modelled because they are not ordered choices in the form: Difficulty buying food, Fairness of water distribution."
+ },
+ "narasi_regresi.kurva_ordinal": {
+  "id": "a907b3b63f0e",
+  "en": "### Category probability curves for ordered outcomes\n\nThe stacked areas show the predicted probability of each household income category by food coping (strategies) from Model 2 (n = 168); the lowest category is at the bottom and the highest at the top. The curves are model predictions, not trends observed in the data: the lines show what the model predicts for a household with the other predictors at their mean or mode. CI bands are not drawn.\n\nAt 0 strategies (10th percentile of the data): About the same 71%; Somewhat lower 21%; Much lower + Almost no income 9%. At 2 strategies (90th percentile): About the same 49%; Somewhat lower 32%; Much lower + Almost no income 20%. The largest change is in the about the same category, from 71% to 49%.\n\nIn the model table, food coping is not significant after BH correction (smallest p BH 0.060)."
+ },
+ "narasi_regresi.multinomial": {
+  "id": "87938d1634fa",
+  "en": "### Model 3: multinomial logit of mobility type\n\n**Question.** What distinguishes households that moved entirely or whose members migrated from households that chose to stay? Outcome categories with few cases are merged, and the reference is always stayed. An RRR above 1 means that type is more likely than staying. Two comparisons are fitted at once and p (BH) is calculated within this model.\n\n**Model 3 (multinomial): mobility type, reference stayed**\n\n| Comparison | Term | RRR | 95% CI | p (BH) | Significant |\n|---|---|---|---|---|---|\n| Whole household moved | Age (per 10 years) | 1.18 | 0.91 to 1.53 | 0.206 | no |\n| Whole household moved | Length of residence (per 10 years) | 0.25 | 0.18 to 0.36 | < 0.001 | yes |\n| Member long-term migration | Age (per 10 years) | 1.04 | 0.84 to 1.29 | 0.710 | no |\n| Member long-term migration | Length of residence (per 10 years) | 0.70 | 0.60 to 0.82 | < 0.001 | yes |\n| Member temporary migration | Age (per 10 years) | 1.06 | 0.73 to 1.54 | 0.755 | no |\n| Member temporary migration | Length of residence (per 10 years) | 0.42 | 0.29 to 0.62 | < 0.001 | yes |\n\nFit: n = 400; 21 limiting events for 2 terms (EPV 10.5); McFadden R2 0.193; AIC 750.3; LR p < 0.001. EPV 10.5 is near the threshold of 10, so the coefficients are less stable.\n\n**Significant (p BH < 0.05).** Each additional 10 years of length of residence: the relative risk of Whole household moved (compared with stayed) is 0.25 times, that is, lower (95% CI 0.18 to 0.36; p BH < 0.001). Each additional 10 years of length of residence: the relative risk of Member long-term migration (compared with stayed) is 0.70 times, that is, lower (95% CI 0.60 to 0.82; p BH < 0.001). Each additional 10 years of length of residence: the relative risk of Member temporary migration (compared with stayed) is 0.42 times, that is, lower (95% CI 0.29 to 0.62; p BH < 0.001).\n\n**Design artefact.** Length of residence in the village is related to whole-household moves because of the design: households that moved recently have not lived long in the village. This relationship is largely mechanical and not a substantive finding.\n\nScreening: 13 predictors not offered because more than 5% of their data are missing (Services disrupted (vs not), Buying water (vs not), Switching water source (vs not) and 10 others); 7 dropped to keep EPV at 10 or above, starting from the weakest (Farming livelihood (vs other), Ever affected (vs not), Household head (vs member) and 4 others); rare categories merged: Wanted to move but could not had no cases and was dropped."
+ },
+ "narasi_regresi.kurva_multinomial": {
+  "id": "876e49d37738",
+  "en": "### Mobility type probability curves\n\nEach line shows the predicted probability of one mobility type by length of residence (years) from Model 3 (n = 400); the probabilities of all types sum to 1 at each point. The curves are model predictions, not trends observed in the data: the lines show what the model predicts for a household with the other predictors at their mean or mode. CI bands are not drawn.\n\nAt 2 years (10th percentile of the data): Stayed 17%; Whole household moved 54%; Member long-term migration 19%; Member temporary migration 10%. At 60 years (90th percentile): Stayed 87%; Whole household moved less than 1%; Member long-term migration 12%; Member temporary migration less than 1%.\n\nThe probability levels follow the group shares set by the sample quota design, so they are not prevalence; read only the shape of the curves and the differences between points.\n\nIn the model table, length of residence is significant for the comparisons Whole household moved, Member long-term migration, Member temporary migration after BH correction (p BH < 0.001).\n\nLength of residence is partly determined by the survey design: households that moved recently have not lived long in the village. The slope of these curves is therefore partly mechanical and not a substantive finding."
+ },
+ "narasi_regresi.hitung": {
+  "id": "ecd0f3301120",
+  "en": "### Model 4: Poisson and negative binomial for count outcomes\n\n**Question.** What is associated with the number of events per household, for example the number of coping strategies or months of water shortage? Poisson is fitted with sandwich standard errors. If there is overdispersion, a negative binomial model is also fitted and the choice is made by AIC; the table shows only the selected variant. An IRR above 1 means a larger mean count.\n\n**Model 4 (Poisson): Number of coping strategies**\n\n| Term | IRR | 95% CI | p (BH) | Significant |\n|---|---|---|---|---|\n| Age (per 10 years) | 0.95 | 0.90 to 1.00 | 0.202 | no |\n| Household head (vs member) | 0.88 | 0.74 to 1.04 | 0.250 | no |\n| Number of household members (per person) | 1.04 | 0.99 to 1.10 | 0.250 | no |\n| West Bandung Regency (vs Bandung Regency) | 0.85 | 0.65 to 1.13 | 0.370 | no |\n| Bandung City (vs Bandung Regency) | 1.20 | 0.98 to 1.47 | 0.202 | no |\n| Farming livelihood (vs other) | 1.35 | 0.97 to 1.89 | 0.202 | no |\n| Service disrupted (vs not) | 1.12 | 0.95 to 1.32 | 0.279 | no |\n| Switching water source (vs not) | 1.09 | 0.91 to 1.31 | 0.446 | no |\n| Months of water shortage (per month) | 1.00 | 0.98 to 1.02 | 0.904 | no |\n| Months of food shortage (per month) | 1.04 | 1.02 to 1.07 | < 0.001 | yes |\n| Received assistance (vs not) | 1.41 | 1.18 to 1.68 | < 0.001 | yes |\n| Harvest lost (vs not) | 1.28 | 0.83 to 1.98 | 0.370 | no |\n| Crop failures (per occurrence) | 0.97 | 0.83 to 1.13 | 0.801 | no |\n| Livestock lost (vs not) | 0.98 | 0.69 to 1.38 | 0.904 | no |\n| Income fell (vs unchanged) | 1.24 | 1.04 to 1.47 | 0.077 | no |\n\nFit: n = 168; 159 limiting events for 15 terms (EPV 10.6); McFadden R2 0.086; AIC 686.2; p LR < 0.001. EPV 10.6 is close to the threshold of 10, so the coefficients are less stable.\n\nPearson chi2/df = 1.01: no meaningful overdispersion, so Poisson is adequate.\n\n**Significant (p BH < 0.05).** Each additional month of food shortage: the mean number of coping strategies is 1.04 times as high, that is, higher (95% CI 1.02 to 1.07; p BH < 0.001). Receiving assistance compared with not: the mean number of coping strategies is 1.41 times as high, that is, higher (95% CI 1.18 to 1.68; p BH < 0.001).\n\n**Not significant after BH correction, but near the threshold:** Income fell (vs unchanged) (IRR 1.24; p BH = 0.077; p Wald = 0.015). Do not read this as an association: a small Wald p alone is not enough after many terms have been tested.\n\nScreening: 1 removed because it had fewer than 5 distinct cases (Ever affected (vs not)); 4 removed to keep EPV at 10 or above, starting from the weakest (Female (vs male), Track A (vs B), Piped water (vs other) and 1 other).\n\n**Model 4 (negative binomial): Months of water shortage**\n\n| Term | IRR | 95% CI | p (BH) | Significant |\n|---|---|---|---|---|\n| West Bandung Regency (vs Bandung Regency) | 1.61 | 0.45 to 5.82 | 0.466 | no |\n| Bandung City (vs Bandung Regency) | 2.38 | 1.03 to 5.52 | 0.106 | no |\n| Switching water source (vs not) | 3.54 | 1.46 to 8.58 | 0.026 | yes |\n| Months of food shortage (per month) | 1.10 | 0.90 to 1.35 | 0.434 | no |\n| Food coping (per strategy) | 1.48 | 0.89 to 2.46 | 0.213 | no |\n\nFit: n = 168; 50 limiting events for 5 terms (EPV 10.0); negative binomial AIC 475.2. EPV 10.0 is close to the threshold of 10, so the coefficients are less stable.\n\nPearson chi2/df = 6.73, above 1.5: there is overdispersion; negative binomial is used because its AIC is smaller (475.2 versus 900.9 for Poisson).\n\n**Significant (p BH < 0.05).** Switching water source compared with not: mean months of water shortage is 3.54 times as high, that is, higher (95% CI 1.46 to 8.58; p BH = 0.026).\n\n**Not significant after BH correction, but near the threshold:** Bandung City (vs Bandung Regency) (IRR 2.38; p BH = 0.106; p Wald = 0.042). Do not read this as an association: a small Wald p alone is not enough after many terms have been tested.\n\nScreening: 1 removed because it had fewer than 5 distinct cases (Ever affected (vs not)); 17 removed to keep EPV at 10 or above, starting from the weakest (Received assistance (vs not), Piped water (vs other), Track A (vs B) and 14 others).\n\n**Model 4 (negative binomial): Months of food shortage**\n\n| Term | IRR | 95% CI | p (BH) | Significant |\n|---|---|---|---|---|\n| Food coping (per strategy) | 3.56 | 1.59 to 7.97 | 0.002 | yes |\n\nFit: n = 168; 17 limiting events for 1 term (EPV 17.0); negative binomial AIC 207.9.\n\nPearson chi2/df = 5.21, above 1.5: there is overdispersion; negative binomial is used because its AIC is smaller (207.9 versus 453.3 for Poisson).\n\n**Significant (p BH < 0.05).** Each additional food coping strategy: mean months of food shortage is 3.56 times as high, that is, higher (95% CI 1.59 to 7.97; p BH = 0.002).\n\nScreening: 1 removed because it had fewer than 5 distinct cases (Ever affected (vs not)); 20 removed to keep EPV at 10 or above, starting from the weakest (Farming livelihood (vs other), Service disrupted (vs not), Household head (vs member) and 17 others).\n\n**Model 4 (negative binomial): Consecutive crop failures**\n\n| Term | IRR | 95% CI | p (BH) | Significant |\n|---|---|---|---|---|\n| Farming livelihood (vs other) | 7.23 | 1.90 to 27.55 | 0.007 | yes |\n| Livelihood coping (per strategy) | 1.69 | 1.01 to 2.81 | 0.045 | yes |\n\nFit: n = 168; 20 limiting events for 2 terms (EPV 10.0); negative binomial AIC 172.3. EPV 10.0 is close to the threshold of 10, so the coefficients are less stable.\n\nPearson chi2/df = 2.90, above 1.5: there is overdispersion; negative binomial is used because its AIC is smaller (172.3 versus 198.7 for Poisson).\n\n**Significant (p BH < 0.05).** Farming livelihood compared with other: mean consecutive crop failures is 7.23 times as high, that is, higher (95% CI 1.90 to 27.55; p BH = 0.007). The CI is wide, so the estimate is less precise. Each additional livelihood coping strategy: mean consecutive crop failures is 1.69 times as high, that is, higher (95% CI 1.01 to 2.81; p BH = 0.045).\n\nScreening: 1 removed because it had fewer than 5 distinct cases (Ever affected (vs not)); 18 removed to keep EPV at 10 or above, starting from the weakest (Buying water (vs not), Number of household members (per person), Switching water source (vs not) and 15 others).\n\n**Model 4 (Poisson): Household members who left (minus 1)**\n\n| Term | IRR | 95% CI | p (BH) | Significant |\n|---|---|---|---|---|\n| Number of household members (per person) | 1.20 | 1.06 to 1.35 | 0.017 | yes |\n| Length of residence (per 10 years) | 0.83 | 0.70 to 0.99 | 0.054 | no |\n| Piped water (vs other) | 0.49 | 0.22 to 1.10 | 0.084 | no |\n| Track A (vs B) | 5.42 | 1.41 to 20.77 | 0.027 | yes |\n\nFit: n = 133; 43 limiting events for 4 terms (EPV 10.8); McFadden R2 0.129; AIC 240.5; p LR < 0.001. EPV 10.8 is close to the threshold of 10, so the coefficients are less stable.\n\nPearson chi2/df = 1.06: no meaningful overdispersion, so Poisson is adequate.\n\n**Significant (p BH < 0.05).** Each additional household member: mean household members who left (minus 1) is 1.20 times as high, that is, higher (95% CI 1.06 to 1.35; p BH = 0.017). Track A compared with B: mean household members who left (minus 1) is 5.42 times as high, that is, higher (95% CI 1.41 to 20.77; p BH = 0.027). The CI is wide, so the estimate is less precise.\n\n**Not significant after BH correction, but near the threshold:** Length of residence (per 10 years) (IRR 0.83; p BH = 0.054; p Wald = 0.041); Piped water (vs other) (IRR 0.49; p BH = 0.084; p Wald = 0.084). Do not read these as associations: a small Wald p alone is not enough after many terms have been tested.\n\nScreening: 13 predictors were not entered because more than 5% of their data were missing (Service disrupted (vs not), Buying water (vs not), Switching water source (vs not) and 10 others); 6 removed to keep EPV at 10 or above, starting from the weakest (Age (per 10 years), Female (vs male), Regency/City and 3 others)."
+ },
+ "narasi_regresi.kurva_poisson": {
+  "id": "0cd5ba2ddeff",
+  "en": "### Predicted count curves (Poisson)\n\nThe exponential curve shows the predicted mean count from the Poisson model across its strongest numeric predictor, with a 95% CI band and observed data points (jittered slightly so they do not overlap). The curve is a model prediction, not a trend observed in the data: the line shows what the model expects for households with the other predictors at their mean or mode. On an exponential curve the relative change is constant (equal to the IRR per unit), while the absolute change grows toward the right end.\n\n**Number of coping strategies** (n = 168), by months of food shortage: predicted mean count 2.6 (95% CI 2.0 to 3.3) at 0 months and 4.3 (3.1 to 6.0) at 12 months, the upper end of the data range. IRR 1.04 per month. In the model table, months of food shortage is significant after BH correction (p BH < 0.001).\n\n**Months of water shortage** (n = 168), by months of food shortage: predicted mean count 1.5 (95% CI 0.7 to 3.3) at 0 months and 3.0 (0.9 to 9.7) at 12 months, the upper end of the data range. IRR 1.06 per month. In the model table, months of food shortage is not significant after BH correction (smallest p BH 0.249). The CI widens at the right end, where data are sparsest."
+ },
+ "narasi_regresi.linier": {
+  "id": "08dac9146431",
+  "en": "### Linear regression\n\nTwo continuous outcomes are modelled with simple linear regression (OLS, HC1 heteroskedasticity-consistent standard errors): the line is the model prediction and the band is the 95% CI. The line is not an observed trend, and the spread of points shows how far the data lie from the line. p BH is corrected across these two regressions.\n\n**Monthly water cost by number of household members** (n = 103): R2 = 0.00, that is, about 0% of the variance in the outcome is captured by this line; mean monthly water cost is 1% lower for each additional person (95% CI -33% to +46%); a log scale is used because the distribution is right-skewed. This relationship is not significant (p BH = 0.975): the 95% CI includes 0, so the direction of the relationship is uncertain. 1 value of 0 was excluded from the log model.\n\nData note: 39 of 103 water cost values are below Rp 1,000 and were likely entered in thousands of rupiah, so this cost regression is less reliable until the units are checked.\n\n**Months of water shortage by impact score** (n = 168): R2 = 0.02, that is, about 2% of the variance in the outcome is captured by this line; mean months of water shortage is 0.46 months higher for each additional score point (95% CI -0.07 to +0.99). This relationship is not significant (p BH = 0.172): the 95% CI includes 0, so the direction of the relationship is uncertain."
+ },
+ "narasi_regresi.diagnostik": {
+  "id": "f4341415fb98",
+  "en": "### Residual diagnostics\n\nResiduals are used to check whether the model form fits the data. Three panels show different checks.\n\n**Pearson residuals by predicted value, Poisson model of number of coping strategies (n = 168).** If the model fits, the points scatter randomly around 0 with no funnel or curve, and the lowess line is flat at 0. Here 3.0% of residuals exceed 2 in absolute value (largest 3.3); a percentage well above 5% indicates overdispersion or a poorly fitting model form.\n\n**Histogram of deviance residuals, Model 1a (n = 400).** With a binary outcome each household has only two possible residual values depending on its outcome (Track A or B), so two peaks are an expected shape and not a sign of a poor model. What matters is extreme residuals: 2.2% exceed 2 in absolute value, the largest 2.6.\n\n**Q-Q plot, monthly water cost regression (n = 103).** The points deviate clearly from the line (Q-Q correlation 0.93) and the residuals are fairly symmetric (skewness -0.35).\n\n**Q-Q plot, months of water shortage regression (n = 168).** The points deviate clearly from the line (Q-Q correlation 0.80) and the residuals are right-skewed (skewness 2.54).\n\nDeviation from the line means the residuals are not normally distributed. HC1 heteroskedasticity-consistent standard errors do not require normal residuals, but with a small n and a skewed distribution, the linear regression CIs should be read as rough estimates."
+ },
+ "narasi_regresi.ringkasan": {
+  "id": "d612cf46b866",
+  "en": "### Regression summary\n\n12 of 12 models fitted (0 skipped). 16 of 68 terms are significant (BH p < 0.05).\n\n- Model 1a: Length of residence (per 10 years) (OR 0.53).\n- Model 1b: Female (vs male) (OR 8.18); Length of residence (per 10 years) (OR 0.48).\n- Model 2, harvest lost (higher = more): Farming livelihood (vs other) (OR 8.21); Livelihood coping (per strategy) (OR 2.88).\n- Model 3: Length of residence (per 10 years) (RRR 0.25, Whole household moved away); Length of residence (per 10 years) (RRR 0.70, Long-term migrant member); Length of residence (per 10 years) (RRR 0.42, Temporary migrant member).\n- Model 4, number of coping strategies: Months of food shortage (per month) (IRR 1.04); Received assistance (vs not) (IRR 1.41).\n- Model 4, months of water shortage: Switching water source (vs not) (IRR 3.54).\n- Model 4, months of food shortage: Food coping (per strategy) (IRR 3.56).\n- Model 4, consecutive failed harvests: Farming livelihood (vs other) (IRR 7.23); Livelihood coping (per strategy) (IRR 1.69).\n- Model 4, household members who left (minus 1): Household size (per person) (IRR 1.20); Track A (vs B) (IRR 5.42).\n\n**Appears in more than one model:** Length of residence (per 10 years) (Model 1a, 1b, 3); Farming livelihood (vs other) (Model 2, 4); Livelihood coping (per strategy) (Model 2, 4). Recurring findings are more credible than single findings, but these models use the same data and are not independent.\n\nNo significant terms: Model 2, household income (higher = lower); Model 2, adequacy of assistance (higher = more adequate); Model 2, conditions after moving (higher = worse).\n\n**What cannot be concluded:**\n\n- Cause and effect, because the data are cross-sectional: what is observed is association, and the direction of influence is unknown.\n- Prevalence or rate of Track A in the population, because the sample is quota-based and unweighted, and the share of Track A is set by the design.\n- Certainty of the findings: the BH correction applies only within one model, while 12 models and 68 terms were tested after predictors were screened, so p values tend to be too optimistic.\n- The role of the 13 predictors with more than 5% missing data in Model 1a (for example Disrupted services (vs not), Buying water (vs not), Switching water source (vs not)): they were not included in that model.\n- The size of probabilities from models with poor calibration (Hosmer-Lemeshow p below 0.05): Model 1a.\n- The substantive meaning of length of residence for whole-household moves, because the relationship is partly shaped by the design."
+ }
+}

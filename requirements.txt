@@ -1,0 +1,17 @@
+matplotlib==3.11.2
+networkx==3.7
+numpy==2.5.4
+openpyxl==3.1.5
+pandas==3.0.6
+pillow==12.3.0
+plotly==7.1.0
+pytest==9.1.1
+python-dotenv==1.2.4
+requests==2.34.2
+scipy==1.18.1
+statsmodels==0.15.0
+nbclient==0.11.0
+nbformat==5.11.1
+ipykernel==7.4.0
+wordcloud==1.9.6
+python-docx==1.2.0  # gabung.py notulen .md -> .docx (folder transkrip)

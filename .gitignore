@@ -1,0 +1,26 @@
+# rahasia
+.env
+
+# data responden dan hasil olah (berisi data pribadi / belum untuk publik)
+data/raw/*
+!data/raw/upload/
+data/raw/upload/*
+!data/raw/upload/.gitkeep
+data/processed/
+data/kualitatif/*
+!data/kualitatif/.gitkeep
+logs/
+
+# lingkungan Python
+.venv
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# sistem dan Office
+.DS_Store
+~$*
+
+# beban kerja enumerator: internal tim, tidak di-commit
+output/*/00_data_check/grafik/enumerator.png
+output/status/*/00_status/enumerator.png

@@ -1,0 +1,199 @@
+{
+ "kurva_logit": {
+  "x": "Lama tinggal",
+  "satuan": "tahun",
+  "kunci": "lama",
+  "n": 225,
+  "xp": [
+   0.0,
+   50.0
+  ],
+  "garis": [
+   {
+    "nama": "Semua responden",
+    "p": [
+     0.45551370030071947,
+     0.2955596688070331
+    ],
+    "lo": [
+     0.31335046377826664,
+     0.1877759767631402
+    ],
+    "hi": [
+     0.6053166220481606,
+     0.4322838252777211
+    ]
+   }
+  ]
+ },
+ "roc_kalibrasi": {
+  "1a": {
+   "auc": 0.6190090397407471,
+   "n": 225,
+   "selisih_rata": 0.08123297405289842,
+   "selisih_maks": 0.13790619150010233,
+   "desil": 10
+  },
+  "1b": {
+   "auc": 0.688999613003096,
+   "n": 212,
+   "selisih_rata": 0.07768171570829512,
+   "selisih_maks": 0.15205666547155938,
+   "desil": 10
+  }
+ },
+ "kurva_ordinal": {
+  "hasil": "Pendapatan RT",
+  "x": "Jumlah ART",
+  "satuan": "orang",
+  "n": 212,
+  "xp": [
+   3.0,
+   8.0
+  ],
+  "kategori": [
+   "Kurang lebih sama",
+   "Agak lebih rendah",
+   "Jauh lebih rendah + Hampir tidak ada penghasilan"
+  ],
+  "p_rendah": [
+   0.48969497186845634,
+   0.36752729131782536,
+   0.1427777368137183
+  ],
+  "p_tinggi": [
+   0.8008240746338097,
+   0.160943427715717,
+   0.03823249765047332
+  ]
+ },
+ "kurva_multinomial": {
+  "x": "Lama tinggal",
+  "satuan": "tahun",
+  "n": 225,
+  "xp": [
+   0.0,
+   50.0
+  ],
+  "kategori": [
+   "Tetap tinggal",
+   "Seluruh RT pindah + Anggota migrasi jangka panjang",
+   "Anggota migrasi sementara + Ingin pindah, tidak bisa"
+  ],
+  "p_rendah": [
+   0.5239134810507485,
+   0.22121087333146167,
+   0.25487564561778975
+  ],
+  "p_tinggi": [
+   0.6699938498808465,
+   0.23361895488529594,
+   0.09638719523385751
+  ]
+ },
+ "kurva_poisson": [
+  {
+   "hasil": "Jumlah strategi koping",
+   "x": "Bulan kurang pangan",
+   "satuan": "bulan",
+   "n": 212,
+   "xp": [
+    0.0,
+    9.0
+   ],
+   "mu": [
+    3.6400383498551334,
+    7.325106450768378
+   ],
+   "lo": [
+    3.2935353418254776,
+    5.922587448843691
+   ],
+   "hi": [
+    4.02299590356671,
+    9.059753862404238
+   ],
+   "irr": 1.0807999881212078
+  },
+  {
+   "hasil": "Bulan kekurangan air",
+   "x": "Bulan kurang pangan",
+   "satuan": "bulan",
+   "n": 212,
+   "xp": [
+    0.0,
+    9.0
+   ],
+   "mu": [
+    3.7119602771821945,
+    8.125611993723236
+   ],
+   "lo": [
+    3.0719489946360072,
+    5.8312385229731225
+   ],
+   "hi": [
+    4.485311808053355,
+    11.322735300986286
+   ],
+   "irr": 1.0909525513020912
+  }
+ ],
+ "linier": [
+  {
+   "y": "Biaya air per bulan",
+   "x": "jumlah ART",
+   "s": "orang",
+   "n": 211,
+   "log": true,
+   "nol": 0,
+   "r2": 0.0007578267505824465,
+   "b": 1.9010932633882982,
+   "lo": -5.398233070853708,
+   "hi": 9.763624352290567,
+   "p": 0.6194669689874036,
+   "kecil": 208
+  },
+  {
+   "y": "Bulan kekurangan air",
+   "x": "skor dampak",
+   "s": "poin skor",
+   "n": 212,
+   "log": false,
+   "nol": 0,
+   "r2": 0.011992684142041354,
+   "b": -0.32810704075918873,
+   "lo": -0.7079210757363933,
+   "hi": 0.051706994218015834,
+   "p": 0.09042899850786833,
+   "kecil": null
+  }
+ ],
+ "diagnostik": {
+  "poisson": {
+   "hasil": "Jumlah strategi koping",
+   "n": 212,
+   "maks": 1.9775435672438504,
+   "persen_besar": 0.0
+  },
+  "deviance": {
+   "n": 225,
+   "persen_besar": 0.0,
+   "maks": 1.8597505622412125
+  },
+  "qq": [
+   {
+    "y": "Biaya air per bulan",
+    "n": 211,
+    "r_qq": 0.761523143128489,
+    "miring": 2.754362369682841
+   },
+   {
+    "y": "Bulan kekurangan air",
+    "n": 212,
+    "r_qq": 0.9641064294635223,
+    "miring": 0.09817567212428635
+   }
+  ]
+ }
+}

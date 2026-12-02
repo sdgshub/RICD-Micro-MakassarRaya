@@ -1,0 +1,75 @@
+KERANGKA ACUAN KEGIATAN (TERMS OF REFERENCE) WAWANCARA INSTANSI - KAJIAN MICRO-LEVEL DROUGHT ANALYSIS
+A. Latar Belakang
+Sustainable Development Goals Hub Universitas Indonesia (SDGs Hub UI) bekerja sama dengan International Organization for Migration (IOM) Indonesia melaksanakan kajian Micro-Level Drought Analysis sebagai bagian dari penyusunan Resilience Index for Climate and Disaster (RICD). Kajian ini dilatarbelakangi oleh tekanan kekeringan (drought) yang terus meningkat di wilayah Cekungan Bandung, cekungan geografis yang menampung tiga karakter wilayah administratif dengan pola keterpaparan dan kerentanan yang berbeda-beda terhadap kekeringan.
+Kecamatan Baleendah (Kabupaten Bandung) mewakili karakter dataran rendah dengan aktivitas pertanian dan permukiman padat yang bergantung pada ketersediaan air permukaan dan irigasi. Kecamatan Ujungberung (Kota Bandung) mewakili karakter perkotaan padat yang bergantung pada air tanah dan jaringan perpipaan, sehingga rentan terhadap penurunan muka air tanah dan gangguan pasokan air bersih. Kecamatan Lembang (Kabupaten Bandung Barat) mewakili karakter dataran tinggi dengan aktivitas hortikultura dan sumber mata air, yang meskipun relatif kaya sumber air, tetap menghadapi risiko penurunan debit mata air akibat perubahan tutupan lahan dan pola curah hujan. Keragaman karakter wilayah ini menunjukkan bahwa kekeringan tidak dapat dipahami secara tunggal, melainkan perlu dianalisis menurut konteks lokal masing-masing wilayah.
+Kekeringan berdampak luas terhadap kehidupan masyarakat, antara lain terhadap mata pencaharian yang bergantung pada ketersediaan air seperti pertanian dan hortikultura, terhadap kesehatan masyarakat akibat terbatasnya akses air bersih dan sanitasi, serta terhadap mobilitas penduduk yang dapat terdorong untuk mencari sumber air atau penghidupan alternatif pada masa kekeringan berkepanjangan. Dampak-dampak tersebut umumnya dirasakan secara tidak merata antarwilayah maupun antarkelompok masyarakat, sehingga diperlukan indeks ketahanan yang mampu menangkap variasi tersebut pada tingkat mikro, yaitu pada satuan wilayah administratif yang lebih kecil dan rumah tangga, bukan hanya pada tingkat agregat kabupaten/kota atau provinsi.
+Data primer kajian ini dikumpulkan melalui household survey terhadap 420 rumah tangga, yang terbagi atas 201 rumah tangga di Kecamatan Baleendah, 71 rumah tangga di Kecamatan Ujungberung, dan 148 rumah tangga di Kecamatan Lembang. Penarikan sampel dilakukan secara berjenjang dengan bobot populasi (multistage probability sampling) agar representatif terhadap struktur kependudukan masing-masing wilayah. Data tersebut dilengkapi dengan Focus Group Discussion di setiap wilayah kajian serta wawancara dengan instansi yang menangani kebencanaan dan sektor terkait, yang menjadi dasar pelaksanaan kegiatan ini. Wawancara instansi disusun untuk melengkapi data primer tersebut dengan perspektif dan data kelembagaan mengenai penanggulangan kekeringan di wilayah kajian.
+B. Dasar Pemikiran dan Kerangka Analisis
+Kerangka analisis Resilience Index for Climate and Disaster (RICD) menilai ketahanan suatu wilayah atau kelompok masyarakat terhadap bencana, dalam hal ini kekeringan, melalui empat dimensi yang saling berkaitan, yaitu:
+• Bahaya (hazard): karakteristik dan kecenderungan kejadian kekeringan di suatu wilayah, termasuk frekuensi, durasi, dan intensitasnya
+• Keterpaparan (exposure): sejauh mana penduduk, aset, dan aktivitas ekonomi berada pada posisi yang berisiko terdampak kekeringan
+• Kerentanan (vulnerability): kondisi yang memperbesar kemungkinan atau besaran dampak kekeringan, termasuk kondisi sosial-ekonomi dan ketergantungan pada sumber daya air tertentu
+• Kapasitas (capacity): kemampuan individu, rumah tangga, masyarakat, dan kelembagaan untuk mengantisipasi, menghadapi, dan memulihkan diri dari dampak kekeringan
+Keempat dimensi tersebut dinilai secara berjenjang, mulai dari tingkat makro pada skala kabupaten/kota dan provinsi yang umumnya bersumber dari data sekunder dan statistik resmi, hingga tingkat mikro pada skala kecamatan, desa/kelurahan, dan rumah tangga yang memerlukan data primer langsung dari masyarakat dan instansi setempat. Analisis tingkat mikro dalam kajian ini berfungsi melengkapi dan memperdalam gambaran tingkat makro, dengan menangkap variasi kondisi antarwilayah dan antarkelompok masyarakat yang tidak selalu terlihat pada data agregat. Data dan perspektif yang digali melalui wawancara instansi menjadi salah satu sumber utama bagi penilaian dimensi kapasitas pada tingkat kelembagaan, sekaligus pelengkap bagi penilaian dimensi bahaya, keterpaparan, dan kerentanan yang digali melalui household survey dan Focus Group Discussion.
+C. Tujuan Kegiatan
+Tujuan umum kegiatan wawancara instansi ini adalah memperoleh data dan perspektif kelembagaan mengenai kekeringan di wilayah kajian guna melengkapi penyusunan Resilience Index for Climate and Disaster (RICD). Secara khusus, kegiatan ini bertujuan untuk:
+• Memperoleh data dan riwayat kejadian kekeringan di wilayah kajian dari sudut pandang instansi yang menangani kebencanaan
+• Memahami kebijakan, program, dan anggaran penanggulangan kekeringan yang telah dan sedang dijalankan oleh instansi terkait
+• Menilai kapasitas kelembagaan, meliputi personel, sarana, dan logistik yang dimiliki dalam penanggulangan kekeringan
+• Menggali sistem peringatan dini dan alur informasi kekeringan antara instansi dan masyarakat
+• Memahami pola koordinasi lintas instansi serta dengan pemerintah kecamatan dan desa dalam penanggulangan kekeringan
+• Melengkapi data household survey dengan informasi kelembagaan guna penyusunan RICD yang menyeluruh
+D. Ruang Lingkup Informasi yang Digali
+Informasi yang digali melalui wawancara instansi dikelompokkan dalam beberapa subtema berikut.
+1. Data dan riwayat kejadian kekeringan
+• Riwayat kejadian kekeringan di wilayah kajian, termasuk periode, luas wilayah terdampak, dan tingkat keparahannya
+• Dampak kekeringan yang tercatat atau diketahui instansi terhadap masyarakat, pertanian/hortikultura, dan ketersediaan air bersih
+2. Kebijakan, program, dan anggaran penanggulangan
+• Kebijakan dan regulasi daerah yang relevan dengan penanggulangan kekeringan
+• Program penanggulangan kekeringan yang telah dan sedang dijalankan, termasuk distribusi air bersih pada masa darurat
+• Alokasi dan mekanisme anggaran penanggulangan kekeringan
+3. Kapasitas kelembagaan, personel, sarana, dan logistik
+• Jumlah dan kompetensi personel yang menangani kekeringan
+• Sarana dan prasarana yang dimiliki, termasuk kendaraan tangki air dan peralatan pendukung
+• Ketersediaan dan mekanisme pengadaan logistik penanggulangan kekeringan
+4. Sistem peringatan dini dan alur informasi
+• Mekanisme pemantauan dan peringatan dini kekeringan yang digunakan instansi
+• Alur penyampaian informasi peringatan dari instansi kepada pemerintah kecamatan/desa dan masyarakat
+5. Koordinasi lintas instansi dan dengan pemerintah kecamatan/desa
+• Pola koordinasi dengan instansi lain dalam penanggulangan kekeringan
+• Pola koordinasi dengan pemerintah kecamatan dan desa/kelurahan di wilayah terdampak
+6. Praktik adaptasi masyarakat dan kelompok rentan
+• Praktik adaptasi masyarakat terhadap kekeringan yang diketahui oleh instansi
+• Perhatian khusus terhadap kelompok rentan, seperti petani kecil, lanjut usia, dan rumah tangga berpendapatan rendah
+7. Kebutuhan dan tantangan ke depan
+• Tantangan yang dihadapi instansi dalam penanggulangan kekeringan selama ini
+• Kebutuhan dukungan, baik kelembagaan, sarana, maupun kebijakan, untuk penanggulangan kekeringan yang lebih baik
+E. Metode dan Tahapan Pelaksanaan
+Kegiatan dilaksanakan melalui wawancara semi-terstruktur secara tatap muka dengan pejabat atau staf yang berwenang dan relevan di instansi terkait, menggunakan pedoman wawancara yang telah disusun oleh tim kajian. Wawancara berlangsung selama 60-90 menit untuk setiap sesi, dengan narasumber yang disesuaikan dengan kesediaan dan kewenangan di masing-masing instansi.
+Setiap sesi wawancara dilaksanakan oleh tim kajian yang terdiri atas pewawancara, yang memandu alur pertanyaan dan menggali jawaban narasumber secara mendalam, dan pencatat, yang mendokumentasikan jawaban serta informasi pendukung selama wawancara berlangsung. Pencatatan tertulis dan perekaman audio dilakukan atas persetujuan narasumber, dan semata-mata digunakan untuk kepentingan dokumentasi dan analisis kajian.
+Apabila terdapat informasi yang memerlukan klarifikasi lebih lanjut setelah sesi wawancara berlangsung, tim kajian dapat menghubungi narasumber kembali melalui saluran komunikasi daring untuk melengkapi atau mengonfirmasi data yang telah diperoleh.
+F. Waktu dan Tempat
+Kegiatan wawancara direncanakan berlangsung pada:
+• Hari/tanggal: Senin, 12 Oktober 2026
+• Waktu: menyesuaikan kesediaan Bapak/Ibu
+• Tempat: kantor Badan Penanggulangan Bencana Daerah (BPBD) di masing-masing wilayah kajian
+G. Keluaran yang Diharapkan
+• Ringkasan data dan riwayat kejadian kekeringan di wilayah kajian menurut catatan instansi
+• Catatan kebijakan, program, dan anggaran penanggulangan kekeringan yang relevan dengan penyusunan RICD
+• Gambaran kapasitas kelembagaan, personel, sarana, dan logistik dalam penanggulangan kekeringan
+• Gambaran sistem peringatan dini, alur informasi, dan pola koordinasi lintas instansi
+• Masukan bagi analisis dimensi bahaya, keterpaparan, kerentanan, dan kapasitas dalam kajian Micro-Level Drought Analysis
+H. Pemanfaatan Hasil
+Hasil wawancara instansi akan diolah bersama data household survey dan Focus Group Discussion untuk menyusun Resilience Index for Climate and Disaster (RICD) pada tingkat mikro di wilayah kajian. Selain berkontribusi pada penyusunan RICD, hasil kajian ini juga diharapkan dapat menjadi masukan bagi perencanaan dan penguatan penanggulangan kekeringan oleh instansi terkait di daerah, termasuk dalam perumusan kebijakan, program, dan pengalokasian sumber daya yang lebih tepat sasaran.
+I. Etika Penelitian, Kerahasiaan, dan Perlindungan Data
+Pelaksanaan wawancara mengikuti prinsip etika penelitian yang menjunjung tinggi hak dan kenyamanan narasumber. Sebelum wawancara dimulai, tim kajian menyampaikan penjelasan mengenai tujuan, proses, dan penggunaan data kegiatan, serta meminta persetujuan narasumber untuk berpartisipasi (informed consent).
+Identitas narasumber dijaga kerahasiaannya dan tidak dipublikasikan tanpa persetujuan. Data dan informasi yang diperoleh disimpan secara terbatas dan digunakan semata-mata untuk kepentingan kajian Micro-Level Drought Analysis dan penyusunan RICD. Narasumber memiliki hak untuk menolak menjawab pertanyaan tertentu, menghentikan wawancara, atau mencabut keterangan yang telah diberikan, tanpa akibat apa pun bagi narasumber maupun instansi yang diwakilinya.
+J. Tim Pelaksana
+Kegiatan ini dilaksanakan oleh SDGs Hub UI selaku pelaksana kajian, dengan dukungan International Organization for Migration (IOM) Indonesia selaku mitra kajian. Tim pelaksana SDGs Hub UI bertanggung jawab atas perencanaan, pelaksanaan wawancara, pengolahan data, dan penyusunan laporan kajian, sementara IOM Indonesia berperan dalam dukungan teknis dan substansi sesuai dengan kerja sama yang telah disepakati.
+K. Dukungan yang Diharapkan dari Instansi
+• Kesediaan menyediakan waktu bagi pejabat atau staf yang berwenang dan relevan untuk diwawancarai
+• Kesediaan berbagi data, dokumen, atau catatan terkait kejadian dan penanggulangan kekeringan yang relevan dengan kajian
+• Fasilitasi akses dan koordinasi dengan unit atau bidang lain di internal instansi apabila diperlukan
+• Masukan mengenai pihak lain yang relevan untuk dilibatkan dalam kajian ini
+L. Narahubung
+Pertanyaan dan konfirmasi lebih lanjut mengenai kegiatan ini dapat disampaikan kepada Sdr. Adnan, Project Manager SDGs Hub UI (WhatsApp 085602614256).
