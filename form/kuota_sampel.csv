@@ -1,10 +1,16 @@
 kabupaten,kecamatan,desa,target,A_laki_laki,A_perempuan,B_laki_laki,B_perempuan
-Kabupaten Maros,Bontoa,Ampekale,27,7,7,7,6
-Kabupaten Maros,Bontoa,Pajukukang,27,7,7,7,6
-Kabupaten Maros,Bontoa,Tunikamaseang,27,7,7,6,7
-Kabupaten Maros,Bontoa,Tupabiring,27,7,6,7,7
-Kabupaten Maros,Bontoa,Bonto Bahari,27,6,7,7,7
-Kota Makassar,Tallo,Kaluku Bodoa,114,28,29,29,28
-Kota Makassar,Tallo,Buloa,57,14,15,14,14
-Kota Makassar,Tallo,Pannampu,57,14,14,15,14
-Kota Makassar,Tallo,Tallo,57,14,14,14,15
+Kabupaten Maros,Bontoa,Ampekale,40,10,10,10,10
+Kabupaten Maros,Bontoa,Pajukukang,40,10,10,10,10
+Kabupaten Maros,Bontoa,Tunikamaseang,40,10,10,10,10
+Kabupaten Maros,Bontoa,Tupabiring,40,10,10,10,10
+Kabupaten Maros,Bontoa,Bonto Bahari,40,10,10,10,10
+Kota Makassar,Biringkanaya,Bulurokeng,23,5,6,6,6
+Kota Makassar,Biringkanaya,Katimbang,23,6,5,6,6
+Kota Makassar,Biringkanaya,Paccerakkang,23,6,6,5,6
+Kota Makassar,Biringkanaya,Untia,23,6,6,6,5
+Kota Makassar,Biringkanaya,Bakung,23,6,6,5,6
+Kota Makassar,Tallo,Kaluku Bodoa,21,6,5,5,5
+Kota Makassar,Tallo,Buloa,21,5,6,5,5
+Kota Makassar,Tallo,Pannampu,21,5,5,6,5
+Kota Makassar,Tallo,Tallo,21,5,5,5,6
+Kota Makassar,Tallo,Lembo,21,5,5,6,5

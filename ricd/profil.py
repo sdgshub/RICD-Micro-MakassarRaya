@@ -11,7 +11,7 @@ import numpy as np
 import pandas as pd
 from scipy.stats import chi2_contingency
 
-from .analysis import DESA, tulis_excel
+from .analysis import DESA, bobot, tulis_excel
 from .charts import batang_frekuensi, batang_silang
 from .form import TEKS
 from .gaya import KATEGORI, NETRAL, plt, simpan, tinta_di_atas, warna_urut
@@ -100,7 +100,7 @@ def _donut(ax, counts, colors):
     return w
 
 
-def _donut_total(d, urut, warna, path, catatan):
+def _donut_total(d, w, urut, warna, path, catatan):
     n = len(urut)
     nc = min(4, n)
     nr = -(-n // nc)
@@ -109,9 +109,9 @@ def _donut_total(d, urut, warna, path, catatan):
     for ax, (v, kats) in zip(axes.flat, urut.items()):
         s = d[v].dropna()
         ks = [k for k in kats if k in set(s)]
-        w = _donut(ax, s.value_counts().reindex(ks), [warna[v][k] for k in ks])
+        w_ = _donut(ax, w[s.index].groupby(s).sum().reindex(ks), [warna[v][k] for k in ks])  # irisan berbobot
         ax.set_title(f"{v}\n(n = {len(s)})", fontsize=9, loc="center")
-        ax.legend(w, ks, loc="upper center", bbox_to_anchor=(0.5, 0), fontsize=7)
+        ax.legend(w_, ks, loc="upper center", bbox_to_anchor=(0.5, 0), fontsize=7)
     for ax in axes.flat[n:]:
         ax.axis("off")
     return simpan(fig, path, catatan)
@@ -138,6 +138,7 @@ def semua(rt, bahasa, folder, catatan=None):
     """Tulis folder/profil.xlsx dan grafik/: profil_<var>.png (total), profil_<var>_<potong>.png, donut_total.png, donut_<var>_desa.png. Daftar path PNG."""
     t, folder = TEKS[bahasa], Path(folder)
     d, urut = profil(rt, bahasa)
+    w = bobot(rt)  # persen berbobot, n mentah
     tabel, paths = {}, []
     kat = pd.DataFrame([{"variabel": v, "isian": x, "kategori": k} for v, kol in
                         zip([n[1 if bahasa == "id" else 2] for n in TEKS_BEBAS], [n[0] for n in TEKS_BEBAS]) if kol in rt
@@ -145,7 +146,8 @@ def semua(rt, bahasa, folder, catatan=None):
     for j, (v, kats) in enumerate(urut.items()):
         s = d[v].dropna()
         f = s.value_counts().reindex([k for k in kats if k in set(s)])
-        frek = pd.DataFrame({"n": f, "persen": f / f.sum() * 100})
+        fw = w[s.index].groupby(s).sum().reindex(f.index)
+        frek = pd.DataFrame({"n": f, "persen": fw / fw.sum() * 100})
         tabel[f"{j + 1} {v}"] = frek.round(1)
         paths.append(batang_frekuensi(frek, f"{v} (n = {int(f.sum())})", folder / "grafik" / f"profil_{j + 1:02d}.png",
                                       catatan, bahasa=bahasa))
@@ -157,7 +159,8 @@ def semua(rt, bahasa, folder, catatan=None):
             if g == "desa":
                 j_ = j_.reindex([k for k in DESA if k in j_.index])
             p = chi2_contingency(j_.to_numpy())[1] if min(j_.shape) >= 2 else np.nan
-            pr = j_.div(j_.sum(axis=1), axis=0) * 100
+            jw = pd.crosstab(x[g], x[v], values=w[x.index], aggfunc="sum").reindex_like(j_).fillna(0)
+            pr = jw.div(jw.sum(axis=1), axis=0) * 100
             pr.index = [f"{a} (n={n})" for a, n in zip(pr.index, j_.sum(axis=1))]
             nama_g = nid if bahasa == "id" else nen
             tabel[f"{j + 1} x {g}"] = pd.concat([j_, pr.round(1).add_suffix(" (%)").set_axis(j_.index)], axis=1).assign(p_chi2=round(p, 4))
@@ -169,7 +172,7 @@ def semua(rt, bahasa, folder, catatan=None):
     for v, kats in urut.items():
         pal = [NETRAL if k == LAIN[bahasa] else KATEGORI[i] for i, k in enumerate(kats)] if v in NOMINAL[bahasa] else warna_urut(len(kats))
         warna[v] = dict(zip(kats, pal))
-    paths.append(_donut_total(d, urut, warna, folder / "grafik" / "donut_total.png", catatan))
+    paths.append(_donut_total(d, w, urut, warna, folder / "grafik" / "donut_total.png", catatan))
     if "desa" in d:
         paths += [_donut_desa(d, v, kats, warna[v], bahasa, folder / "grafik" / f"donut_{j + 1:02d}_desa.png", catatan)
                   for j, (v, kats) in enumerate(urut.items())]

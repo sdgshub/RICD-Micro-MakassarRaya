@@ -12,7 +12,7 @@ import pandas as pd
 from . import analysis, periksa, profil, teknis
 from .config import INDIKATOR_UTAMA, POTONG
 from .form import TEKS, label_tanya
-from .silang_lanjut import MIN_N, T, wilson
+from .silang_lanjut import MIN_N, T
 
 CATAT = "*Data belum tersedia untuk grafik ini.*"
 MOBILITAS = {"c_ada_pergi", "c_pindah_6h", "c_ingin_pindah", "c_rencana_pindah"}
@@ -184,8 +184,9 @@ def _frek(D, q, cara, extra=None):
                      + (f", lalu {urut.index[1]} ({urut.iloc[1]['persen']:.0f}%, {int(urut.iloc[1]['n'])})." if len(urut) > 1 and urut.iloc[1]["n"] else "."))
     if q in ARTI:
         a, m = analysis._positif(rt, q)
-        lo, hi = wilson(a, m)
-        hasil.append(f"Rumah tangga yang {ARTI[q]}: {a} dari {m} ({a / m * 100:.0f}%, CI Wilson 95% {lo:.0f}% sampai {hi:.0f}%).")
+        k = analysis._kolom(rt, q)
+        p, lo, hi = analysis.persen_berbobot(k.isin(analysis.POSITIF.get(q, {"ya"})), analysis.bobot(rt).reindex(k.index))
+        hasil.append(f"Rumah tangga yang {ARTI[q]}: {a} dari {m} responden; {p:.0f}% setelah dibobot populasi (CI Wilson 95% {lo:.0f}% sampai {hi:.0f}%).")
     return _teks(cara, *hasil, *(extra(rt) if extra else []))
 
 
@@ -201,7 +202,7 @@ def _skip(rt):
 
 
 def _sampel(rt):
-    return ["Persen berasal dari sampel kuota tanpa pembobotan, jadi menggambarkan responden, bukan populasi."]
+    return ["Persen gabungan antarlokasi dibobot menurut jumlah penduduk lokasi; angka per lokasi dan per desa tidak terpengaruh. Sampel berbasis kuota, jadi hasil tetap menggambarkan responden."]
 
 
 @_aman
@@ -566,7 +567,7 @@ BAGIAN = [
                    "Pertanyaan dampak (kode b_) hanya dijawab oleh rumah tangga yang melaporkan pernah terdampak. Persen pada "
                    "grafik dampak dan adaptasi dihitung dari kelompok itu saja, bukan dari seluruh responden. Pertanyaan mobilitas "
                    "(kode c_) diajukan kepada seluruh responden, kecuali yang dicatat pada temuannya.\n\n"
-                   "Hasil berasal dari sampel kuota tanpa pembobotan. Grafik menggambarkan responden, bukan populasi."),
+                   "Persen gabungan antarlokasi dibobot menurut jumlah penduduk lokasi; angka per lokasi dan per desa tidak terpengaruh. Grafik menggambarkan responden."),
      "isi": [(P1 + "frek_q_pernah_terdampak.png", "narasi_survei.frek_q_pernah_terdampak")] +
             [(f"01_deskriptif/sejarah/grafik/sejarah_{v}.png", f"narasi_survei.sejarah_{v}")
              for v in ("tahun", "lama", "jumlah", "frekuensi", "dampak", "dampak_kabupaten")] +

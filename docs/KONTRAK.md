@@ -30,7 +30,7 @@ Input: `rt`, `pergi` dari `clean.ratakan` SEBELUM `publik` (butuh nama, `start`,
 - `baku_desa(teks, daftar) -> str | None` desa kuota paling mirip (difflib, cutoff 0.85).
 - `periksa(rt, pergi, form) -> cek`: satu baris per `_id`: `_submission_time, desa_baku, kecamatan, track, jenis_kelamin, kelengkapan, durasi_menit, alasan_keluar, peringatan, status` (`valid`/`dikeluarkan`). Kode di `periksa.KELUAR` dan `periksa.PERINGATAN`, dipisah `"; "`. Penolak hanya diberi `tidak_bersedia` (alasan lain tidak bermakna untuk mereka).
 - `kuota_sel(path, target) -> DataFrame` kuota 420 dan kuota 400 (largest remainder) per desa x track x jenis kelamin.
-- `seleksi(cek, kuota_path, target) -> (cek, capaian)`: status `final`/`cadangan`/`dikeluarkan`, kolom `alasan_status`; `capaian` per sel: `kuota_420, kuota_400, masuk, valid, final, kurang`. Sel kurang tidak diisi dari sel lain.
+- `seleksi(cek, kuota_path, target) -> (cek, capaian)`: status `final`/`cadangan`/`dikeluarkan`, kolom `alasan_status`; `capaian` per sel: `kuota_420, kuota_400, masuk, valid, final, kurang`. Kelebihan sel mengisi sisa target desa yang sama; bila total masih di bawah `target`, cadangan terbaik desa lain menutupnya.
 - `laporan_mutu(cek, capaian, bahasa, folder, catatan=None) -> (xlsx, png)` menulis `folder/data_check.xlsx` dan `folder/grafik/capaian_desa.png`.
 
 ## Analisis survei (`ricd/analysis.py`) dan diagram (`ricd/charts.py`)

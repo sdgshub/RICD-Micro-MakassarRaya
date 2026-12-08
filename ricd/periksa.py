@@ -211,7 +211,8 @@ def seleksi(cek, kuota_path=KUOTA, target=TARGET_ANALISIS):
     kuota = kuota_sel(kuota_path, target)
     c = cek.copy()
     c["peringatan"] = c["peringatan"].fillna("")
-    n_per = c["peringatan"].map(lambda s: len(s.split("; ")) if s else 0)
+    # durasi tidak ikut menentukan urutan (arahan 9 Des 2026); peringatan lain tetap hanya catatan
+    n_per = c["peringatan"].map(lambda s: len([k for k in s.split("; ") if k and k != "durasi_panjang"]))
     v = (c[c["status"] == "valid"].assign(n_per=n_per)
          .sort_values(["n_per", "kelengkapan", "_submission_time", "_id"], ascending=[True, False, True, True]))
     v["urut"] = v.groupby(SEL, dropna=False).cumcount()
@@ -221,6 +222,11 @@ def seleksi(cek, kuota_path=KUOTA, target=TARGET_ANALISIS):
     sisa = kuota.groupby("desa")["kuota_400"].sum() - v[v["final"]].groupby("desa_baku").size().reindex(kuota["desa"].unique(), fill_value=0)
     lebih = v[~v["final"] & v["desa_baku"].isin(sisa.index)]  # urutan kualitas v tetap
     v.loc[lebih.index[lebih.groupby("desa_baku").cumcount() < lebih["desa_baku"].map(sisa.clip(lower=0))], "final"] = True
+    # total masih di bawah target (kelurahan Kota Makassar kurang 1): cadangan terbaik desa lain menutup sisa, jadi n tetap
+    # 400 dan Kota Makassar memakai seluruh kuota 420-nya, margin tiap lokasi di bawah 10% (keputusan 9 Des 2026)
+    kurang = target - int(v["final"].sum())
+    if kurang > 0:
+        v.loc[v.index[~v["final"] & v["kuota_400"].notna()][:kurang], "final"] = True
     final = v.loc[v["final"], "_id"]
 
     valid = c["status"] == "valid"
@@ -347,15 +353,18 @@ def tulis_progres(cek, capaian, readme):
         kec_lalu = kec
     status = cek["status"]
     final, target = int((status == "final").sum()), int(capaian["kuota_400"].sum())
+    # capaian dihitung terhadap target desa: final di atas target desa hanya tambalan total 400, bukan capaian
+    isi_target = int(capaian.groupby("desa")[["final", "kuota_400"]].sum().min(axis=1).sum())
+    tambal = f" ({final - isi_target} of them from villages above target, topping up the total)" if final > isi_target else ""
     t = pd.to_datetime(cek["_submission_time"]).max()
-    isi = (f"\n\nAs of **{t.day} {t:%B %Y}** (latest submission), **{len(cek)}** household surveys have been received "
-           f"and **{final} of {target}** final respondents are filled ({final / target:.1%}); "
+    isi = (f"\n\nAs of **{t.day} {t:%B %Y}** (latest submission), **{len(cek)}** household surveys have been received; "
+           f"**{isi_target} of {target}** village target places are filled ({isi_target / target:.1%}) and {final} respondents are final{tambal}; "
            f"{int((status == 'dikeluarkan').sum())} excluded. "
            "This section is rewritten by `run.py status` and `run.py analisis`.\n\n"
            "| Sub-district | Village / Ward | Target (420) | Received | Final / quota (400) | Status |\n"
            "|---|---|:---:|:---:|:---:|---|\n" + "\n".join(baris) +
            f"\n| **Total** | **{capaian['desa'].nunique()} villages** | **{int(capaian['kuota_420'].sum())}** "
-           f"| **{len(cek)}** | **{final} / {target}** | **{final / target:.1%}** |\n\n")
+           f"| **{len(cek)}** | **{final} / {target}** | **{isi_target / target:.1%} of target** |\n\n")
     readme.write_text(teks[:awal] + isi + teks[akhir:], encoding="utf-8")
     return readme
 

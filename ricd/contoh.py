@@ -14,7 +14,7 @@ from .periksa import JK, kuota_sel
 
 AWAL = datetime(2026, 11, 21, 8, 0)  # setelah TANGGAL_MULAI, kecuali submission uji coba yang disisipkan
 # desa di luar lokasi kajian (kecamatan tetap dikenal KECAMATAN_KABUPATEN)
-LUAR = [("Bontoa", "Salenrang"), ("Bontoa", "Minasa Upa"), ("Tallo", "Lembo")]
+LUAR = [("Bontoa", "Salenrang"), ("Bontoa", "Minasa Upa"), ("Biringkanaya", "Berua")]
 TEMPLAT = ["Kalau kemarau, {} dan {} jadi masalah utama di sini.",
            "Kami mengandalkan {}, tetapi {} sering tidak cukup.",
            "Sejak kemarau panjang, {} berkurang dan {} makin sulit.",

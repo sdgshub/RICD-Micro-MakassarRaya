@@ -170,7 +170,7 @@ def test_kolom_hilang_tidak_membuat_gagal(dasar, form):
     ("Kel. Kaluku Bodoa", "Kaluku Bodoa"), ("desa ampekale", "Ampekale"), ("TUPA  BIRING", "Tupabiring"), ("Tupa-Biring", "Tupabiring"),
     ("Ds.Pajukukang", "Pajukukang"), ("Pajukukan", "Pajukukang"), ("Kelurahan Pannampu", "Pannampu"),
     ("Desa Bonto Bahari", "Bonto Bahari"), ("Kaluku-Bodoa", "Kaluku Bodoa"), ("Tunimakaseang", "Tunikamaseang"),
-    ("Salenrang", None), ("Lembo", None), ("Minasa Upa", None), ("", None), ("Desa", None), (None, None), (np.nan, None)])
+    ("Salenrang", None), ("Berua", None), ("Minasa Upa", None), ("Limbo", "Lembo"), ("", None), ("Desa", None), (None, None), (np.nan, None)])
 def test_baku_desa(teks, hasil):
     assert periksa.baku_desa(teks, DESA) == hasil
 
@@ -182,7 +182,7 @@ def test_kuota_largest_remainder(tmp_path):
     k = periksa.kuota_sel(f, 6)  # 3.0, 1.8, 0.6, 0.6 -> 3, 2, 1, 0 (sisa terbesar, seri menurut urutan berkas)
     assert k["kuota_400"].tolist() == [3, 2, 1, 0] and k["kuota_420"].tolist() == [5, 3, 1, 1]
     real = periksa.kuota_sel()
-    assert len(real) == 36 and real["kuota_420"].sum() == 420 and real["kuota_400"].sum() == 400
+    assert len(real) == 60 and real["kuota_420"].sum() == 420 and real["kuota_400"].sum() == 400
     assert (real["kuota_400"] - real["kuota_420"] * 400 / 420).abs().lt(1).all()  # tiap sel hanya dibulatkan
 
 
@@ -209,7 +209,7 @@ def test_seleksi_tepat_400(penuh):
                                  "masuk", "valid", "final", "kurang"]
     assert cap["valid"].sum() == 415 and cap["masuk"].sum() == 424  # 13 penolak tanpa sel dan 3 di luar lokasi tidak masuk sel
     per_sel = akhir[akhir["status"] == "final"].groupby(periksa.SEL).size()
-    assert per_sel.max() <= cap["kuota_400"].max() and len(per_sel) == 36
+    assert per_sel.max() <= cap["kuota_400"].max() and len(per_sel) == 60
     assert (akhir.loc[akhir["status"] == "cadangan", "alasan_status"] == "kuota desa penuh").all()
     dikeluarkan = akhir[akhir["status"] == "dikeluarkan"]
     assert (dikeluarkan["alasan_status"] == dikeluarkan["alasan_keluar"]).all()
@@ -219,7 +219,7 @@ def test_seleksi_tepat_400(penuh):
 def test_kelebihan_sel_mengisi_target_desa(penuh):
     _, cek, _, _ = penuh
     sel = cek[(cek["desa_baku"] == "Kaluku Bodoa") & (cek["track"] == "A") & (cek["jenis_kelamin"] == "laki_laki") & (cek["status"] == "valid")]
-    assert len(sel) == 28  # kuota_420 sel Kaluku Bodoa A1
+    assert len(sel) == 6  # kuota_420 sel Kaluku Bodoa A1
     c = cek.copy()
     c.loc[sel.index[2:], ["status", "alasan_keluar"]] = ["dikeluarkan", "duplikat"]  # sisa 2 valid
     akhir, cap = periksa.seleksi(c)
@@ -227,10 +227,24 @@ def test_kelebihan_sel_mengisi_target_desa(penuh):
     k = baris["kuota_400"]
     assert (baris["valid"], baris["final"], baris["kurang"]) == (2, 2, k - 2)
     desa = cap[cap["desa"] == "Kaluku Bodoa"]
-    # kelebihan sel lain di Kaluku Bodoa menambal kekurangan sampai target desa atau sampai valid habis
-    assert desa["final"].sum() == min(desa["kuota_400"].sum(), desa["valid"].sum())
-    assert cap[cap["desa"] != "Kaluku Bodoa"].eval("final == kuota_400").all()  # desa lain tidak ikut menambal
+    # desa itu tinggal 17 valid: semuanya final, kekurangan 4 ditutup cadangan desa lain sehingga total tetap 400
+    assert desa["final"].sum() == desa["valid"].sum() == 17
+    assert cap["final"].sum() == 400
     assert cap["final"].sum() == (akhir["status"] == "final").sum()
+
+
+def test_seleksi_menambal_kekurangan_dari_desa_lain(tmp_path):
+    f = tmp_path / "k.csv"
+    pd.DataFrame([{"kabupaten": "K", "kecamatan": "C", "desa": d, "target": 2, "A_laki_laki": 2, "A_perempuan": 0,
+                   "B_laki_laki": 0, "B_perempuan": 0} for d in "XY"]).to_csv(f, index=False)
+    dasar = dict(kecamatan="C", track="A", jenis_kelamin="laki_laki", durasi_menit=30.0, alasan_keluar="", peringatan="",
+                 kelengkapan=1.0, status="valid")
+    # X hanya punya 1 valid (kurang 1); Y punya 3 valid: 2 masuk kuota, 1 cadangan
+    cek = pd.DataFrame([{**dasar, "_id": i, "desa_baku": d, "_submission_time": pd.Timestamp("2026-10-01") + pd.Timedelta(days=i)}
+                        for i, d in enumerate("XYYY", 1)])
+    akhir, cap = periksa.seleksi(cek, f, 4)
+    assert (akhir["status"] == "final").sum() == 4 and (akhir["status"] == "cadangan").sum() == 0
+    assert cap.groupby("desa")["final"].sum().to_dict() == {"X": 1, "Y": 3}
 
 
 def test_urutan_kualitas_seleksi(tmp_path):
@@ -281,7 +295,7 @@ def test_laporan_mutu(bahasa, penuh, tmp_path):
     assert set(resp.columns) == set(periksa._t(k, bahasa) for k in ["_id", "_submission_time", "desa_baku", "kecamatan", "track",
                                                                   "jenis_kelamin", "kelengkapan", "durasi_menit", "alasan_keluar",
                                                                   "peringatan", "status", "alasan_status"])
-    assert len(kuota) == 36 and kuota.iloc[:, -1].sum() == 0
+    assert len(kuota) == 60 and kuota.iloc[:, -1].sum() == 0
     # bahasa lain tidak bocor: kode alasan mentah tidak muncul di sheet
     assert not any("tidak_bersedia" in t or "kuota desa penuh" in t for t in teks)
 
@@ -295,7 +309,7 @@ def test_laporan_status(bahasa, penuh, form, tmp_path):
     bersedia = int((~cek["alasan_keluar"].str.contains("tidak_bersedia")).sum())
     jumlah = periksa._t("jumlah", bahasa)
     assert len(resp) == bersedia == desa[jumlah].sum() == hari[jumlah].sum()  # tidak ada yang dikeluarkan
-    assert list(desa.iloc[:9, 1]) == DESA  # semua desa kuota tampil, urut berkas
+    assert list(desa.iloc[:len(DESA), 1]) == DESA  # semua desa kuota tampil, urut berkas
     assert len(tanya) == sum(not i["repeat"] for i in form["tanya"].values())
     assert tanya.iloc[:, 3].le(bersedia).all()
     teks = [str(x) for df in sheet.values() for x in df.to_numpy().ravel()]

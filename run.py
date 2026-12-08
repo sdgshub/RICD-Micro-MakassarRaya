@@ -43,7 +43,7 @@ def analisis(pakai_contoh=False, status=False):
         cek, capaian = periksa.seleksi(cek)
         final = set(cek.loc[cek["status"] == "final", "_id"])
     # 3. data bersih tanpa data pribadi
-    rt_pub = clean.publik(rt[rt["_id"].isin(final)])
+    rt_pub = analysis.pasang_bobot(clean.publik(rt[rt["_id"].isin(final)]), cek)  # bobot populasi angka gabungan (v7)
     pergi_pub = clean.publik(pergi[pergi["_id"].isin(final)])
     if not status:
         PROC.mkdir(parents=True, exist_ok=True)

@@ -51,8 +51,13 @@ def test_bh_dan_kelompok_kecil():
 
 
 def test_margin_rumus():
-    assert U._margin(363, U.POPULASI["gabungan"]) == pytest.approx(5.243, abs=1e-3)
-    assert U._margin(400, U.POPULASI["gabungan"]) == pytest.approx(4.994, abs=1e-3)
+    assert U.POPULASI["gabungan"] == 399055
+    assert U._margin(420, U.POPULASI["gabungan"]) == pytest.approx(4.877, abs=1e-3)  # Sampling Makassar 420 HH, tanpa bobot
+    # v7 skenario Bontoa 200: DEFF bobot 1.65, margin gabungan berbobot 6.27%; per lokasi 7.05, 9.32, 9.76
+    dw = U._deff_bobot(pd.Series({"Bontoa": 200, "Biringkanaya": 115, "Tallo": 105}))
+    assert dw == pytest.approx(1.65, abs=5e-3) and U._margin(420, U.POPULASI["gabungan"], dw) == pytest.approx(6.27, abs=5e-3)
+    assert [round(U._margin(n, U.POPULASI[k]), 2) for k, n in (("Bontoa", 200), ("Biringkanaya", 115), ("Tallo", 105))] == [7.05, 9.32, 9.76]
+    assert U._deff_bobot(pd.Series({"Tallo": 105})) == 1.0
     assert np.isnan(U._margin(0, 1000))
 
 
@@ -79,8 +84,8 @@ def test_semua_contoh(d_contoh):
         f = d_contoh.dasar / b / "07_uji_statistik"
         x = pd.ExcelFile(f / "uji_statistik.xlsx")
         assert x.sheet_names == ["distribusi", "uji_beda", "pasca", "kecocokan_sampel", "margin_error", "nonrespons"]
-        assert len(x.parse("distribusi")) >= 10 and len(x.parse("uji_beda")) > 0 and len(x.parse("margin_error")) == 5
-        assert x.parse("kecocokan_sampel")["df"].tolist() == [1] * 6
+        assert len(x.parse("distribusi")) >= 10 and len(x.parse("uji_beda")) > 0 and len(x.parse("margin_error")) == 6  # gabungan, 3 lokasi, 2 kabupaten/kota
+        assert x.parse("kecocokan_sampel")["df"].between(1, 2).all()  # kecamatan 3 lokasi: df 2
         for png in ("distribusi", "qq", "uji_beda", "margin_error"):
             assert (f / f"{png}.png").stat().st_size > 5000
 

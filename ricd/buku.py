@@ -24,8 +24,8 @@ BAGIAN = (narasi_survei.BAGIAN[:2] + narasi_uji.BAGIAN + narasi_survei.BAGIAN[2:
 BUKU = "analisis_mikro.ipynb"
 PEMBUKA = """# Analisis Mikro Kekeringan RICD, Makassar Raya
 
-Hasil berasal dari sampel kuota tanpa pembobotan: menggambarkan responden, bukan populasi, dan menunjukkan asosiasi,
-bukan sebab akibat."""
+Hasil berasal dari sampel kuota. Persen gabungan antarlokasi dibobot menurut jumlah penduduk lokasi; angka per lokasi dan per desa
+tidak terpengaruh. Uji (chi-kuadrat, regresi) tidak dibobot dan menggambarkan responden. Hasil menunjukkan asosiasi, bukan sebab akibat."""
 MUAT = """from ricd import buku, narasi_maju, narasi_regresi, narasi_stakeholder, narasi_survei, narasi_tematik, narasi_uji
 D = buku.muat()
 buku.tulis(buku.ringkas(D))"""

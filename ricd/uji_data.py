@@ -17,7 +17,7 @@ from statsmodels.stats.multitest import multipletests
 
 from . import analysis, periksa
 from .analysis import tulis_excel
-from .config import FORM
+from .config import FORM, POPULASI as POP
 from .form import label_pilihan, label_tanya
 from .gaya import GRID, KATEGORI, LATAR, SEKUENSIAL, SUMBU, TINTA, TINTA2, plt, simpan, tinta_di_atas
 from .silang_lanjut import T as T_SILANG
@@ -28,8 +28,8 @@ MIN_G = 5        # n minimum per kelompok
 ALFA = 0.05
 MAKS_PANEL = 9
 DISKRIT_MAKS = 15  # nilai berbeda paling banyak agar variabel bilangan bulat dianggap cacah
-# populasi (jiwa) per tingkat; sumber: Sampling Design Makassar v5 (BPS 2025). Kunci wilayah = nama di form/kuota_sampel.csv
-POPULASI = {"gabungan": 181241, "Bontoa": 33163, "Tallo": 148078, "Kabupaten Maros": 425791, "Kota Makassar": 1485077}
+# populasi (jiwa) per tingkat dari config.POPULASI (Sampling Makassar 420 HH, BPS 2025); gabungan = jumlah tiga lokasi
+POPULASI = {**POP, "gabungan": sum(POP[k] for k in pd.read_csv(periksa.KUOTA)["kecamatan"].unique())}
 TARGET_MARGIN = {"gabungan": 5.0, "lokasi": 10.0, "kab": 10.0}  # persen, menurut desain sampel
 ICC = 0.05
 
@@ -116,7 +116,7 @@ P = {
     "n_kuota": ("n kuota penuh", "Full-quota n"), "margin_kuota": ("Margin pada kuota penuh (%)", "Margin at full quota (%)"),
     "n_target": ("n target final", "Final-target n"), "margin_target": ("Margin pada target final (%)", "Margin at final target (%)"),
     "n_perlu": ("n yang diperlukan", "n required"), "m_desa": ("Rata-rata responden per desa (m)", "Mean respondents per village (m)"),
-    "deff": ("DEFF", "DEFF"), "n_eff": ("n efektif", "Effective n"), "margin_eff": ("Margin dengan DEFF (%)", "Margin with DEFF (%)"),
+    "deff_bobot": ("DEFF bobot populasi", "Population-weight DEFF"), "deff": ("DEFF", "DEFF"), "n_eff": ("n efektif", "Effective n"), "margin_eff": ("Margin dengan DEFF (%)", "Margin with DEFF (%)"),
     "memenuhi_eff": ("Memenuhi target dengan DEFF", "Meets target with DEFF"),
     "g_judul_margin": ("Margin of error capaian pada responden final saat ini (n = {n}) terhadap target",
                        "Achieved margin of error on current final respondents (n = {n}) against target"),
@@ -124,10 +124,10 @@ P = {
     "g_cap": ("Capaian saat ini", "Achieved now"), "g_kuota": ("Bila kuota penuh", "At full quota"),
     "g_deff": ("Capaian dengan DEFF", "Achieved with DEFF"),
     "g_target": ("Target {t:g}%", "Target {t:g}%"),
-    "g_cat_margin": ("Margin e = sqrt(1/n - 1/N), rumus desain sampel; N dari Sampling Design V5 sheet 6. DEFF = 1 + (m - 1) x ICC "
+    "g_cat_margin": ("Margin e = sqrt(DEFF bobot/n - 1/N), rumus desain sampel; N dari Sampling Makassar 420 HH; DEFF bobot = DEFF Kish bobot populasi antar lokasi (1 untuk satu lokasi). DEFF = 1 + (m - 1) x ICC "
                      "dengan ICC {icc:g} dan m = rata-rata responden final per desa; n efektif = n / DEFF. Angka indikatif: "
                      "sampel berbasis kuota, bukan acak.",
-                     "Margin e = sqrt(1/n - 1/N), the sampling design formula; N from Sampling Design V5 sheet 6. DEFF = 1 + (m - 1) "
+                     "Margin e = sqrt(weight DEFF/n - 1/N), the sampling design formula; N from Sampling Makassar 420 HH; weight DEFF = Kish DEFF of the population weights across sites (1 for one site). DEFF = 1 + (m - 1) "
                      "x ICC with ICC {icc:g} and m = mean final respondents per village; effective n = n / DEFF. Indicative figure: "
                      "the sample is quota based, not random."),
 }
@@ -156,9 +156,9 @@ KOL = {
                          "chi2", "df", "p_chi"],
     "nonrespons": ["bagian", "n_resp", "n_item", "nr_rata", "nr_maks", "item_maks"],
     "margin_error": ["tingkat", "jenis_tingkat", "populasi", "target", "n_final", "margin_final", "memenuhi", "n_perlu", "n_kuota",
-                     "margin_kuota", "n_target", "margin_target", "m_desa", "deff", "n_eff", "margin_eff", "memenuhi_eff"],
+                     "margin_kuota", "n_target", "margin_target", "deff_bobot", "m_desa", "deff", "n_eff", "margin_eff", "memenuhi_eff"],
 }
-TIGA_DESIMAL = {"w", "ad", "ad_krit", "miring", "kurtosis", "u", "r_rb", "t", "d", "h", "eps2", "f", "residu", "chi2", "margin_final", "margin_kuota", "margin_target", "margin_eff", "deff", "m_desa", "n_eff"}
+TIGA_DESIMAL = {"w", "ad", "ad_krit", "miring", "kurtosis", "u", "r_rb", "t", "d", "h", "eps2", "f", "residu", "chi2", "margin_final", "margin_kuota", "margin_target", "margin_eff", "deff", "deff_bobot", "m_desa", "n_eff"}
 
 
 def teks(kunci, bahasa):
@@ -384,9 +384,22 @@ def nonrespons(rt, form, bahasa):
     return df
 
 
-def _margin(n, N):
-    """Margin of error (persen) menurut rumus desain sampel e = sqrt(1/n - 1/N); NaN bila n <= 0."""
-    return np.sqrt(max(1 / n - 1 / N, 0)) * 100 if n > 0 else np.nan
+def _margin(n, N, deff=1.0):
+    """Margin of error (persen) e = sqrt(DEFF/n - 1/N), rumus desain sampel; DEFF 1 tanpa bobot. NaN bila n <= 0."""
+    return np.sqrt(max(deff / n - 1 / N, 0)) * 100 if n > 0 else np.nan
+
+
+def _deff_bobot(n_lok):
+    """DEFF Kish dari bobot populasi N_k / n_k per lokasi: n x jumlah(N_k^2 / n_k) / (jumlah N_k)^2; 1 untuk satu lokasi.
+
+    Sama dengan v7: Bontoa 200, Biringkanaya 115, Tallo 105 memberi DEFF 1.65 dan margin gabungan 6.27%.
+    """
+    n_lok = pd.Series(n_lok, dtype=float)
+    n_lok = n_lok[n_lok > 0]
+    if len(n_lok) < 2:
+        return 1.0
+    N = n_lok.index.map(POP).to_numpy(float)
+    return float(n_lok.sum() * (N ** 2 / n_lok.to_numpy()).sum() / N.sum() ** 2)
 
 
 def margin_error(cek, bahasa):
@@ -403,15 +416,19 @@ def margin_error(cek, bahasa):
     for kunci, nama, jenis, kec in tingkat:
         N, ada = POPULASI[kunci], f[f["kecamatan"].isin(kec)]
         n, desa = len(ada), ada["desa_baku"].nunique()
+        # bobot populasi antar lokasi (v7): angka gabungan dan Kota Makassar (dua lokasi) dihitung dengan DEFF Kish
+        dw = _deff_bobot(ada["kecamatan"].value_counts())
         m = n / desa if desa else np.nan
         deff = 1 + (m - 1) * ICC if desa else np.nan
-        n_eff = n / deff if desa else np.nan
-        t, e, e_eff = TARGET_MARGIN[jenis], _margin(n, N), _margin(n_eff, N) if desa else np.nan
+        n_eff = n / (deff * dw) if desa else np.nan
+        t, e, e_eff = TARGET_MARGIN[jenis], _margin(n, N, dw), _margin(n_eff, N) if desa else np.nan
         baris.append({"tingkat": nama, "jenis_tingkat": teks(jenis, bahasa), "populasi": N, "target": t, "n_final": n,
                       "margin_final": e, "memenuhi": teks("ya" if e <= t else "tidak", bahasa),
-                      "n_perlu": int(np.ceil(1 / ((t / 100) ** 2 + 1 / N))), "n_kuota": int(per.loc[kec, "k420"].sum()),
-                      "margin_kuota": _margin(per.loc[kec, "k420"].sum(), N), "n_target": int(per.loc[kec, "k400"].sum()),
-                      "margin_target": _margin(per.loc[kec, "k400"].sum(), N), "m_desa": m, "deff": deff, "n_eff": n_eff,
+                      "n_perlu": int(np.ceil(dw / ((t / 100) ** 2 + 1 / N))), "n_kuota": int(per.loc[kec, "k420"].sum()),
+                      "margin_kuota": _margin(per.loc[kec, "k420"].sum(), N, _deff_bobot(per.loc[kec, "k420"])),
+                      "n_target": int(per.loc[kec, "k400"].sum()),
+                      "margin_target": _margin(per.loc[kec, "k400"].sum(), N, _deff_bobot(per.loc[kec, "k400"])),
+                      "deff_bobot": dw, "m_desa": m, "deff": deff, "n_eff": n_eff,
                       "margin_eff": e_eff, "memenuhi_eff": teks("ya" if e_eff <= t else "tidak", bahasa)})
     return pd.DataFrame(baris, columns=KOL["margin_error"])
 

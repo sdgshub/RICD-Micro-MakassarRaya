@@ -14,7 +14,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from .analysis import tulis_excel
+from .analysis import bobot, tulis_excel
 from .charts import batang_frekuensi, batang_silang
 from .config import PROC, ROOT
 
@@ -71,11 +71,13 @@ def baca(rt):
     return d[rt["a_bandingkan_10_tahun"].notna() | rt["a_tahun_terparah"].notna()]
 
 
-def frekuensi(s, v, bahasa):
+def frekuensi(s, v, bahasa, w=None):
+    """n mentah; persen berbobot w (sejajar index s, default 1)."""
     kat = list(KAT[v]) + ([BELUM] if (s == BELUM).any() else [])
     f = s.value_counts().reindex(kat).dropna()
     f = f[f > 0]
-    t = pd.DataFrame({"n": f.astype(int), "persen": f / f.sum() * 100})
+    fw = (pd.Series(1.0, index=s.index) if w is None else w[s.index]).groupby(s).sum().reindex(f.index)
+    t = pd.DataFrame({"n": f.astype(int), "persen": fw / fw.sum() * 100})
     if bahasa == "en":
         t.index = [KAT[v].get(i, "Not yet categorised") for i in t.index]
     return t
@@ -84,18 +86,19 @@ def frekuensi(s, v, bahasa):
 def semua(rt, bahasa, folder, catatan=None):
     """Tabel sejarah.xlsx dan grafik/ di folder. Daftar path PNG."""
     folder, i = Path(folder), 0 if bahasa == "id" else 1
-    d = baca(rt)
+    d, w = baca(rt), bobot(rt)
     if d.empty or not kamus():
         return []
     cat = CATATAN[i] + (f" {catatan}" if catatan else "")
     tabel, paths = {}, []
     for v in KAT:
-        t = frekuensi(d[v].dropna(), v, bahasa)
+        t = frekuensi(d[v].dropna(), v, bahasa, w)
         tabel[v] = t.round(1)
         paths.append(batang_frekuensi(t, f"{JUDUL[v][i]} (n = {int(t['n'].sum())})", folder / "grafik" / f"sejarah_{v}.png",
                                       cat, bahasa=bahasa))
     x = d.dropna(subset=["dampak"])
-    pr = pd.crosstab(x["kabupaten"], x["dampak"], normalize="index") * 100
+    pr = pd.crosstab(x["kabupaten"], x["dampak"], values=w[x.index], aggfunc="sum").fillna(0)
+    pr = pr.div(pr.sum(axis=1), axis=0) * 100
     pr = pr.reindex(columns=[c for c in KAT["dampak"] if c in pr.columns])
     n = x["kabupaten"].value_counts()
     pr.index = [f"{k} (n={n[k]})" for k in pr.index]

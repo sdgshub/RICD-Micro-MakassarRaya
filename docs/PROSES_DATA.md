@@ -1,6 +1,6 @@
 # Proses data survei: ingestion, pemeriksaan, pembersihan, seleksi
 
-Target sampel 420 rumah tangga di 11 desa/kelurahan (Kec. Baleendah, Ujungberung, Lembang; Sampling Design V5). Yang dianalisis 400.
+Target sampel 420 rumah tangga di 15 desa/kelurahan (Bontoa di Kabupaten Maros; Biringkanaya dan Tallo di Kota Makassar; Sampling Makassar 420 HH, v7). Yang dianalisis 400.
 
 Selama turlap dipakai `run.py status`: semua submission yang bersedia diolah, hasil pemeriksaan hanya dicatat, belum ada yang dikeluarkan atau diseleksi. Pemeriksaan dan seleksi di bawah dijalankan dengan `run.py analisis` setelah turlap selesai. Semua ambang di bawah diatur di `ricd/config.py`.
 
@@ -33,7 +33,7 @@ Alasan keluar (submission tidak dipakai):
 | `tidak_bersedia` | `q_bersedia` = tidak |
 | `uji_coba` | dikirim sebelum `TANGGAL_MULAI`, atau nama enumerator/responden memuat kata test, tes, coba |
 | `duplikat` | `_uuid` sama, atau nama responden + desa + usia sama (yang paling lengkap lalu paling awal dipertahankan) |
-| `di_luar_lokasi` | desa tidak cocok dengan 19 desa kuota (pencocokan ejaan longgar, ambang 0,85) |
+| `di_luar_lokasi` | desa tidak cocok dengan 15 desa kuota (pencocokan ejaan longgar, ambang 0,85) |
 | `wajib_kosong` | salah satu pertanyaan `WAJIB` kosong |
 | `kelengkapan_rendah` | proporsi pertanyaan terjawab di bawah `MIN_KELENGKAPAN` (0,8) |
 | `usia_tidak_valid` | `d_usia` di luar 17 sampai 100 |
@@ -51,10 +51,12 @@ Peringatan (submission tetap valid, dipakai sebagai urutan kualitas saat seleksi
 
 ## 3. Seleksi 400 dari 420
 
-1. Kuota 420 per sel (desa x track x jenis kelamin) diambil dari `form/kuota_sampel.csv` (Sampling Design V5).
+1. Kuota 420 per sel (desa x track x jenis kelamin) diambil dari `form/kuota_sampel.csv` (Sampling Makassar 420 HH, v7: 60 sel, Bontoa 200, Biringkanaya 115, Tallo 105).
 2. Kuota 400 per sel dihitung dengan skala 400/420 dan metode largest remainder, sama dengan metode di Sampling Design, sehingga totalnya tepat 400.
 3. Di tiap sel, submission valid diurutkan: peringatan paling sedikit, kelengkapan tertinggi, lalu yang paling awal masuk. Urutan teratas sampai kuota sel menjadi `final`; sisanya `cadangan`.
-4. Sel yang kekurangan tidak diisi dari sel lain. Kekurangannya dicatat di sheet capaian kuota supaya tim bisa menambah wawancara di sel itu.
+4. Kelebihan di sel lain pada desa yang sama mengisi kekurangan sel sampai target desa tercapai.
+5. Bila total final masih di bawah 400 (satu desa kurang), cadangan terbaik dari desa lain menutup sisanya, jadi total tetap 400. Margin kesalahan tiap lokasi tetap di bawah 10%.
+6. Kekurangan per sel tetap dicatat di sheet capaian kuota supaya tim bisa menambah wawancara di sel itu.
 
 ## 4. Pembersihan dan output
 

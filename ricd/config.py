@@ -26,7 +26,7 @@ PII = ["a_nama_responden", "a_enumerator", "a_coenumerator", "a_gps", "d_foto_ru
        "d_foto_wawancara", "_geolocation", "_attachments", "_uuid", "_submitted_by", "meta/instanceID", "deviceid"]
 
 # pemeriksaan dan seleksi responden (lihat ricd/periksa.py)
-KUOTA = ROOT / "form" / "kuota_sampel.csv"   # target 420: Bontoa 5 desa x 27, Tallo 4 kelurahan (Kaluku Bodoa 114, lainnya 57), per desa x track x jenis kelamin (Sampling Design Makassar v5)
+KUOTA = ROOT / "form" / "kuota_sampel.csv"   # target 420: Bontoa 5 desa x 40, Biringkanaya 5 kelurahan x 23, Tallo 5 kelurahan x 21, per desa x track x jenis kelamin (Sampling Makassar 420 HH, skenario Bontoa 200, v7)
 TARGET_ANALISIS = 400                        # jumlah responden final yang dianalisis
 MIN_KELENGKAPAN = 0.8                        # proporsi pertanyaan wajib terjawab
 USIA_MIN, USIA_MAX = 17, 100
@@ -34,10 +34,14 @@ WAJIB = ["q_grup_sampel", "a_desa", "a_kecamatan", "d_jenis_kelamin", "d_usia", 
 TANGGAL_MULAI = "2026-11-20"                 # survei Makassar; submission sebelumnya (Bandung Raya) tidak dimuat
 
 # salah ketik nama desa yang di bawah ambang kemiripan 0,85 (ejaan: huruf kecil tanpa spasi dan awalan "desa") -> desa kuota
-ALIAS_DESA = {"tunimakaseang": "Tunikamaseang", "ampelake": "Ampekale", "tappibiring": "Tupabiring"}
+ALIAS_DESA = {"tunimakaseang": "Tunikamaseang", "ampelake": "Ampekale", "tappibiring": "Tupabiring", "limbo": "Lembo",
+              "paccarekkang": "Paccerakkang", "kemurahanpaccerakkang": "Paccerakkang"}  # Berua dan Pattalasang bukan sampel
 
 # kecamatan lokasi kajian -> kabupaten/kota (isian a_kabupaten berupa teks bebas)
-KECAMATAN_KABUPATEN = {"bontoa": "Kabupaten Maros", "tallo": "Kota Makassar"}
+KECAMATAN_KABUPATEN = {"bontoa": "Kabupaten Maros", "biringkanaya": "Kota Makassar", "tallo": "Kota Makassar"}
+# populasi (jiwa) per lokasi dan kabupaten/kota; sumber: Sampling Makassar 420 HH (BPS 2025). Dipakai untuk margin of error
+# dan bobot populasi angka gabungan (v7: Bontoa 8.3% populasi tiga lokasi tetapi hampir separuh sampel)
+POPULASI = {"Bontoa": 33163, "Biringkanaya": 217814, "Tallo": 148078, "Kabupaten Maros": 425791, "Kota Makassar": 1485077}
 
 # grup sampel -> track desain survei (Data Collection: A = pernah pindah, B = tidak pindah)
 TRACK = {"1": "A", "2": "A", "3": "A", "4": "B", "5": "B"}

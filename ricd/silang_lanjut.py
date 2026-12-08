@@ -6,11 +6,11 @@ import numpy as np
 import pandas as pd
 from matplotlib.ticker import PercentFormatter
 from openpyxl import load_workbook
-from scipy.stats import chi2_contingency, fisher_exact
+from scipy.stats import chi2_contingency, fisher_exact, norm
 from statsmodels.stats.multitest import multipletests
 from statsmodels.stats.proportion import proportion_confint
 
-from .analysis import _kode, tulis_excel
+from .analysis import _kode, bobot, persen_berbobot, tulis_excel
 from .config import INDIKATOR_UTAMA, POSITIF, POTONG
 from .form import TEKS, label_pilihan, label_tanya, urutan
 from .gaya import GRID, KATEGORI, SEKUENSIAL, SUMBU, TINTA2, plt, simpan, tinta_di_atas
@@ -125,20 +125,22 @@ def _urut(form, g, kode):
 
 
 def _hitung(rt, form, qs):
-    """(a, b): a = persen positif dan CI Wilson per indikator x kelompok; b = uji per indikator x pemotong, p BH atas semua."""
+    """(a, b): a = persen positif berbobot dan CI Wilson (n efektif Kish) per indikator x kelompok, n dan k mentah;
+    b = uji tanpa bobot per indikator x pemotong, p BH atas semua."""
     a, b = [], []
     for q in qs:
         y = _biner(rt, q)
         for g in POTONG:
             if g not in rt.columns or g == q:
                 continue
-            d = pd.DataFrame({"y": y, "g": _kode(rt[g])}).dropna()
+            d = pd.DataFrame({"y": y, "g": _kode(rt[g]), "w": bobot(rt)}).dropna()
             if d.empty:
                 continue
             lv = _urut(form, g, set(d["g"]))
             for c in lv:
-                k, n = int(d.loc[d["g"] == c, "y"].sum()), int((d["g"] == c).sum())
-                a.append({"q": q, "g": g, "level": c, "n": n, "k": k, "pct": k / n * 100, **dict(zip(("lo", "hi"), wilson(k, n)))})
+                dc = d[d["g"] == c]
+                a.append({"q": q, "g": g, "level": c, "n": len(dc), "k": int(dc["y"].sum()),
+                          **dict(zip(("pct", "lo", "hi"), persen_berbobot(dc["y"] == 1, dc["w"], norm.ppf(0.975))))})
             tab = pd.crosstab(d["g"], d["y"]).reindex(index=lv, columns=[0.0, 1.0], fill_value=0)
             b.append({"q": q, "g": g, "n": len(d), **_uji(tab.to_numpy())})
     a, b = pd.DataFrame(a), pd.DataFrame(b)

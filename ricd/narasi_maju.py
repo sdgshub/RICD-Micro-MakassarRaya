@@ -426,9 +426,9 @@ def chord_kode(D):
 BAGIAN = [{
     "judul": "Analisis lanjutan: pola multivariat",
     "pengantar": "Bagian ini melihat banyak indikator sekaligus. Pertanyaannya: bagaimana dampak kekeringan, cara menghadapinya, dan mobilitas rumah tangga "
-                 "berpola bersama di Bontoa (Kabupaten Maros) dan Tallo (Kota Makassar).\n\n"
+                 "berpola bersama di Bontoa (Kabupaten Maros), Biringkanaya dan Tallo (Kota Makassar).\n\n"
                  "Grafiknya radar, PCA, MCA, mosaik, batang Likert, ridgeline, violin, koordinat paralel, slope, kurva Lorenz, treemap, dan chord. "
-                 "Semuanya menggambarkan responden dalam sampel kuota tanpa pembobotan dan menunjukkan asosiasi, bukan hubungan satu arah.\n\n"
+                 "Semuanya menggambarkan responden dalam sampel kuota. Uji dan regresi tidak dibobot, sedangkan persen gabungan antarlokasi dibobot menurut jumlah penduduk. Hasilnya menunjukkan asosiasi, bukan hubungan satu arah.\n\n"
                  "Persen dihitung dari responden yang menjawab; pertanyaan dampak hanya diajukan kepada rumah tangga terdampak. Kelompok dengan n kurang dari 20 "
                  "ditandai n kecil. Kata signifikan hanya dipakai untuk uji dengan p BH di bawah 0.05.",
     "isi": [(M + "radar_kabupaten.png", "narasi_maju.radar_kabupaten"), (M + "radar_track.png", "narasi_maju.radar_track"),

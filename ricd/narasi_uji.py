@@ -243,9 +243,9 @@ def _tingkat(me, jenis):
 
 def _margin_isi(me):
     g, lok, kab = (me[me["jenis_tingkat"] == _L(j)] for j in ("gabungan", "lokasi", "kab"))
-    teks = ["Margin of error dihitung dengan rumus desain sampel, e = akar dari (1/n - 1/N), pada responden final."]
+    teks = ["Margin of error dihitung dengan rumus desain sampel, e = akar dari (DEFF bobot/n - 1/N), pada responden final; DEFF bobot adalah efek desain Kish dari bobot populasi (1 untuk satu lokasi)."]
     for r in g.itertuples():
-        teks.append(f"Gabungan tiga lokasi: n = {r.n_final}, margin {r.margin_final:.1f}%, " +
+        teks.append(f"Gabungan tiga lokasi (DEFF bobot {r.deff_bobot:.2f}): n = {r.n_final}, margin {r.margin_final:.1f}%, " +
                     (f"sudah memenuhi target {r.target:g}%." if r.memenuhi == _L("ya") else
                      f"belum memenuhi target {r.target:g}%; diperlukan sekitar {r.n_perlu} responden, kurang {max(r.n_perlu - r.n_final, 0)}."))
     for jenis, nama in (("lokasi", "lokasi"), ("kab", "kabupaten atau kota")):
@@ -255,6 +255,12 @@ def _margin_isi(me):
     for r in g.itertuples():
         teks.append(f"Bila kuota penuh terisi (n = {r.n_kuota}), margin gabungan menjadi {r.margin_kuota:.1f}%, dan pada target final "
                     f"{r.n_target} responden margin gabungan {r.margin_target:.1f}%.")
+    ok = lok[lok["margin_final"] < 10]
+    if len(ok):
+        teks.append(f"Lokasi yang margin finalnya di bawah 10%: {_daftar(ok['tingkat'])}.")
+    kota = me[me["tingkat"].astype(str).str.contains("Kota Makassar")]
+    if len(kota):
+        teks.append(f"Kota Makassar (Biringkanaya dan Tallo) memakai DEFF bobot {kota['deff_bobot'].iloc[0]:.2f}.")
     q = lok[lok["margin_kuota"] > lok["target"]]
     teks.append("Pada kuota penuh, semua lokasi memenuhi target " + f"{lok['target'].iloc[0]:g}%." if not len(q) else
                 f"Pada kuota penuh, {_daftar(q['tingkat'])} masih di atas target {lok['target'].iloc[0]:g}%.")
@@ -321,7 +327,7 @@ BAGIAN = [{
                   "Perbedaan antar kelompok diuji dengan Mann-Whitney atau Kruskal-Wallis, dan dengan Welch atau ANOVA bila semua "
                   "kelompok normal. Semua p dikoreksi Benjamini-Hochberg, dan hanya p BH < 0.05 disebut signifikan.\n\n"
                   "Kecocokan sampel dengan kuota desain diuji dengan chi-kuadrat, lalu nonrespons item diringkas. Hasil menggambarkan "
-                  "responden dalam sampel kuota tanpa pembobotan, bukan populasi."),
+                  "responden dalam sampel kuota. Chi-kuadrat dan uji beda tidak dibobot; hanya persen gabungan antarlokasi yang dibobot menurut jumlah penduduk."),
     "isi": [(P7 + "distribusi.png", "narasi_uji.distribusi"), (P7 + "distribusi_2.png", "narasi_uji.distribusi_lanjut"),
             (P7 + "qq.png", "narasi_uji.qq"), (P7 + "qq_2.png", "narasi_uji.qq_lanjut"),
             (P7 + "uji_beda.png", "narasi_uji.uji_beda"), (None, "narasi_uji.kecocokan"),

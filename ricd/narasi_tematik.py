@@ -438,7 +438,7 @@ def heatmap_desa(D):
                  f"{sn.MIN_SEL}; tanda † menandai desa dengan n kurang dari {sn.KECIL}.",
                  f"Ada {len(ok)} desa dengan minimal {sn.MIN_DESA} responden ({int(jml[ok].sum())} responden)." + (f" {x} desa dengan responden lebih sedikit tidak digambar." if x else "") + " "
                  + (f"{kecil} dari {len(ok)} desa tergolong n kecil, jadi persennya tidak stabil." if kecil else f"Semua desa berukuran {sn.KECIL} responden atau lebih."), kal,
-                 "Sampel kuota tanpa pembobotan: gambar ini menggambarkan responden, bukan seluruh desa.")
+                 "Sampel kuota: gambar ini menggambarkan responden, bukan seluruh desa.")
 
 
 @_aman
@@ -689,7 +689,7 @@ BAGIAN = [
     {"judul": "Analisis lanjutan",
      "pengantar": "Bagian ini memuat analisis tambahan atas survei dan data kualitatif: skor dampak, perbandingan menurut desa dan kelompok sampel, mobilitas, strategi adaptasi, korelasi antarindikator, dan jaringan kode.\n\n"
                   "Satu grafik, sankey_dampak, juga tersedia sebagai berkas interaktif sankey_dampak.html di folder 05_lanjutan/sintesis. Buka di peramban untuk melihat jumlah pada tiap pita.\n\n"
-                  "Semua hasil berasal dari sampel kuota tanpa pembobotan, sehingga menggambarkan responden, bukan populasi. Perbedaan antarkelompok adalah asosiasi dan tidak diuji kecuali disebut. Kelompok kecil ditandai n kecil.",
+                  "Semua hasil berasal dari sampel kuota. Persen gabungan antarlokasi dibobot menurut jumlah penduduk, uji tidak dibobot, dan hasil menggambarkan responden. Perbedaan antarkelompok adalah asosiasi dan tidak diuji kecuali disebut. Kelompok kecil ditandai n kecil.",
      "isi": [(T4 + "sankey_dampak.png", "narasi_tematik.sankey_dampak"), (T4 + "skor_dampak.png", "narasi_tematik.skor_dampak"), (T4 + "heatmap_desa.png", "narasi_tematik.heatmap_desa"),
              (T4 + "heatmap_kelompok.png", "narasi_tematik.heatmap_kelompok"), (T4 + "waktu_pergi.png", "narasi_tematik.waktu_pergi"), (T4 + "bubble_tema.png", "narasi_tematik.bubble_tema"),
              (T4 + "sankey_tema.png", "narasi_tematik.sankey_tema"), (T5 + "alur_mobilitas.png", "narasi_tematik.alur_mobilitas"), (T5 + "alasan_pergi.png", "narasi_tematik.alasan_pergi"),

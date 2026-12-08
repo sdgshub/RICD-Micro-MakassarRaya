@@ -6,7 +6,7 @@ import pandas as pd
 from openpyxl.styles import Alignment, Font
 from scipy.stats import chi2_contingency
 
-from .config import KUOTA, POSITIF, POTONG
+from .config import KUOTA, POPULASI, POSITIF, POTONG
 from .form import TEKS, label_pilihan, label_tanya, urutan
 
 DESA = pd.read_csv(KUOTA)["desa"].tolist()  # urutan baris grafik per desa: kabupaten, kecamatan, desa
@@ -20,6 +20,44 @@ TEKS2 = {
            "menurut": "by", "desa": "Village/ward",
            "judul_adaptasi": "Household adaptation strategies during the drought (% answering yes)"},
 }
+
+
+def pasang_bobot(rt, cek):
+    """Tambah kolom lokasi (kecamatan baku dari cek) dan bobot populasi (N lokasi / N semua lokasi) / (n lokasi / n), rata-rata 1.
+
+    Bobot tetap di dalam satu lokasi, jadi angka per lokasi dan per desa sama dengan tanpa bobot; yang berubah hanya angka
+    gabungan dan kelompok lintas lokasi (track, jenis kelamin, Kota Makassar). Lokasi tak dikenal mendapat bobot 1.
+    """
+    lok = rt["_id"].map(cek.set_index("_id")["kecamatan"])
+    n = lok.map(lok.value_counts())
+    N = lok.map(POPULASI)
+    total = sum(POPULASI[k] for k in lok.dropna().unique() if k in POPULASI)
+    return rt.assign(lokasi=lok, bobot=((N / total) / (n / len(rt))).fillna(1.0))
+
+
+def bobot(rt):
+    """Bobot per baris rt (kolom bobot), 1 bila belum dipasang."""
+    return rt["bobot"].astype(float) if "bobot" in rt else pd.Series(1.0, index=rt.index)
+
+
+def n_efektif(w):
+    """n efektif Kish (jumlah w)^2 / jumlah w^2; sama dengan n bila semua bobot sama."""
+    w = pd.Series(w, dtype=float)
+    return float(w.sum() ** 2 / (w ** 2).sum()) if len(w) else 0.0
+
+
+def persen_berbobot(positif, w=None, z=1.96):
+    """(persen, CI bawah, CI atas) proporsi positif berbobot; CI Wilson 95% pada n efektif Kish. NaN bila kosong.
+
+    positif: Series bool (hanya baris yang menjawab); w: bobot sejajar (default 1, hasil sama dengan Wilson biasa).
+    """
+    positif = pd.Series(positif, dtype=bool)
+    w = pd.Series(1.0, index=positif.index) if w is None else pd.Series(w, index=positif.index, dtype=float)
+    if not len(positif) or not w.sum():
+        return float("nan"), float("nan"), float("nan")
+    p, n = float((w * positif).sum() / w.sum()), n_efektif(w)
+    tengah, lebar = p + z * z / (2 * n), z * (p * (1 - p) / n + z * z / (4 * n * n)) ** 0.5
+    return p * 100, (tengah - lebar) / (1 + z * z / n) * 100, (tengah + lebar) / (1 + z * z / n) * 100
 
 
 def _kode(s):
@@ -41,12 +79,14 @@ def pilih_satu(rt, form):
 
 
 def frekuensi(rt, form, q, bahasa):
-    """Index = label pilihan (urutan form, termasuk yang n=0), kolom n dan persen dari yang menjawab."""
-    k = _kode(rt[q]).value_counts()
+    """Index = label pilihan (urutan form, termasuk yang n=0), kolom n (mentah) dan persen berbobot dari yang menjawab."""
+    s = _kode(rt[q])
+    k = s.value_counts()
     form_kode = urutan(form, q)
     kode = form_kode + sorted(set(k.index) - set(form_kode))
     n = k.reindex(kode, fill_value=0)
-    return pd.DataFrame({"n": n.to_numpy(), "persen": (n / n.sum() * 100).to_numpy()},
+    nw = bobot(rt)[s.index].groupby(s).sum().reindex(kode, fill_value=0)
+    return pd.DataFrame({"n": n.to_numpy(), "persen": (nw / nw.sum() * 100).to_numpy()},
                         index=[label_pilihan(form, q, c, bahasa) for c in kode])
 
 
@@ -54,8 +94,11 @@ def _ganda(rt, form, q, bahasa):
     """Seperti frekuensi, untuk select_multiple: persen terhadap responden yang menjawab, bukan terhadap pilihan."""
     pilih = rt[q].dropna().astype(str).str.split()
     kode = urutan(form, q)
-    n = pd.Series([pilih.map(lambda p, c=c: c in p).sum() for c in kode], dtype=int)
-    return pd.DataFrame({"n": n.to_numpy(), "persen": (n / len(pilih) * 100).to_numpy()},
+    w = bobot(rt)[pilih.index]
+    ada = [pilih.map(lambda p, c=c: c in p) for c in kode]
+    n = pd.Series([a.sum() for a in ada], dtype=int)
+    pw = pd.Series([w[a].sum() for a in ada], dtype=float)
+    return pd.DataFrame({"n": n.to_numpy(), "persen": (pw / w.sum() * 100).to_numpy()},
                         index=[label_pilihan(form, q, c, bahasa) for c in kode])
 
 
@@ -65,9 +108,9 @@ def _positif(rt, q):
 
 
 def persen_positif(rt, q):
-    """Persen jawaban positif (POSITIF, default "ya") dari yang menjawab; NaN bila kolom tidak ada atau kosong."""
-    a, n = _positif(rt, q)
-    return a / n * 100 if n else float("nan")
+    """Persen berbobot jawaban positif (POSITIF, default "ya") dari yang menjawab; NaN bila kolom tidak ada atau kosong."""
+    k = _kolom(rt, q)
+    return persen_berbobot(k.isin(POSITIF.get(q, {"ya"})), bobot(rt)[k.index])[0]
 
 
 def adaptasi(rt, form, bahasa):
@@ -112,22 +155,24 @@ def _label_potong(form, potong, bahasa):
 
 
 def silang(rt, form, q, potong, bahasa):
-    """(jumlah, persen per baris kelompok, p chi-kuadrat atau None).
+    """(jumlah mentah, persen berbobot per baris kelompok, p chi-kuadrat tanpa bobot atau None).
 
     Baris/kolom tanpa responden dibuang (urutan form), jadi tidak pernah nol; p None bila tabel < 2x2.
     Tanpa data: dua DataFrame kosong dan p None.
     """
-    d = pd.DataFrame({"q": _kolom(rt, q), "g": _kolom(rt, potong)}).dropna()
+    d = pd.DataFrame({"q": _kolom(rt, q), "g": _kolom(rt, potong), "w": bobot(rt)}).dropna()
     if d.empty:
         return pd.DataFrame(), pd.DataFrame(), None
     j = pd.crosstab(d["g"], d["q"])
     kolom, baris = (urutan(form, x) if x in form["tanya"] else DESA if x == "desa" else [] for x in (q, potong))
     j = j.reindex(index=[c for c in baris if c in j.index] + sorted(set(j.index) - set(baris)),
                   columns=[c for c in kolom if c in j.columns] + sorted(set(j.columns) - set(kolom)))
+    jw = pd.crosstab(d["g"], d["q"], values=d["w"], aggfunc="sum").reindex_like(j).fillna(0)
     p = float(chi2_contingency(j.to_numpy())[1]) if min(j.shape) >= 2 else None
     j.index = pd.Index([label_pilihan(form, potong, c, bahasa) for c in j.index], name=_label_potong(form, potong, bahasa))
     j.columns = [label_pilihan(form, q, c, bahasa) for c in j.columns]
-    return j, j.div(j.sum(axis=1), axis=0) * 100, p
+    jw.index, jw.columns = j.index, j.columns
+    return j, jw.div(jw.sum(axis=1), axis=0) * 100, p
 
 
 def tabel_desa(rt, form, bahasa):
