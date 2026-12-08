@@ -7,7 +7,7 @@ import pytest
 
 from ricd import clean, contoh, narasi_tematik as nt
 from ricd import qualitative as ql
-from ricd.config import LOKASI_SESI, OUT, PROC, TRIANGULASI
+from ricd.config import LOKASI_SESI, OUT, PROC, QUAL_DIRS, TRIANGULASI
 from ricd.form import baca_form
 
 FUNGSI = [f.split(".")[1] for b in nt.BAGIAN for _, f in b["isi"]]
@@ -40,10 +40,11 @@ def D(form):
 def test_fungsi_dan_jalur_ada():
     assert len(FUNGSI) == 32 and len(set(FUNGSI)) == 32
     assert all(callable(getattr(nt, f)) for f in FUNGSI)
+    ada_kii = any(any(p.glob("Kodifikasi*.xlsx")) for p in QUAL_DIRS)  # Makassar: KII/FGD belum dikode, grafik tematik belum ada
     for b in nt.BAGIAN:
         assert b["judul"] and b["pengantar"] and "—" not in b["pengantar"]
         for png, _ in b["isi"]:
-            assert png is None or (OUT / "id" / png).exists() or not (OUT / "id").exists(), png
+            assert png is None or (OUT / "id" / png).exists() or not (OUT / "id").exists() or not ada_kii, png
 
 
 def test_sankey_dampak_menyebut_html():

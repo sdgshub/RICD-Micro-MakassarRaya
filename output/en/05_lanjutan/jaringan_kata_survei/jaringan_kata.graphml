@@ -1,0 +1,1108 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d5" for="edge" attr.name="jarak" attr.type="double"/>
+<key id="d4" for="edge" attr.name="weight" attr.type="long"/>
+<key id="d3" for="node" attr.name="betweenness" attr.type="double"/>
+<key id="d2" for="node" attr.name="weighted_degree" attr.type="long"/>
+<key id="d1" for="node" attr.name="komunitas" attr.type="long"/>
+<key id="d0" for="node" attr.name="frekuensi" attr.type="long"/>
+<graph edgedefault="undirected"><node id="kemarau">
+  <data key="d0">145</data>
+  <data key="d1">3</data>
+  <data key="d2">93</data>
+  <data key="d3">0.0018796992481203006</data>
+</node>
+<node id="musim">
+  <data key="d0">96</data>
+  <data key="d1">3</data>
+  <data key="d2">84</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="parah">
+  <data key="d0">264</data>
+  <data key="d1">3</data>
+  <data key="d2">187</data>
+  <data key="d3">0.06453634085213032</data>
+</node>
+<node id="hasil">
+  <data key="d0">66</data>
+  <data key="d1">5</data>
+  <data key="d2">227</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="pendapatan">
+  <data key="d0">106</data>
+  <data key="d1">5</data>
+  <data key="d2">149</data>
+  <data key="d3">0.19172932330827067</data>
+</node>
+<node id="air">
+  <data key="d0">798</data>
+  <data key="d1">1</data>
+  <data key="d2">1096</data>
+  <data key="d3">0.7199248120300752</data>
+</node>
+<node id="kekeringan">
+  <data key="d0">63</data>
+  <data key="d1">3</data>
+  <data key="d2">40</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="beli">
+  <data key="d0">227</data>
+  <data key="d1">1</data>
+  <data key="d2">234</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="sulit">
+  <data key="d0">278</data>
+  <data key="d1">5</data>
+  <data key="d2">60</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="bersih">
+  <data key="d0">50</data>
+  <data key="d1">1</data>
+  <data key="d2">91</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="bor">
+  <data key="d0">79</data>
+  <data key="d1">1</data>
+  <data key="d2">130</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="dampak">
+  <data key="d0">90</data>
+  <data key="d1">3</data>
+  <data key="d2">123</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="frekuensi">
+  <data key="d0">48</data>
+  <data key="d1">3</data>
+  <data key="d2">88</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="sumur">
+  <data key="d0">132</data>
+  <data key="d1">1</data>
+  <data key="d2">202</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="hujan">
+  <data key="d0">175</data>
+  <data key="d1">1</data>
+  <data key="d2">332</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="bantuan">
+  <data key="d0">181</data>
+  <data key="d1">1</data>
+  <data key="d2">238</data>
+  <data key="d3">0.09273182957393483</data>
+</node>
+<node id="lancar">
+  <data key="d0">62</data>
+  <data key="d1">1</data>
+  <data key="d2">72</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="pdam">
+  <data key="d0">66</data>
+  <data key="d1">1</data>
+  <data key="d2">65</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="tangki">
+  <data key="d0">51</data>
+  <data key="d1">1</data>
+  <data key="d2">88</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="tetangga">
+  <data key="d0">98</data>
+  <data key="d1">2</data>
+  <data key="d2">69</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="rumah">
+  <data key="d0">159</data>
+  <data key="d1">4</data>
+  <data key="d2">242</data>
+  <data key="d3">0.12280701754385964</data>
+</node>
+<node id="tangga">
+  <data key="d0">36</data>
+  <data key="d1">4</data>
+  <data key="d2">105</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="keluarga">
+  <data key="d0">314</data>
+  <data key="d1">2</data>
+  <data key="d2">115</data>
+  <data key="d3">0.08458646616541353</data>
+</node>
+<node id="adil">
+  <data key="d0">193</data>
+  <data key="d1">4</data>
+  <data key="d2">204</data>
+  <data key="d3">0.003132832080200501</data>
+</node>
+<node id="antar">
+  <data key="d0">42</data>
+  <data key="d1">4</data>
+  <data key="d2">127</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="tinggal">
+  <data key="d0">98</data>
+  <data key="d1">2</data>
+  <data key="d2">50</data>
+  <data key="d3">0.05451127819548872</data>
+</node>
+<node id="pembagian">
+  <data key="d0">61</data>
+  <data key="d1">4</data>
+  <data key="d2">151</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="merata">
+  <data key="d0">84</data>
+  <data key="d1">4</data>
+  <data key="d2">93</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="anak">
+  <data key="d0">90</data>
+  <data key="d1">2</data>
+  <data key="d2">31</data>
+  <data key="d3">0.06578947368421052</data>
+</node>
+<node id="bebas">
+  <data key="d0">96</data>
+  <data key="d1">2</data>
+  <data key="d2">34</data>
+  <data key="d3">0.10526315789473684</data>
+</node>
+<node id="istri">
+  <data key="d0">131</data>
+  <data key="d1">2</data>
+  <data key="d2">5</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="suami">
+  <data key="d0">45</data>
+  <data key="d1">2</data>
+  <data key="d2">18</data>
+  <data key="d3">0.0006265664160401002</data>
+</node>
+<node id="kerja">
+  <data key="d0">40</data>
+  <data key="d1">2</data>
+  <data key="d2">16</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="kondisi">
+  <data key="d0">43</data>
+  <data key="d1">2</data>
+  <data key="d2">36</data>
+  <data key="d3">0.14598997493734334</data>
+</node>
+<node id="pekerjaan">
+  <data key="d0">55</data>
+  <data key="d1">2</data>
+  <data key="d2">19</data>
+  <data key="d3">0.02568922305764411</data>
+</node>
+<node id="penghasilan">
+  <data key="d0">57</data>
+  <data key="d1">5</data>
+  <data key="d2">160</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="tua">
+  <data key="d0">41</data>
+  <data key="d1">4</data>
+  <data key="d2">18</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="tahap">
+  <data key="d0">34</data>
+  <data key="d1">2</data>
+  <data key="d2">14</data>
+  <data key="d3">0.0006265664160401002</data>
+</node>
+<node id="nelayan">
+  <data key="d0">80</data>
+  <data key="d1">2</data>
+  <data key="d2">2</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="pribadi">
+  <data key="d0">172</data>
+  <data key="d1">4</data>
+  <data key="d2">21</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="desa">
+  <data key="d0">128</data>
+  <data key="d1">3</data>
+  <data key="d2">58</data>
+  <data key="d3">0.06453634085213032</data>
+</node>
+<node id="sabang">
+  <data key="d0">41</data>
+  <data key="d1">3</data>
+  <data key="d2">21</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="dusun">
+  <data key="d0">48</data>
+  <data key="d1">3</data>
+  <data key="d2">9</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="buruh">
+  <data key="d0">83</data>
+  <data key="d1">6</data>
+  <data key="d2">57</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="harian">
+  <data key="d0">66</data>
+  <data key="d1">6</data>
+  <data key="d2">57</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="sma">
+  <data key="d0">183</data>
+  <data key="d1">2</data>
+  <data key="d2">9</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="smp">
+  <data key="d0">34</data>
+  <data key="d1">2</data>
+  <data key="d2">2</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="mandi">
+  <data key="d0">37</data>
+  <data key="d1">7</data>
+  <data key="d2">53</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="masak">
+  <data key="d0">38</data>
+  <data key="d1">7</data>
+  <data key="d2">54</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="pemerintah">
+  <data key="d0">123</data>
+  <data key="d1">1</data>
+  <data key="d2">109</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="digunakan">
+  <data key="d0">71</data>
+  <data key="d1">1</data>
+  <data key="d2">158</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="hutang">
+  <data key="d0">170</data>
+  <data key="d1">5</data>
+  <data key="d2">347</data>
+  <data key="d3">0.14348370927318294</data>
+</node>
+<node id="tabungan">
+  <data key="d0">182</data>
+  <data key="d1">5</data>
+  <data key="d2">347</data>
+  <data key="d3">0.0012531328320802004</data>
+</node>
+<node id="disisihkan">
+  <data key="d0">44</data>
+  <data key="d1">5</data>
+  <data key="d2">164</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="jaminan">
+  <data key="d0">53</data>
+  <data key="d1">8</data>
+  <data key="d2">52</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="kesehatan">
+  <data key="d0">54</data>
+  <data key="d1">8</data>
+  <data key="d2">52</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="bpjs">
+  <data key="d0">114</data>
+  <data key="d1">1</data>
+  <data key="d2">32</data>
+  <data key="d3">0.03258145363408521</data>
+</node>
+<node id="kis">
+  <data key="d0">70</data>
+  <data key="d1">1</data>
+  <data key="d2">10</data>
+  <data key="d3">0.0</data>
+</node>
+<edge source="kemarau" target="musim">
+  <data key="d4">56</data>
+  <data key="d5">0.017857142857142856</data>
+</edge>
+<edge source="kemarau" target="parah">
+  <data key="d4">16</data>
+  <data key="d5">0.0625</data>
+</edge>
+<edge source="kemarau" target="kekeringan">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="kemarau" target="air">
+  <data key="d4">11</data>
+  <data key="d5">0.09090909090909091</data>
+</edge>
+<edge source="kemarau" target="sulit">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="kemarau" target="bersih">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="kemarau" target="kondisi">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="kemarau" target="bantuan">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="musim" target="kekeringan">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="musim" target="air">
+  <data key="d4">13</data>
+  <data key="d5">0.07692307692307693</data>
+</edge>
+<edge source="musim" target="parah">
+  <data key="d4">4</data>
+  <data key="d5">0.25</data>
+</edge>
+<edge source="musim" target="hujan">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="musim" target="bersih">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="musim" target="kondisi">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="parah" target="kekeringan">
+  <data key="d4">11</data>
+  <data key="d5">0.09090909090909091</data>
+</edge>
+<edge source="parah" target="dampak">
+  <data key="d4">76</data>
+  <data key="d5">0.013157894736842105</data>
+</edge>
+<edge source="parah" target="frekuensi">
+  <data key="d4">41</data>
+  <data key="d5">0.024390243902439025</data>
+</edge>
+<edge source="parah" target="air">
+  <data key="d4">21</data>
+  <data key="d5">0.047619047619047616</data>
+</edge>
+<edge source="parah" target="beli">
+  <data key="d4">5</data>
+  <data key="d5">0.2</data>
+</edge>
+<edge source="parah" target="bersih">
+  <data key="d4">4</data>
+  <data key="d5">0.25</data>
+</edge>
+<edge source="parah" target="hujan">
+  <data key="d4">6</data>
+  <data key="d5">0.16666666666666666</data>
+</edge>
+<edge source="parah" target="lancar">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="hasil" target="pendapatan">
+  <data key="d4">23</data>
+  <data key="d5">0.043478260869565216</data>
+</edge>
+<edge source="hasil" target="disisihkan">
+  <data key="d4">37</data>
+  <data key="d5">0.02702702702702703</data>
+</edge>
+<edge source="hasil" target="hutang">
+  <data key="d4">63</data>
+  <data key="d5">0.015873015873015872</data>
+</edge>
+<edge source="hasil" target="tabungan">
+  <data key="d4">64</data>
+  <data key="d5">0.015625</data>
+</edge>
+<edge source="hasil" target="kerja">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="hasil" target="suami">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="hasil" target="penghasilan">
+  <data key="d4">36</data>
+  <data key="d5">0.027777777777777776</data>
+</edge>
+<edge source="pendapatan" target="air">
+  <data key="d4">26</data>
+  <data key="d5">0.038461538461538464</data>
+</edge>
+<edge source="pendapatan" target="sulit">
+  <data key="d4">32</data>
+  <data key="d5">0.03125</data>
+</edge>
+<edge source="pendapatan" target="bebas">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="pendapatan" target="tahap">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="pendapatan" target="tinggal">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="pendapatan" target="suami">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="pendapatan" target="hutang">
+  <data key="d4">24</data>
+  <data key="d5">0.041666666666666664</data>
+</edge>
+<edge source="pendapatan" target="disisihkan">
+  <data key="d4">12</data>
+  <data key="d5">0.08333333333333333</data>
+</edge>
+<edge source="pendapatan" target="tabungan">
+  <data key="d4">23</data>
+  <data key="d5">0.043478260869565216</data>
+</edge>
+<edge source="air" target="kekeringan">
+  <data key="d4">12</data>
+  <data key="d5">0.08333333333333333</data>
+</edge>
+<edge source="air" target="beli">
+  <data key="d4">146</data>
+  <data key="d5">0.00684931506849315</data>
+</edge>
+<edge source="air" target="sulit">
+  <data key="d4">15</data>
+  <data key="d5">0.06666666666666667</data>
+</edge>
+<edge source="air" target="bersih">
+  <data key="d4">49</data>
+  <data key="d5">0.02040816326530612</data>
+</edge>
+<edge source="air" target="bor">
+  <data key="d4">40</data>
+  <data key="d5">0.025</data>
+</edge>
+<edge source="air" target="sumur">
+  <data key="d4">77</data>
+  <data key="d5">0.012987012987012988</data>
+</edge>
+<edge source="air" target="bantuan">
+  <data key="d4">120</data>
+  <data key="d5">0.008333333333333333</data>
+</edge>
+<edge source="air" target="lancar">
+  <data key="d4">59</data>
+  <data key="d5">0.01694915254237288</data>
+</edge>
+<edge source="air" target="pdam">
+  <data key="d4">37</data>
+  <data key="d5">0.02702702702702703</data>
+</edge>
+<edge source="air" target="tangki">
+  <data key="d4">50</data>
+  <data key="d5">0.02</data>
+</edge>
+<edge source="air" target="hujan">
+  <data key="d4">158</data>
+  <data key="d5">0.006329113924050633</data>
+</edge>
+<edge source="air" target="tetangga">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="air" target="keluarga">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="air" target="adil">
+  <data key="d4">23</data>
+  <data key="d5">0.043478260869565216</data>
+</edge>
+<edge source="air" target="tinggal">
+  <data key="d4">15</data>
+  <data key="d5">0.06666666666666667</data>
+</edge>
+<edge source="air" target="antar">
+  <data key="d4">12</data>
+  <data key="d5">0.08333333333333333</data>
+</edge>
+<edge source="air" target="pembagian">
+  <data key="d4">22</data>
+  <data key="d5">0.045454545454545456</data>
+</edge>
+<edge source="air" target="rumah">
+  <data key="d4">31</data>
+  <data key="d5">0.03225806451612903</data>
+</edge>
+<edge source="air" target="tangga">
+  <data key="d4">15</data>
+  <data key="d5">0.06666666666666667</data>
+</edge>
+<edge source="air" target="merata">
+  <data key="d4">17</data>
+  <data key="d5">0.058823529411764705</data>
+</edge>
+<edge source="air" target="kondisi">
+  <data key="d4">9</data>
+  <data key="d5">0.1111111111111111</data>
+</edge>
+<edge source="air" target="mandi">
+  <data key="d4">7</data>
+  <data key="d5">0.14285714285714285</data>
+</edge>
+<edge source="air" target="masak">
+  <data key="d4">8</data>
+  <data key="d5">0.125</data>
+</edge>
+<edge source="air" target="pemerintah">
+  <data key="d4">32</data>
+  <data key="d5">0.03125</data>
+</edge>
+<edge source="air" target="digunakan">
+  <data key="d4">56</data>
+  <data key="d5">0.017857142857142856</data>
+</edge>
+<edge source="air" target="desa">
+  <data key="d4">11</data>
+  <data key="d5">0.09090909090909091</data>
+</edge>
+<edge source="kekeringan" target="bantuan">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="kekeringan" target="pemerintah">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="kekeringan" target="desa">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="kekeringan" target="merata">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="kekeringan" target="lancar">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="beli" target="sumur">
+  <data key="d4">6</data>
+  <data key="d5">0.16666666666666666</data>
+</edge>
+<edge source="beli" target="hujan">
+  <data key="d4">70</data>
+  <data key="d5">0.014285714285714285</data>
+</edge>
+<edge source="beli" target="sulit">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="beli" target="masak">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="beli" target="mandi">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="sulit" target="keluarga">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="sulit" target="kondisi">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="sulit" target="tua">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="bersih" target="sumur">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="bersih" target="bantuan">
+  <data key="d4">20</data>
+  <data key="d5">0.05</data>
+</edge>
+<edge source="bersih" target="pemerintah">
+  <data key="d4">6</data>
+  <data key="d5">0.16666666666666666</data>
+</edge>
+<edge source="bersih" target="merata">
+  <data key="d4">4</data>
+  <data key="d5">0.25</data>
+</edge>
+<edge source="bersih" target="pdam">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="bor" target="sumur">
+  <data key="d4">67</data>
+  <data key="d5">0.014925373134328358</data>
+</edge>
+<edge source="bor" target="digunakan">
+  <data key="d4">23</data>
+  <data key="d5">0.043478260869565216</data>
+</edge>
+<edge source="dampak" target="frekuensi">
+  <data key="d4">47</data>
+  <data key="d5">0.02127659574468085</data>
+</edge>
+<edge source="sumur" target="hujan">
+  <data key="d4">11</data>
+  <data key="d5">0.09090909090909091</data>
+</edge>
+<edge source="sumur" target="tetangga">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="sumur" target="digunakan">
+  <data key="d4">32</data>
+  <data key="d5">0.03125</data>
+</edge>
+<edge source="sumur" target="pdam">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="sumur" target="bantuan">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="hujan" target="rumah">
+  <data key="d4">11</data>
+  <data key="d5">0.09090909090909091</data>
+</edge>
+<edge source="hujan" target="tangga">
+  <data key="d4">11</data>
+  <data key="d5">0.09090909090909091</data>
+</edge>
+<edge source="hujan" target="mandi">
+  <data key="d4">5</data>
+  <data key="d5">0.2</data>
+</edge>
+<edge source="hujan" target="masak">
+  <data key="d4">5</data>
+  <data key="d5">0.2</data>
+</edge>
+<edge source="hujan" target="digunakan">
+  <data key="d4">34</data>
+  <data key="d5">0.029411764705882353</data>
+</edge>
+<edge source="hujan" target="tangki">
+  <data key="d4">16</data>
+  <data key="d5">0.0625</data>
+</edge>
+<edge source="hujan" target="bantuan">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="bantuan" target="keluarga">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="bantuan" target="bebas">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="bantuan" target="pemerintah">
+  <data key="d4">51</data>
+  <data key="d5">0.0196078431372549</data>
+</edge>
+<edge source="bantuan" target="bpjs">
+  <data key="d4">10</data>
+  <data key="d5">0.1</data>
+</edge>
+<edge source="bantuan" target="merata">
+  <data key="d4">11</data>
+  <data key="d5">0.09090909090909091</data>
+</edge>
+<edge source="bantuan" target="pdam">
+  <data key="d4">4</data>
+  <data key="d5">0.25</data>
+</edge>
+<edge source="bantuan" target="lancar">
+  <data key="d4">4</data>
+  <data key="d5">0.25</data>
+</edge>
+<edge source="bantuan" target="desa">
+  <data key="d4">4</data>
+  <data key="d5">0.25</data>
+</edge>
+<edge source="bantuan" target="adil">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="lancar" target="pdam">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="pdam" target="digunakan">
+  <data key="d4">7</data>
+  <data key="d5">0.14285714285714285</data>
+</edge>
+<edge source="pdam" target="desa">
+  <data key="d4">6</data>
+  <data key="d5">0.16666666666666666</data>
+</edge>
+<edge source="pdam" target="pemerintah">
+  <data key="d4">4</data>
+  <data key="d5">0.25</data>
+</edge>
+<edge source="tangki" target="rumah">
+  <data key="d4">11</data>
+  <data key="d5">0.09090909090909091</data>
+</edge>
+<edge source="tangki" target="tangga">
+  <data key="d4">11</data>
+  <data key="d5">0.09090909090909091</data>
+</edge>
+<edge source="tetangga" target="tabungan">
+  <data key="d4">4</data>
+  <data key="d5">0.25</data>
+</edge>
+<edge source="tetangga" target="hutang">
+  <data key="d4">5</data>
+  <data key="d5">0.2</data>
+</edge>
+<edge source="tetangga" target="keluarga">
+  <data key="d4">55</data>
+  <data key="d5">0.01818181818181818</data>
+</edge>
+<edge source="rumah" target="tangga">
+  <data key="d4">36</data>
+  <data key="d5">0.027777777777777776</data>
+</edge>
+<edge source="rumah" target="adil">
+  <data key="d4">42</data>
+  <data key="d5">0.023809523809523808</data>
+</edge>
+<edge source="rumah" target="antar">
+  <data key="d4">37</data>
+  <data key="d5">0.02702702702702703</data>
+</edge>
+<edge source="rumah" target="pembagian">
+  <data key="d4">27</data>
+  <data key="d5">0.037037037037037035</data>
+</edge>
+<edge source="rumah" target="merata">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="rumah" target="keluarga">
+  <data key="d4">4</data>
+  <data key="d5">0.25</data>
+</edge>
+<edge source="rumah" target="pekerjaan">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="rumah" target="tua">
+  <data key="d4">8</data>
+  <data key="d5">0.125</data>
+</edge>
+<edge source="rumah" target="pribadi">
+  <data key="d4">19</data>
+  <data key="d5">0.05263157894736842</data>
+</edge>
+<edge source="rumah" target="tinggal">
+  <data key="d4">9</data>
+  <data key="d5">0.1111111111111111</data>
+</edge>
+<edge source="rumah" target="desa">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="tangga" target="adil">
+  <data key="d4">14</data>
+  <data key="d5">0.07142857142857142</data>
+</edge>
+<edge source="tangga" target="antar">
+  <data key="d4">14</data>
+  <data key="d5">0.07142857142857142</data>
+</edge>
+<edge source="tangga" target="pembagian">
+  <data key="d4">4</data>
+  <data key="d5">0.25</data>
+</edge>
+<edge source="keluarga" target="bebas">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="keluarga" target="kondisi">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="keluarga" target="tahap">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="keluarga" target="anak">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="keluarga" target="nelayan">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="keluarga" target="pekerjaan">
+  <data key="d4">5</data>
+  <data key="d5">0.2</data>
+</edge>
+<edge source="keluarga" target="tinggal">
+  <data key="d4">7</data>
+  <data key="d5">0.14285714285714285</data>
+</edge>
+<edge source="keluarga" target="hutang">
+  <data key="d4">11</data>
+  <data key="d5">0.09090909090909091</data>
+</edge>
+<edge source="keluarga" target="tabungan">
+  <data key="d4">10</data>
+  <data key="d5">0.1</data>
+</edge>
+<edge source="keluarga" target="penghasilan">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="adil" target="antar">
+  <data key="d4">38</data>
+  <data key="d5">0.02631578947368421</data>
+</edge>
+<edge source="adil" target="pembagian">
+  <data key="d4">50</data>
+  <data key="d5">0.02</data>
+</edge>
+<edge source="adil" target="merata">
+  <data key="d4">35</data>
+  <data key="d5">0.02857142857142857</data>
+</edge>
+<edge source="antar" target="pembagian">
+  <data key="d4">26</data>
+  <data key="d5">0.038461538461538464</data>
+</edge>
+<edge source="tinggal" target="pribadi">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="tinggal" target="tua">
+  <data key="d4">4</data>
+  <data key="d5">0.25</data>
+</edge>
+<edge source="tinggal" target="kondisi">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="tinggal" target="pekerjaan">
+  <data key="d4">4</data>
+  <data key="d5">0.25</data>
+</edge>
+<edge source="tinggal" target="penghasilan">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="tinggal" target="kerja">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="pembagian" target="merata">
+  <data key="d4">22</data>
+  <data key="d5">0.045454545454545456</data>
+</edge>
+<edge source="anak" target="bebas">
+  <data key="d4">10</data>
+  <data key="d5">0.1</data>
+</edge>
+<edge source="anak" target="istri">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="anak" target="penghasilan">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="anak" target="tua">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="anak" target="sma">
+  <data key="d4">9</data>
+  <data key="d5">0.1111111111111111</data>
+</edge>
+<edge source="anak" target="smp">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="bebas" target="istri">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="bebas" target="suami">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="bebas" target="kerja">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="bebas" target="kondisi">
+  <data key="d4">5</data>
+  <data key="d5">0.2</data>
+</edge>
+<edge source="bebas" target="pekerjaan">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="bebas" target="penghasilan">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="suami" target="kerja">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="suami" target="pekerjaan">
+  <data key="d4">5</data>
+  <data key="d5">0.2</data>
+</edge>
+<edge source="suami" target="hutang">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="suami" target="tabungan">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="kerja" target="tahap">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="kerja" target="hutang">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="kerja" target="tabungan">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="kerja" target="bpjs">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="kondisi" target="penghasilan">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="kondisi" target="tahap">
+  <data key="d4">8</data>
+  <data key="d5">0.125</data>
+</edge>
+<edge source="penghasilan" target="tabungan">
+  <data key="d4">43</data>
+  <data key="d5">0.023255813953488372</data>
+</edge>
+<edge source="penghasilan" target="hutang">
+  <data key="d4">42</data>
+  <data key="d5">0.023809523809523808</data>
+</edge>
+<edge source="penghasilan" target="disisihkan">
+  <data key="d4">28</data>
+  <data key="d5">0.03571428571428571</data>
+</edge>
+<edge source="desa" target="sabang">
+  <data key="d4">21</data>
+  <data key="d5">0.047619047619047616</data>
+</edge>
+<edge source="desa" target="dusun">
+  <data key="d4">9</data>
+  <data key="d5">0.1111111111111111</data>
+</edge>
+<edge source="desa" target="pemerintah">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="buruh" target="harian">
+  <data key="d4">57</data>
+  <data key="d5">0.017543859649122806</data>
+</edge>
+<edge source="mandi" target="masak">
+  <data key="d4">36</data>
+  <data key="d5">0.027777777777777776</data>
+</edge>
+<edge source="mandi" target="digunakan">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="masak" target="digunakan">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="pemerintah" target="bpjs">
+  <data key="d4">10</data>
+  <data key="d5">0.1</data>
+</edge>
+<edge source="hutang" target="tabungan">
+  <data key="d4">155</data>
+  <data key="d5">0.0064516129032258064</data>
+</edge>
+<edge source="hutang" target="disisihkan">
+  <data key="d4">43</data>
+  <data key="d5">0.023255813953488372</data>
+</edge>
+<edge source="tabungan" target="disisihkan">
+  <data key="d4">44</data>
+  <data key="d5">0.022727272727272728</data>
+</edge>
+<edge source="jaminan" target="kesehatan">
+  <data key="d4">52</data>
+  <data key="d5">0.019230769230769232</data>
+</edge>
+<edge source="bpjs" target="kis">
+  <data key="d4">10</data>
+  <data key="d5">0.1</data>
+</edge>
+</graph></graphml>

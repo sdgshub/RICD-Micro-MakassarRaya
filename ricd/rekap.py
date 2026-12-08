@@ -98,7 +98,7 @@ def judul_grafik():
         if "status" in p.parts or not {"id", "en"} & set(p.parts):
             continue
         b = "en" if "en" in p.parts else "id"
-        rel = str(p.relative_to(OUT / b)) if p.is_absolute() else str(p).split(f"{b}/", 1)[-1]
+        rel = p.relative_to(OUT / b).as_posix() if p.is_absolute() else str(p).split(f"{b}/", 1)[-1]
         satu = lambda x: x.split("\n")[0].strip().rstrip(":")  # noqa: E731
         panel = list(dict.fromkeys(satu(x) for x in r["panel"]))
         ket = satu(r["utama"]) if r["utama"] else "; ".join(panel[:3]) + (
@@ -196,7 +196,9 @@ def _md(b):
             o.append(ambil(kb["penghubung"]) + "\n")
         o.append(t[f"pengantar:{j}"] + "\n")
         for n, (png, f) in enumerate(bag["isi"], 1):
-            if png and (OUT / b / png).exists():
+            if png and not (OUT / b / png).exists():
+                continue  # grafik tidak ada (mis. KII belum dikode): narasinya hanya catatan kosong, tidak masuk rekap
+            if png:
                 ket = keterangan(png, b, jg)
                 o.append(f"![{L_['gambar']} {j}.{n}. {ambil(ket)}]({png}){{width=16cm}}\n")
             o.append(t[f].replace("\n#", "\n####") + "\n")
@@ -205,9 +207,9 @@ def _md(b):
     o.append(f"# {L_['penutup']}\n\n{ambil(k['penutup'][b]) if 'penutup' in k else ''}\n")
     o.append(f"\\newpage\n\n# {L_['lamp_a']}\n\n{L_['pengantar_a']}\n")
     pakai, n = gambar_buku(), 0
-    for p in sorted(x for x in (OUT / b).rglob("*.png") if str(x.relative_to(OUT / b)) not in pakai | LEWATI):
+    for p in sorted(x for x in (OUT / b).rglob("*.png") if x.relative_to(OUT / b).as_posix() not in pakai | LEWATI):
         n += 1
-        rel = str(p.relative_to(OUT / b))
+        rel = p.relative_to(OUT / b).as_posix()  # Windows: garis miring maju, sama dengan kunci BAGIAN dan LEWATI
         o.append(f"![{L_['gambar']} A.{n}. {keterangan(rel, b, jg)}]({rel}){{width=16cm}}\n")
     o.append(f"# {L_['lamp_b']}\n\n| {L_['folder']} | {L_['isi_folder']} | " + ("Berkas" if b == "id" else "Files") + " |\n|---|---|---|")
     for f, (a, e) in FOLDER.items():

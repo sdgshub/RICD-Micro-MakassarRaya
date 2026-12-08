@@ -3,9 +3,25 @@ import networkx as nx
 import pandas as pd
 
 from . import stakeholder as S
+from functools import wraps
+
 from .narasi_survei import _aman
 
 P = "08_stakeholder/"
+KOSONG = ("*Belum ada KII Makassar Raya yang dikode (aktor_kii.csv dan relasi_aktor_kii.csv di data/kualitatif), "
+          "jadi narasi stakeholder belum dapat dihitung.*")
+
+
+def _perlu_kii(f):
+    """Tanpa data aktor KII, narasi tidak ditulis: teks tetap di fungsi bawah berasal dari KII Bandung dan tidak berlaku di sini."""
+    @wraps(f)
+    def g(D):
+        try:
+            _data()
+        except FileNotFoundError:
+            return KOSONG
+        return f(D)
+    return g
 
 
 def _data():
@@ -21,6 +37,7 @@ def _daftar(xs):
 
 
 @_aman
+@_perlu_kii
 def peta_berlapis(D):
     aktor, rel = _data()
     a = aktor[aktor["inti"].eq("ya")]
@@ -32,6 +49,7 @@ def peta_berlapis(D):
 
 
 @_aman
+@_perlu_kii
 def peta_lapis(D):
     aktor, rel = _data()
     deg = pd.concat([rel["asal"], rel["tujuan"]]).value_counts()
@@ -43,6 +61,7 @@ def peta_lapis(D):
 
 
 @_aman
+@_perlu_kii
 def matriks_peran(D):
     aktor, _ = _data()
     a = aktor[aktor["matriks"].eq("ya")]
@@ -53,6 +72,7 @@ def matriks_peran(D):
 
 
 @_aman
+@_perlu_kii
 def pengaruh_keterlibatan(D):
     aktor, rel = _data()
     t = pd.concat([rel["asal"], rel["tujuan"]]).value_counts()
@@ -68,6 +88,7 @@ def pengaruh_keterlibatan(D):
 
 
 @_aman
+@_perlu_kii
 def instansi_ricd(D):
     peta = {k: d for d, ks in S.KODE_RICD.items() for k in ks}
     s = D.segmen[D.segmen["jenis"].eq("KII")].assign(dim=lambda x: x["kode"].map(peta)).dropna(subset=["dim"])
@@ -81,6 +102,7 @@ def instansi_ricd(D):
 
 
 @_aman
+@_perlu_kii
 def jaringan(D):
     _, rel = _data()
     G = S.graf(rel).to_undirected()
@@ -94,6 +116,7 @@ def jaringan(D):
 
 
 @_aman
+@_perlu_kii
 def ego(D):
     _, rel = _data()
     G = S.graf(rel)
@@ -103,6 +126,7 @@ def ego(D):
 
 
 @_aman
+@_perlu_kii
 def jenis_fase(D):
     _, rel = _data()
     m = pd.crosstab(rel["jenis"], rel["fase"])
@@ -111,6 +135,7 @@ def jenis_fase(D):
 
 
 @_aman
+@_perlu_kii
 def alur_teknis(D):
     return ("Permohonan berawal dari desa. Air bersih diminta lewat saluran pengaduan Dinas PUTR atau langsung ke BPBD dan PDAM; "
             "bantuan pangan diajukan ke Dinas Sosial lewat aplikasi atau kecamatan, diverifikasi Tagana, lalu diberikan untuk tiga "
@@ -118,6 +143,7 @@ def alur_teknis(D):
 
 
 @_aman
+@_perlu_kii
 def kerangka_kausal(D):
     return ("Rantai dampak bergerak dari bahaya ke keterpaparan (akses air) lalu kerentanan (penghidupan), dan berakhir pada "
             "mobilitas sementara atau bertahan di tempat. Intervensi instansi masuk di titik akses air dan penopang bertahan, "
@@ -128,9 +154,8 @@ BAGIAN = [{
     "judul": "Stakeholder mapping KII",
     "pengantar": ("Bagian ini memetakan instansi dan aktor yang disebut narasumber KII: peran masing-masing, kaitannya dengan "
                   "dimensi RICD (bahaya, keterpaparan, kerentanan, kapasitas), dan relasi antaraktor.\n\n"
-                  "Relasi diambil dari lampiran relasi aktor di notulen KII Dinsos, Disnaker, dan PUTR-PDAM serta sheet KII Excel tim "
-                  "(BPBD, kelurahan, desa). Relasi yang hanya diduga narasumber tidak dihitung. Peran dan dimensi RICD tiap aktor "
-                  "adalah interpretasi tim dari isi wawancara."),
+                  "Relasi diambil dari lampiran relasi aktor di notulen KII Makassar Raya dan sheet KII Excel tim. Relasi yang hanya "
+                  "diduga narasumber tidak dihitung. Peran dan dimensi RICD tiap aktor adalah interpretasi tim dari isi wawancara."),
     "isi": [(P + "01_peta_berlapis.png", "narasi_stakeholder.peta_berlapis"), (P + "02_peta_lapis.png", "narasi_stakeholder.peta_lapis"),
             (P + "03_peran_ricd_fase.png", "narasi_stakeholder.matriks_peran"),
             (P + "04_pengaruh_keterlibatan.png", "narasi_stakeholder.pengaruh_keterlibatan"),
