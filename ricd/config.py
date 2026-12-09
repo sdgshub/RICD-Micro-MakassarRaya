@@ -29,7 +29,7 @@ PII = ["a_nama_responden", "a_enumerator", "a_coenumerator", "a_gps", "d_foto_ru
 KUOTA = ROOT / "form" / "kuota_sampel.csv"   # target 420: Bontoa 5 desa x 40, Biringkanaya 5 kelurahan x 23, Tallo 5 kelurahan x 21, per desa x track x jenis kelamin (Sampling Makassar 420 HH, skenario Bontoa 200, v7)
 TARGET_ANALISIS = 400                        # jumlah responden final yang dianalisis
 MIN_KELENGKAPAN = 0.8                        # proporsi pertanyaan wajib terjawab
-USIA_MIN, USIA_MAX = 17, 100
+USIA_MIN, USIA_MAX = 18, 100  # di bawah 18 tidak valid (arahan 9 Des 2026)
 WAJIB = ["q_grup_sampel", "a_desa", "a_kecamatan", "d_jenis_kelamin", "d_usia", "q_pernah_terdampak"]
 TANGGAL_MULAI = "2026-11-20"                 # survei Makassar; submission sebelumnya (Bandung Raya) tidak dimuat
 

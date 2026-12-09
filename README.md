@@ -58,25 +58,25 @@ After fieldwork, run `./update.sh analisis` to run checks, select 400 and write 
 
 <!-- progres:mulai -->
 
-As of **6 December 2026** (latest submission), **409** household surveys have been received; **356 of 400** village target places are filled (89.0%) and 395 respondents are final (39 of them from villages above target, topping up the total); 14 excluded. This section is rewritten by `run.py status` and `run.py analisis`.
+As of **6 December 2026** (latest submission), **409** household surveys have been received; **354 of 400** village target places are filled (88.5%) and 389 respondents are final (35 of them from villages above target, topping up the total); 20 excluded. This section is rewritten by `run.py status` and `run.py analisis`.
 
 | Sub-district | Village / Ward | Target (420) | Received | Final / quota (400) | Status |
 |---|---|:---:|:---:|:---:|---|
 | **Bontoa** (Kabupaten Maros) | Ampekale | 40 | 43 | 43 / 36 | **Completed** |
-|  | Pajukukang | 40 | 42 | 42 / 36 | **Completed** |
+|  | Pajukukang | 40 | 42 | 41 / 36 | **Completed** |
 |  | Tunikamaseang | 40 | 55 | 54 / 36 | **Completed** |
-|  | Tupabiring | 40 | 42 | 39 / 36 | **Completed** |
-|  | Bonto Bahari | 40 | 42 | 41 / 36 | **Completed** |
+|  | Tupabiring | 40 | 42 | 38 / 36 | **Completed** |
+|  | Bonto Bahari | 40 | 42 | 39 / 36 | **Completed** |
 | **Biringkanaya** (Kota Makassar) | Bulurokeng | 23 | 21 | 20 / 23 | **In progress** (3 remaining; under cell quota: Track A male, Track B male) |
 |  | Katimbang | 23 | 23 | 23 / 23 | **Completed** |
 |  | Paccerakkang | 23 | 21 | 21 / 23 | **In progress** (2 remaining; under cell quota: Track A female, Track B female) |
 |  | Untia | 23 | 17 | 17 / 23 | **In progress** (6 remaining; under cell quota: Track A male, Track A female, Track B male) |
 |  | Bakung | 23 | 18 | 18 / 23 | **In progress** (5 remaining; under cell quota: Track A male, Track A female) |
-| **Tallo** (Kota Makassar) | Kaluku Bodoa | 21 | 13 | 11 / 21 | **In progress** (10 remaining; under cell quota: Track A male, Track A female, Track B male, Track B female) |
+| **Tallo** (Kota Makassar) | Kaluku Bodoa | 21 | 13 | 10 / 21 | **In progress** (11 remaining; under cell quota: Track A male, Track A female, Track B male, Track B female) |
 |  | Buloa | 21 | 17 | 16 / 21 | **In progress** (5 remaining; under cell quota: Track A male, Track A female) |
-|  | Pannampu | 21 | 17 | 16 / 21 | **In progress** (5 remaining; under cell quota: Track A male, Track A female, Track B male, Track B female) |
+|  | Pannampu | 21 | 17 | 15 / 21 | **In progress** (6 remaining; under cell quota: Track A male, Track A female, Track B male, Track B female) |
 |  | Tallo | 21 | 18 | 18 / 21 | **In progress** (3 remaining; under cell quota: Track A male, Track A female) |
 |  | Lembo | 21 | 16 | 16 / 21 | **In progress** (5 remaining; under cell quota: Track A male, Track A female, Track B male) |
-| **Total** | **15 villages** | **420** | **409** | **395 / 400** | **89.0% of target** |
+| **Total** | **15 villages** | **420** | **409** | **389 / 400** | **88.5% of target** |
 
 <!-- progres:selesai -->

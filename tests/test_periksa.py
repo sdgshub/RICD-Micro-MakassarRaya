@@ -138,7 +138,7 @@ def test_jumlah_pergi_beda_memakai_baris_repeat(dasar, form):
 
 def test_batas_nilai(dasar, form):
     rt, pergi = dasar[0].copy(), dasar[1].copy()
-    rt.loc[:3, "d_usia"] = [17, 100, 16, 101]
+    rt.loc[:3, "d_usia"] = [18, 100, 17, 101]
     rt.loc[4, "d_jumlah_art"], rt.loc[5, "d_jumlah_art"] = 20, 1
     rt.loc[6, "b_bulan_air_kurang"] = 12
     _akhir(rt, 7, 10)

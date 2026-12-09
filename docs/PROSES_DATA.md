@@ -36,7 +36,7 @@ Alasan keluar (submission tidak dipakai):
 | `di_luar_lokasi` | desa tidak cocok dengan 15 desa kuota (pencocokan ejaan longgar, ambang 0,85) |
 | `wajib_kosong` | salah satu pertanyaan `WAJIB` kosong |
 | `kelengkapan_rendah` | proporsi pertanyaan terjawab di bawah `MIN_KELENGKAPAN` (0,8) |
-| `usia_tidak_valid` | `d_usia` di luar 17 sampai 100 |
+| `usia_tidak_valid` | `d_usia` di luar 18 sampai 100 |
 
 Peringatan (submission tetap valid, dipakai sebagai urutan kualitas saat seleksi):
 
