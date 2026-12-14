@@ -1,0 +1,814 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d5" for="edge" attr.name="jarak" attr.type="double"/>
+<key id="d4" for="edge" attr.name="weight" attr.type="long"/>
+<key id="d3" for="node" attr.name="betweenness" attr.type="double"/>
+<key id="d2" for="node" attr.name="weighted_degree" attr.type="long"/>
+<key id="d1" for="node" attr.name="komunitas" attr.type="long"/>
+<key id="d0" for="node" attr.name="frekuensi" attr.type="long"/>
+<graph edgedefault="undirected"><node id="BANTUAN">
+  <data key="d0">151</data>
+  <data key="d1">2</data>
+  <data key="d2">200</data>
+  <data key="d3">0.376984126984127</data>
+</node>
+<node id="DATA-CEK">
+  <data key="d0">90</data>
+  <data key="d1">1</data>
+  <data key="d2">132</data>
+  <data key="d3">0.24074074074074073</data>
+</node>
+<node id="SUMBER-AIR">
+  <data key="d0">144</data>
+  <data key="d1">1</data>
+  <data key="d2">173</data>
+  <data key="d3">0.3134920634920635</data>
+</node>
+<node id="DAMPAK-KESEHATAN">
+  <data key="d0">29</data>
+  <data key="d1">1</data>
+  <data key="d2">36</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="TANTANGAN">
+  <data key="d0">88</data>
+  <data key="d1">2</data>
+  <data key="d2">124</data>
+  <data key="d3">0.05026455026455026</data>
+</node>
+<node id="PEMBAGIAN-AIR">
+  <data key="d0">63</data>
+  <data key="d1">2</data>
+  <data key="d2">80</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="PRAKTIK">
+  <data key="d0">69</data>
+  <data key="d1">1</data>
+  <data key="d2">85</data>
+  <data key="d3">0.026455026455026454</data>
+</node>
+<node id="KELEMBAGAAN">
+  <data key="d0">151</data>
+  <data key="d1">2</data>
+  <data key="d2">158</data>
+  <data key="d3">0.18783068783068782</data>
+</node>
+<node id="RELASI-KUASA">
+  <data key="d0">38</data>
+  <data key="d1">2</data>
+  <data key="d2">48</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="KEBIJAKAN">
+  <data key="d0">130</data>
+  <data key="d1">2</data>
+  <data key="d2">143</data>
+  <data key="d3">0.12169312169312169</data>
+</node>
+<node id="SPASIAL">
+  <data key="d0">91</data>
+  <data key="d1">1</data>
+  <data key="d2">119</data>
+  <data key="d3">0.05291005291005291</data>
+</node>
+<node id="DAMPAK-PENGHIDUPAN">
+  <data key="d0">42</data>
+  <data key="d1">1</data>
+  <data key="d2">49</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="KELOMPOK-TERDAMPAK">
+  <data key="d0">18</data>
+  <data key="d1">1</data>
+  <data key="d2">25</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="BAHAYA-LAIN">
+  <data key="d0">21</data>
+  <data key="d1">2</data>
+  <data key="d2">25</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="BARU-AKSES-PANGAN">
+  <data key="d0">1</data>
+  <data key="d1">2</data>
+  <data key="d2">1</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="PROGRAM-LAIN">
+  <data key="d0">21</data>
+  <data key="d1">2</data>
+  <data key="d2">25</data>
+  <data key="d3">0.07142857142857142</data>
+</node>
+<node id="PENYEBAB">
+  <data key="d0">23</data>
+  <data key="d1">1</data>
+  <data key="d2">28</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="PERUBAHAN-PRAKTIK">
+  <data key="d0">18</data>
+  <data key="d1">1</data>
+  <data key="d2">24</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="TEMPORAL">
+  <data key="d0">89</data>
+  <data key="d1">1</data>
+  <data key="d2">99</data>
+  <data key="d3">0.1349206349206349</data>
+</node>
+<node id="MOBILITAS">
+  <data key="d0">28</data>
+  <data key="d1">1</data>
+  <data key="d2">21</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="HARAPAN">
+  <data key="d0">33</data>
+  <data key="d1">2</data>
+  <data key="d2">44</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="PROFIL">
+  <data key="d0">47</data>
+  <data key="d1">1</data>
+  <data key="d2">37</data>
+  <data key="d3">0.07142857142857142</data>
+</node>
+<node id="BARU-KONFLIK-SOSIAL">
+  <data key="d0">1</data>
+  <data key="d1">2</data>
+  <data key="d2">1</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="DEF">
+  <data key="d0">12</data>
+  <data key="d1">1</data>
+  <data key="d2">11</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="BARU-USAHA-JUAL-AIR">
+  <data key="d0">1</data>
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="SURVEI">
+  <data key="d0">23</data>
+  <data key="d1">1</data>
+  <data key="d2">14</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="BARU-KAPASITAS-SARANA">
+  <data key="d0">4</data>
+  <data key="d1">2</data>
+  <data key="d2">5</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="BARU-MODAL-SOSIAL">
+  <data key="d0">1</data>
+  <data key="d1">2</data>
+  <data key="d2">1</data>
+  <data key="d3">0.0</data>
+</node>
+<node id="BARU-KOHESI-SOSIAL">
+  <data key="d0">1</data>
+  <data key="d1">1</data>
+  <data key="d2">1</data>
+  <data key="d3">0.0</data>
+</node>
+<edge source="BANTUAN" target="DATA-CEK">
+  <data key="d4">23</data>
+  <data key="d5">0.043478260869565216</data>
+</edge>
+<edge source="BANTUAN" target="SUMBER-AIR">
+  <data key="d4">17</data>
+  <data key="d5">0.058823529411764705</data>
+</edge>
+<edge source="BANTUAN" target="KELEMBAGAAN">
+  <data key="d4">33</data>
+  <data key="d5">0.030303030303030304</data>
+</edge>
+<edge source="BANTUAN" target="RELASI-KUASA">
+  <data key="d4">12</data>
+  <data key="d5">0.08333333333333333</data>
+</edge>
+<edge source="BANTUAN" target="SPASIAL">
+  <data key="d4">10</data>
+  <data key="d5">0.1</data>
+</edge>
+<edge source="BANTUAN" target="PRAKTIK">
+  <data key="d4">9</data>
+  <data key="d5">0.1111111111111111</data>
+</edge>
+<edge source="BANTUAN" target="TANTANGAN">
+  <data key="d4">23</data>
+  <data key="d5">0.043478260869565216</data>
+</edge>
+<edge source="BANTUAN" target="PEMBAGIAN-AIR">
+  <data key="d4">14</data>
+  <data key="d5">0.07142857142857142</data>
+</edge>
+<edge source="BANTUAN" target="PROGRAM-LAIN">
+  <data key="d4">8</data>
+  <data key="d5">0.125</data>
+</edge>
+<edge source="BANTUAN" target="TEMPORAL">
+  <data key="d4">8</data>
+  <data key="d5">0.125</data>
+</edge>
+<edge source="BANTUAN" target="DEF">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="BANTUAN" target="DAMPAK-PENGHIDUPAN">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="BANTUAN" target="BAHAYA-LAIN">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="BANTUAN" target="KEBIJAKAN">
+  <data key="d4">19</data>
+  <data key="d5">0.05263157894736842</data>
+</edge>
+<edge source="BANTUAN" target="HARAPAN">
+  <data key="d4">8</data>
+  <data key="d5">0.125</data>
+</edge>
+<edge source="BANTUAN" target="BARU-KAPASITAS-SARANA">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="BANTUAN" target="DAMPAK-KESEHATAN">
+  <data key="d4">4</data>
+  <data key="d5">0.25</data>
+</edge>
+<edge source="BANTUAN" target="PERUBAHAN-PRAKTIK">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="BANTUAN" target="MOBILITAS">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="BANTUAN" target="PENYEBAB">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="DATA-CEK" target="SUMBER-AIR">
+  <data key="d4">16</data>
+  <data key="d5">0.0625</data>
+</edge>
+<edge source="DATA-CEK" target="SPASIAL">
+  <data key="d4">13</data>
+  <data key="d5">0.07692307692307693</data>
+</edge>
+<edge source="DATA-CEK" target="PEMBAGIAN-AIR">
+  <data key="d4">4</data>
+  <data key="d5">0.25</data>
+</edge>
+<edge source="DATA-CEK" target="KELOMPOK-TERDAMPAK">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="DATA-CEK" target="PROFIL">
+  <data key="d4">9</data>
+  <data key="d5">0.1111111111111111</data>
+</edge>
+<edge source="DATA-CEK" target="DAMPAK-PENGHIDUPAN">
+  <data key="d4">8</data>
+  <data key="d5">0.125</data>
+</edge>
+<edge source="DATA-CEK" target="TEMPORAL">
+  <data key="d4">14</data>
+  <data key="d5">0.07142857142857142</data>
+</edge>
+<edge source="DATA-CEK" target="PRAKTIK">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="DATA-CEK" target="MOBILITAS">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="DATA-CEK" target="KEBIJAKAN">
+  <data key="d4">17</data>
+  <data key="d5">0.058823529411764705</data>
+</edge>
+<edge source="DATA-CEK" target="KELEMBAGAAN">
+  <data key="d4">7</data>
+  <data key="d5">0.14285714285714285</data>
+</edge>
+<edge source="DATA-CEK" target="SURVEI">
+  <data key="d4">5</data>
+  <data key="d5">0.2</data>
+</edge>
+<edge source="DATA-CEK" target="TANTANGAN">
+  <data key="d4">4</data>
+  <data key="d5">0.25</data>
+</edge>
+<edge source="DATA-CEK" target="PENYEBAB">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="DATA-CEK" target="BAHAYA-LAIN">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="DATA-CEK" target="HARAPAN">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="DATA-CEK" target="PROGRAM-LAIN">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="SUMBER-AIR" target="DAMPAK-KESEHATAN">
+  <data key="d4">10</data>
+  <data key="d5">0.1</data>
+</edge>
+<edge source="SUMBER-AIR" target="TANTANGAN">
+  <data key="d4">23</data>
+  <data key="d5">0.043478260869565216</data>
+</edge>
+<edge source="SUMBER-AIR" target="RELASI-KUASA">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="SUMBER-AIR" target="SPASIAL">
+  <data key="d4">29</data>
+  <data key="d5">0.034482758620689655</data>
+</edge>
+<edge source="SUMBER-AIR" target="DAMPAK-PENGHIDUPAN">
+  <data key="d4">7</data>
+  <data key="d5">0.14285714285714285</data>
+</edge>
+<edge source="SUMBER-AIR" target="KELOMPOK-TERDAMPAK">
+  <data key="d4">5</data>
+  <data key="d5">0.2</data>
+</edge>
+<edge source="SUMBER-AIR" target="PRAKTIK">
+  <data key="d4">11</data>
+  <data key="d5">0.09090909090909091</data>
+</edge>
+<edge source="SUMBER-AIR" target="PEMBAGIAN-AIR">
+  <data key="d4">11</data>
+  <data key="d5">0.09090909090909091</data>
+</edge>
+<edge source="SUMBER-AIR" target="HARAPAN">
+  <data key="d4">4</data>
+  <data key="d5">0.25</data>
+</edge>
+<edge source="SUMBER-AIR" target="KELEMBAGAAN">
+  <data key="d4">5</data>
+  <data key="d5">0.2</data>
+</edge>
+<edge source="SUMBER-AIR" target="BARU-USAHA-JUAL-AIR">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="SUMBER-AIR" target="TEMPORAL">
+  <data key="d4">15</data>
+  <data key="d5">0.06666666666666667</data>
+</edge>
+<edge source="SUMBER-AIR" target="PENYEBAB">
+  <data key="d4">6</data>
+  <data key="d5">0.16666666666666666</data>
+</edge>
+<edge source="SUMBER-AIR" target="DEF">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="SUMBER-AIR" target="PROGRAM-LAIN">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="SUMBER-AIR" target="KEBIJAKAN">
+  <data key="d4">5</data>
+  <data key="d5">0.2</data>
+</edge>
+<edge source="SUMBER-AIR" target="PERUBAHAN-PRAKTIK">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="DAMPAK-KESEHATAN" target="TANTANGAN">
+  <data key="d4">5</data>
+  <data key="d5">0.2</data>
+</edge>
+<edge source="DAMPAK-KESEHATAN" target="PRAKTIK">
+  <data key="d4">6</data>
+  <data key="d5">0.16666666666666666</data>
+</edge>
+<edge source="DAMPAK-KESEHATAN" target="PEMBAGIAN-AIR">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="DAMPAK-KESEHATAN" target="DAMPAK-PENGHIDUPAN">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="DAMPAK-KESEHATAN" target="DEF">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="DAMPAK-KESEHATAN" target="KELOMPOK-TERDAMPAK">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="DAMPAK-KESEHATAN" target="SPASIAL">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="DAMPAK-KESEHATAN" target="KEBIJAKAN">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="DAMPAK-KESEHATAN" target="TEMPORAL">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="TANTANGAN" target="SPASIAL">
+  <data key="d4">8</data>
+  <data key="d5">0.125</data>
+</edge>
+<edge source="TANTANGAN" target="KELEMBAGAAN">
+  <data key="d4">12</data>
+  <data key="d5">0.08333333333333333</data>
+</edge>
+<edge source="TANTANGAN" target="PRAKTIK">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="TANTANGAN" target="PEMBAGIAN-AIR">
+  <data key="d4">6</data>
+  <data key="d5">0.16666666666666666</data>
+</edge>
+<edge source="TANTANGAN" target="TEMPORAL">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="TANTANGAN" target="HARAPAN">
+  <data key="d4">6</data>
+  <data key="d5">0.16666666666666666</data>
+</edge>
+<edge source="TANTANGAN" target="KEBIJAKAN">
+  <data key="d4">21</data>
+  <data key="d5">0.047619047619047616</data>
+</edge>
+<edge source="TANTANGAN" target="BARU-KAPASITAS-SARANA">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="TANTANGAN" target="PROGRAM-LAIN">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="TANTANGAN" target="BAHAYA-LAIN">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="TANTANGAN" target="RELASI-KUASA">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="TANTANGAN" target="DAMPAK-PENGHIDUPAN">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="TANTANGAN" target="PERUBAHAN-PRAKTIK">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="TANTANGAN" target="PROFIL">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="PEMBAGIAN-AIR" target="PRAKTIK">
+  <data key="d4">8</data>
+  <data key="d5">0.125</data>
+</edge>
+<edge source="PEMBAGIAN-AIR" target="KELEMBAGAAN">
+  <data key="d4">13</data>
+  <data key="d5">0.07692307692307693</data>
+</edge>
+<edge source="PEMBAGIAN-AIR" target="SPASIAL">
+  <data key="d4">5</data>
+  <data key="d5">0.2</data>
+</edge>
+<edge source="PEMBAGIAN-AIR" target="RELASI-KUASA">
+  <data key="d4">8</data>
+  <data key="d5">0.125</data>
+</edge>
+<edge source="PEMBAGIAN-AIR" target="TEMPORAL">
+  <data key="d4">4</data>
+  <data key="d5">0.25</data>
+</edge>
+<edge source="PEMBAGIAN-AIR" target="PERUBAHAN-PRAKTIK">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="PEMBAGIAN-AIR" target="KEBIJAKAN">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="PEMBAGIAN-AIR" target="PROGRAM-LAIN">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="PEMBAGIAN-AIR" target="HARAPAN">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="PEMBAGIAN-AIR" target="KELOMPOK-TERDAMPAK">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="PRAKTIK" target="KELEMBAGAAN">
+  <data key="d4">15</data>
+  <data key="d5">0.06666666666666667</data>
+</edge>
+<edge source="PRAKTIK" target="KELOMPOK-TERDAMPAK">
+  <data key="d4">6</data>
+  <data key="d5">0.16666666666666666</data>
+</edge>
+<edge source="PRAKTIK" target="TEMPORAL">
+  <data key="d4">4</data>
+  <data key="d5">0.25</data>
+</edge>
+<edge source="PRAKTIK" target="DAMPAK-PENGHIDUPAN">
+  <data key="d4">10</data>
+  <data key="d5">0.1</data>
+</edge>
+<edge source="PRAKTIK" target="SPASIAL">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="PRAKTIK" target="BAHAYA-LAIN">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="PRAKTIK" target="PROFIL">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="PRAKTIK" target="PERUBAHAN-PRAKTIK">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="PRAKTIK" target="MOBILITAS">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="PRAKTIK" target="PENYEBAB">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="KELEMBAGAAN" target="RELASI-KUASA">
+  <data key="d4">11</data>
+  <data key="d5">0.09090909090909091</data>
+</edge>
+<edge source="KELEMBAGAAN" target="KEBIJAKAN">
+  <data key="d4">30</data>
+  <data key="d5">0.03333333333333333</data>
+</edge>
+<edge source="KELEMBAGAAN" target="SPASIAL">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="KELEMBAGAAN" target="BAHAYA-LAIN">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="KELEMBAGAAN" target="MOBILITAS">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="KELEMBAGAAN" target="TEMPORAL">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="KELEMBAGAAN" target="HARAPAN">
+  <data key="d4">4</data>
+  <data key="d5">0.25</data>
+</edge>
+<edge source="KELEMBAGAAN" target="BARU-KONFLIK-SOSIAL">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="KELEMBAGAAN" target="PROGRAM-LAIN">
+  <data key="d4">4</data>
+  <data key="d5">0.25</data>
+</edge>
+<edge source="KELEMBAGAAN" target="BARU-KAPASITAS-SARANA">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="KELEMBAGAAN" target="SURVEI">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="KELEMBAGAAN" target="DAMPAK-PENGHIDUPAN">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="KELEMBAGAAN" target="PROFIL">
+  <data key="d4">5</data>
+  <data key="d5">0.2</data>
+</edge>
+<edge source="KELEMBAGAAN" target="BARU-MODAL-SOSIAL">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="KELEMBAGAAN" target="PERUBAHAN-PRAKTIK">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="RELASI-KUASA" target="SPASIAL">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="RELASI-KUASA" target="PERUBAHAN-PRAKTIK">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="RELASI-KUASA" target="KEBIJAKAN">
+  <data key="d4">6</data>
+  <data key="d5">0.16666666666666666</data>
+</edge>
+<edge source="RELASI-KUASA" target="KELOMPOK-TERDAMPAK">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="RELASI-KUASA" target="TEMPORAL">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="KEBIJAKAN" target="TEMPORAL">
+  <data key="d4">13</data>
+  <data key="d5">0.07692307692307693</data>
+</edge>
+<edge source="KEBIJAKAN" target="HARAPAN">
+  <data key="d4">10</data>
+  <data key="d5">0.1</data>
+</edge>
+<edge source="KEBIJAKAN" target="SPASIAL">
+  <data key="d4">5</data>
+  <data key="d5">0.2</data>
+</edge>
+<edge source="KEBIJAKAN" target="BAHAYA-LAIN">
+  <data key="d4">5</data>
+  <data key="d5">0.2</data>
+</edge>
+<edge source="KEBIJAKAN" target="SURVEI">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="KEBIJAKAN" target="DEF">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="KEBIJAKAN" target="PENYEBAB">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="KEBIJAKAN" target="PROGRAM-LAIN">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="KEBIJAKAN" target="MOBILITAS">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="KEBIJAKAN" target="PERUBAHAN-PRAKTIK">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="SPASIAL" target="MOBILITAS">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="SPASIAL" target="TEMPORAL">
+  <data key="d4">9</data>
+  <data key="d5">0.1111111111111111</data>
+</edge>
+<edge source="SPASIAL" target="PROFIL">
+  <data key="d4">6</data>
+  <data key="d5">0.16666666666666666</data>
+</edge>
+<edge source="SPASIAL" target="DAMPAK-PENGHIDUPAN">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="SPASIAL" target="PENYEBAB">
+  <data key="d4">5</data>
+  <data key="d5">0.2</data>
+</edge>
+<edge source="SPASIAL" target="HARAPAN">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="SPASIAL" target="PROGRAM-LAIN">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="SPASIAL" target="BAHAYA-LAIN">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="SPASIAL" target="KELOMPOK-TERDAMPAK">
+  <data key="d4">7</data>
+  <data key="d5">0.14285714285714285</data>
+</edge>
+<edge source="SPASIAL" target="PERUBAHAN-PRAKTIK">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="SPASIAL" target="SURVEI">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="DAMPAK-PENGHIDUPAN" target="KELOMPOK-TERDAMPAK">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="DAMPAK-PENGHIDUPAN" target="HARAPAN">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="DAMPAK-PENGHIDUPAN" target="TEMPORAL">
+  <data key="d4">5</data>
+  <data key="d5">0.2</data>
+</edge>
+<edge source="DAMPAK-PENGHIDUPAN" target="PROFIL">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="DAMPAK-PENGHIDUPAN" target="PERUBAHAN-PRAKTIK">
+  <data key="d4">3</data>
+  <data key="d5">0.3333333333333333</data>
+</edge>
+<edge source="BAHAYA-LAIN" target="TEMPORAL">
+  <data key="d4">4</data>
+  <data key="d5">0.25</data>
+</edge>
+<edge source="BAHAYA-LAIN" target="PENYEBAB">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="BAHAYA-LAIN" target="HARAPAN">
+  <data key="d4">2</data>
+  <data key="d5">0.5</data>
+</edge>
+<edge source="BARU-AKSES-PANGAN" target="PROGRAM-LAIN">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="PROGRAM-LAIN" target="TEMPORAL">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="PROGRAM-LAIN" target="HARAPAN">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="PENYEBAB" target="PERUBAHAN-PRAKTIK">
+  <data key="d4">5</data>
+  <data key="d5">0.2</data>
+</edge>
+<edge source="PENYEBAB" target="TEMPORAL">
+  <data key="d4">6</data>
+  <data key="d5">0.16666666666666666</data>
+</edge>
+<edge source="PENYEBAB" target="DEF">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="PERUBAHAN-PRAKTIK" target="TEMPORAL">
+  <data key="d4">4</data>
+  <data key="d5">0.25</data>
+</edge>
+<edge source="TEMPORAL" target="MOBILITAS">
+  <data key="d4">6</data>
+  <data key="d5">0.16666666666666666</data>
+</edge>
+<edge source="MOBILITAS" target="PROFIL">
+  <data key="d4">5</data>
+  <data key="d5">0.2</data>
+</edge>
+<edge source="PROFIL" target="BARU-KOHESI-SOSIAL">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+<edge source="PROFIL" target="SURVEI">
+  <data key="d4">4</data>
+  <data key="d5">0.25</data>
+</edge>
+<edge source="PROFIL" target="DEF">
+  <data key="d4">1</data>
+  <data key="d5">1.0</data>
+</edge>
+</graph></graphml>

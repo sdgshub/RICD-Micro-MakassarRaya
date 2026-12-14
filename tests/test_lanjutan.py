@@ -57,7 +57,7 @@ def test_sankey_survei(tmp_path, form, rt_pergi, bahasa):
 def test_sankey_tema(tmp_path, segmen, bahasa):
     p = lanjutan.sankey_tema(segmen, bahasa, tmp_path / "tema.html")
     html = p.read_text()
-    assert "Kota Bandung" in html and "KII" in html and "Sumber air" in html
+    assert "Kota Makassar" in html and "KII" in html and "Sumber air" in html
 
 
 @pytest.mark.parametrize("bahasa", BAHASA)

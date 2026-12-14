@@ -12,7 +12,7 @@ from ricd import triangulasi as tr  # noqa: E402
 from ricd.config import KATA_KUNCI, PII, TRIANGULASI  # noqa: E402
 from ricd.form import baca_form, urutan  # noqa: E402
 
-KABUPATEN = ["Kabupaten Bandung", "Kota Bandung", "Bandung Barat"]
+KABUPATEN = ["Kabupaten Maros", "Kota Makassar"]  # wilayah Makassar Raya; dulu nama Bandung tersalin dari repo Bandung
 JAWABAN = ["Pakai sumur dan beli galon dari PDAM", "Gagal panen, penghasilan turun", "Ada bantuan tangki dari BPBD",
            "Semoga ada perbaikan saluran", "Pindah ke kota untuk kerja", "tidak tahu"]
 

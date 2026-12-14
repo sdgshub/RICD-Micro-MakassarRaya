@@ -71,7 +71,9 @@ TRIANGULASI = {
 }
 
 # sesi KII/FGD -> kabupaten/kota, untuk triangulasi per wilayah
-LOKASI_SESI = {}  # isi saat KII/FGD Makassar sudah dikode, mis. {"KII-BPBD-Maros": "Kabupaten Maros"}
+# dibaca dari lokasi_sesi.csv (sesi,kabupaten) yang ditulis gabung.py folder Hasil Transkrip Makassar ke data/kualitatif
+LOKASI_SESI = {r["sesi"]: r["kabupaten"] for d in QUAL_DIRS if (Path(d) / "lokasi_sesi.csv").exists()
+               for r in __import__("csv").DictReader(open(Path(d) / "lokasi_sesi.csv", encoding="utf-8"))}
 
 # kata kunci tematik untuk jawaban teks terbuka survei (pengodean otomatis awal, wajib dicek manusia)
 KATA_KUNCI = {
